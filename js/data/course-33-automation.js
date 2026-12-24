@@ -35,8 +35,8 @@
     ], [
       Q('In regex, what does ^ mean?', ['The start of the text', 'Any single character in the text', 'One or more of the previous character', 'The end of the text'], 0, 'The caret anchors the match at the beginning.'),
       Q('Which pattern would find question-style queries?', ['^(how|what|why|can|does|is)\\b', '$$$ followed by any number', '.*.*.* anywhere in the text', '[0-9]+only at the end of the line'], 0, 'It matches queries that start with a question word.'),
-      Q('What is custom extraction in a crawler used for?', ['Collecting specific page elements from every URL', 'Writing the ad copy for each page', 'Hosting copies of pages on another server', 'Setting bids by URL for paid campaigns'], 0, 'Selectors pull chosen data into columns.'),
-      Q('Why keep raw data on its own tab?', ['So exports are never overwritten and calculations stay traceable', 'To save disk space in the spreadsheet', 'Because Google Sheets will not calculate otherwise', 'To hide errors from the client'], 0, 'It protects the source data and keeps work auditable.'),
+      Q('What is custom extraction in a crawler used for?', ['Collecting specific page elements from every URL', 'Writing new title tags for every URL', 'Saving a full copy of each page offline', 'Grouping URLs by the bids set in ad accounts'], 0, 'Selectors pull chosen data into columns.'),
+      Q('Why keep raw data on its own tab?', ['So exports are never overwritten and calculations stay traceable', 'So the spreadsheet takes up less storage space and opens much faster', 'Because formulas cannot read the first tab', 'So errors can be kept out of the client\'s view'], 0, 'It protects the source data and keeps work auditable.'),
       Q('What should you do before relying on a regex?', ['Test it on sample text', 'Use it on a client report immediately', 'Make it longer', 'Remove the anchors'], 0, 'Testing prevents silent mistakes.')
     ]),
     S('Data pipelines', [
@@ -97,7 +97,7 @@
         ['List the fields in a typical log line', 'Write the steps to verify a Googlebot hit', 'Plan three questions to ask of a month of logs'],
         ['Logs show what bots really do', 'Verify Googlebot by DNS or IP ranges', 'Look for crawl waste and slow responses'])
     ], [
-      Q('What does Apps Script mainly automate?', ['Tasks in Google Workspace and connected web services', 'The hardware inside a web server', 'Domain name purchases and renewals', 'The colors used in a browser theme'], 0, 'It runs JavaScript with triggers inside Workspace.'),
+      Q('What does Apps Script mainly automate?', ['Tasks in Google Workspace and connected web services', 'Hardware settings and software updates on a web server', 'Domain purchases and renewals', 'Layout themes inside a web browser'], 0, 'It runs JavaScript with triggers inside Workspace.'),
       Q('Where should API keys live in an Apps Script?', ['In script properties, not in the code', 'In the title of the spreadsheet for easy access', 'In an email sent to the whole team', 'In the URL of the script web app'], 0, 'Keeping secrets out of code reduces leaks.'),
       Q('Why verify Googlebot in logs?', ['User agents can be faked', 'Googlebot never appears', 'Logs hide IPs', 'It is a legal requirement'], 0, 'Reverse DNS or published IP ranges confirm real Googlebot.'),
       Q('What is a polite way to run a crawling script?', ['Add delays and respect robots.txt', 'Use as many parallel requests as possible', 'Ignore errors', 'Hide your identity'], 0, 'Careful crawling protects servers and your reputation.'),

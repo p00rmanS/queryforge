@@ -30,7 +30,7 @@
         ['Check if your business qualifies as an SAB', 'Review guidelines for representing your business', 'List each location with its landing page'],
         ['Follow Google\'s guidelines on addresses', 'One profile per genuine location', 'Unique landing pages for each'])
     ], [
-      Q('Which are Google\'s local ranking factors?', ['Relevance, distance, prominence', 'Page speed, color and font', 'Backlinks only', 'Domain age only'], 0, 'Google officially names these three.'),
+      Q('Which are Google\'s local ranking factors?', ['Relevance, distance, prominence', 'Speed, security, mobile-friendliness', 'Backlinks, keywords, domain age', 'Reviews, social followers, ad spend'], 0, 'Google officially names these three.'),
       Q('Which local factor can you NOT directly change?', ['The number of reviews you earn', 'The categories chosen on the profile', 'Distance to the searcher', 'The photos uploaded to the profile'], 2, 'Distance depends on the searcher location.'),
       Q('What is among the strongest relevance signals on a profile?', ['The primary category', 'Emoji added to the business name', 'The size of the cover photo', 'The day of the week the business opened'], 0, 'The primary category defines what the business is.'),
       Q('Adding keywords to your business name:', ['Is encouraged because it helps relevance', 'Violates guidelines and risks suspension', 'Safely boosts ranking if done modestly', 'Is required for every profile'], 1, 'The name should be your real-world name.'),
@@ -61,7 +61,7 @@
     ], [
       Q('NAP stands for:', ['Name, Address, Phone', 'New Area Page', 'Network Access Point', 'Name, Area, Price'], 0, 'It is the core identity data of a local business.'),
       Q('Which is an unstructured citation?', ['A listing on a review directory such as Yelp', 'A mention in a local news article', 'A listing on Bing Places', 'An entry in an industry directory'], 1, 'Unstructured citations are mentions in text content.'),
-      Q('Which approach is preferable for citations?', ['Hundreds of low-quality directories', 'A smaller set of relevant, high-quality directories', 'No citations at all', 'Random lists found through search'], 1, 'Quality and relevance matter.'),
+      Q('Which approach is preferable for citations?', ['Submit to as many directories as a tool can find', 'A smaller set of relevant, high-quality directories', 'Skip citations and rely on the website alone', 'Use a slightly different address in each listing'], 1, 'Quality and relevance matter.'),
       Q('How should you display NAP on your site?', ['As crawlable text matching other listings', 'Only inside an image so scrapers cannot copy it', 'Hidden from visitors in the page code', 'In a different format on each page'], 0, 'Consistent crawlable text supports verification.'),
       Q('When should you review citations?', ['Never, because listings update themselves', 'After any change and at least annually', 'Every minute through an automatic tool', 'Only after Google issues a penalty'], 1, 'Details change; listings must follow.')
     ]),
@@ -90,7 +90,7 @@
     ], [
       Q('Which practice is prohibited?', ['Asking customers to leave a review', 'Offering gifts for positive reviews', 'Replying to reviews publicly', 'Sending customers a direct review link'], 1, 'Incentivized reviews violate policies.'),
       Q('What is review gating?', ['Asking only happy customers for reviews', 'Replying to every review that is left', 'Blocking spam reviews from appearing', 'Handing out QR codes that link to the review form'], 0, 'It selectively solicits reviews and is prohibited.'),
-      Q('Best response to a negative review:', ['Argue publicly about the facts', 'Apologize, address facts, and offer to resolve offline', 'Ignore it forever', 'Delete it yourself'], 1, 'Calm helpful responses help the reputation.'),
+      Q('Best response to a negative review:', ['Explain publicly why the customer got the facts wrong', 'Apologize, address facts, and offer to resolve offline', 'Ask staff to post positive reviews to push it down', 'Offer a refund publicly if they delete the review'], 1, 'Calm helpful responses help the reputation.'),
       Q('A review that is spam should be:', ['Ignored', 'Flagged for removal', 'Answered with insults', 'Copied'], 1, 'Policy-violating content can be reported.'),
       Q('Why upload photos regularly?', ['To increase engagement and show activity', 'Because Google deletes old photos monthly', 'To avoid receiving reviews', 'To change the profile\'s categories'], 0, 'Fresh photos support engagement.')
     ]),
@@ -117,8 +117,8 @@
         ['Add UTM parameters to the profile website link', 'Record monthly profile metrics', 'Set up a simple local report'],
         ['Track calls, directions and clicks', 'Use geo-grid tracking', 'Report business results'])
     ], [
-      Q('A doorway page is:', ['A page with unique local proof and real detail', 'A near-duplicate page with only the city swapped', 'A contact page with a map', 'A sitemap file'], 1, 'They add no unique value and risk demotion.'),
-      Q('What should a location page include?', ['Only a list of keywords', 'Address, hours, map, services, and local proof', 'Nothing unique to that location', 'A paywall for visitors'], 1, 'These details make the page useful and unique.'),
+      Q('A doorway page is:', ['A service-area page with real local project photos', 'A near-duplicate page with only the city swapped', 'A contact page with directions and a parking map', 'A category page that links to each product'], 1, 'They add no unique value and risk demotion.'),
+      Q('What should a location page include?', ['The same service text used on every other branch', 'Address, hours, map, services, and local proof', 'A long list of nearby towns and search phrases', 'A sign-up form that hides the branch details'], 1, 'These details make the page useful and unique.'),
       Q('A good local link source is:', ['Local chamber of commerce or news site', 'A link farm that lists thousands of businesses', 'An anonymous forum with no moderation', 'A parked domain with no content'], 0, 'Local relevance supports prominence.'),
       Q('UTM parameters on your profile link help to:', ['Increase the profile\'s ranking directly', 'Separate profile traffic in analytics', 'Remove negative reviews', 'Verify the business with Google'], 1, 'They tag the source for measurement.'),
       Q('Which metric matters most to a local business owner?', ['Calls and leads', 'Number of headings', 'Meta description length', 'Alt text count'], 0, 'Business outcomes matter most.')

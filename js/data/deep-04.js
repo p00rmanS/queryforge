@@ -98,7 +98,7 @@
   ];
   D['microsoft-ads-shopping-remarketing|2|0'] = [
     'Remarketing works on **lists built from behavior**: all visitors, product viewers, cart abandoners, purchasers, specific page visitors, video viewers and customer lists. Good segmentation lets you send different messages to people at different stages and to **exclude** people who should not see an ad (recent purchasers in a prospecting message, or visitors who have already converted).',
-    'Lists need a **minimum size** before they serve. On Google the common thresholds are about 100 active users for Display and about 1,000 for Search, and other platforms have their own, so check current documentation. Membership duration should match the buying cycle: days for impulse purchases, weeks or months for considered ones, and longer for replenishment products.',
+    'Lists need a **minimum size** before they serve. On Google, Search, Display and YouTube each need at least 100 active users in the last 30 days (customer lists uploaded before February 1, 2024 still need 1,000 matched users), and other platforms differ. Membership duration should match the buying cycle: days for impulse purchases, weeks or months for considered ones, and longer for replenishment products.',
     'Use remarketing sensibly and respectfully. Cap frequency, rotate creative, and avoid following people for months after they bought. Test the impact with a holdout group, since people who return to your site are already likely to buy and remarketing may claim credit it did not earn. Build lists with privacy in mind and respect consent signals.'
   ];
   D['microsoft-ads-shopping-remarketing|2|1'] = [

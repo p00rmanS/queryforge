@@ -34,7 +34,7 @@
         ['Write an objective and three key results for an SEO program', 'Design a one-page executive summary', 'List the decisions you need from leadership this quarter'],
         ['Use few KPIs tied to revenue and cost', 'Write OKRs that are measurable', 'Executives want results, risks and decisions'])
     ], [
-      Q('What should a business case include?', ['Problem, opportunity, plan, cost, expected return and risks', 'Only a list of keywords and ranking positions', 'Only a logo and company introduction', 'Only a promise of ranking number one'], 0, 'It should give decision makers everything needed to judge the investment.'),
+      Q('What should a business case include?', ['Problem, opportunity, plan, cost, expected return and risks', 'A keyword list, current rankings and a twelve month content calendar', 'Company history, team bios and past awards', 'A target of position one and a monthly fee'], 0, 'It should give decision makers everything needed to judge the investment.'),
       Q('How should an SEO forecast treat uncertainty?', ['Use scenarios and state assumptions', 'Present one exact number to look confident', 'Hide the method so nobody can challenge it', 'Avoid forecasting because the future is unknown'], 0, 'Ranges and assumptions are honest about what is unknown.'),
       Q('Which is a good CTR source for a forecast?', ['Your own site\'s data by position', 'A random guess based on past experience', 'A competitor\'s private analytics account', 'Social media likes on related posts'], 0, 'Real data from your SERPs is more reliable than a generic curve.'),
       Q('What do OKRs combine?', ['An objective with measurable key results', 'Only a list of tasks the team will do', 'Only budgets assigned to each channel', 'Only reports sent on a schedule'], 0, 'Key results make the objective measurable.'),
@@ -71,7 +71,7 @@
       Q('A realistic roadmap starts from:', ['Actual team and developer capacity', 'The longest possible wish list of ideas', 'A competitor\'s published plan', 'A date chosen because it sounds good'], 0, 'Capacity determines what can be delivered.'),
       Q('What is a good way to decline a request?', ['Not now, with reasons and alternatives', 'Ignore it and hope the person forgets', 'Say yes and then do nothing about it', 'Shout until the person stops asking'], 0, 'It respects the requester and keeps the plan intact.'),
       Q('Why show opportunity cost?', ['It makes trade-offs visible', 'It hides the work that has been postponed', 'It speeds up how fast pages are crawled', 'Google requires opportunity cost in every plan'], 0, 'People see what is delayed when something is added.'),
-      Q('How often should roadmaps be reviewed?', ['Regularly, with monthly updates and quarterly planning', 'Never, because a roadmap is fixed once approved', 'Once every five years at a strategy retreat', 'Only when traffic falls to zero'], 0, 'A living roadmap stays credible.')
+      Q('How often should roadmaps be reviewed?', ['Regularly, with monthly updates and quarterly planning', 'Once, at approval, because changing a roadmap wastes effort', 'Every few years, when the budget is renewed', 'Only after traffic has already fallen'], 0, 'A living roadmap stays credible.')
     ]),
     S('Working with developers', [
       L('Agile basics for SEOs', 10,
@@ -101,9 +101,9 @@
     ], [
       Q('What makes an acceptance criterion useful?', ['It can be tested to show the work is done', 'It is intentionally vague so developers can decide', 'It is optional and only used on large projects', 'It uses technical jargon only specialists understand'], 0, 'Testable criteria remove ambiguity.'),
       Q('When do most SEO regressions occur?', ['During releases and template changes', 'Only during weekends when traffic is low', 'Never, since code changes do not affect SEO', 'Only at night when servers restart'], 0, 'Code and configuration changes can break key elements.'),
-      Q('What is an SEO split test?', ['Changing a group of similar pages and comparing to a control group', 'Showing two versions of one URL to Google', 'Testing two different domains against each other', 'Testing only ad copy in a paid campaign'], 0, 'Search engines see one version of each page, so tests use page groups.'),
+      Q('What is an SEO split test?', ['Changing a group of similar pages and comparing to a control group', 'Showing Google one version of a URL and showing visitors a different one', 'Running two domains against each other', 'Testing two ad headlines in a paid campaign'], 0, 'Search engines see one version of each page, so tests use page groups.'),
       Q('Why keep a change log during tests?', ['To separate effects from other events', 'To increase rankings through frequent edits', 'To remove links pointing at the site', 'To speed up the site after each release'], 0, 'It helps explain results and avoids false conclusions.'),
-      Q('A good use of automated alerts is:', ['Detecting jumps in noindex pages or robots.txt changes', 'Writing the content for new pages automatically', 'Changing product prices across the site', 'Deciding which pages should rank first'], 0, 'Automated checks catch release errors quickly.')
+      Q('A good use of automated alerts is:', ['Detecting jumps in noindex pages or robots.txt changes', 'Writing and publishing new pages with nobody reviewing them first', 'Rewriting product prices across the catalog', 'Choosing which pages should rank first'], 0, 'Automated checks catch release errors quickly.')
     ]),
     S('Large sites and governance', [
       L('Enterprise SEO challenges', 10,
@@ -132,9 +132,9 @@
         ['Playbooks and checklists keep standards', 'Train by role', 'Embed SEO in planning so it happens by default'])
     ], [
       Q('Why work by template on large sites?', ['One fix can improve thousands of pages', 'It is cheaper to buy fewer templates', 'Google requires teams to work by template', 'It removes the need for any testing'], 0, 'Template-level fixes scale across many pages.'),
-      Q('When are programmatic pages valuable?', ['When each page has unique, useful data for a real need', 'When only the city name changes between pages', 'When the pages are hidden from users', 'When every page is set to noindex'], 0, 'Real value per page is the test.'),
+      Q('When are programmatic pages valuable?', ['When each page has unique, useful data for a real need', 'When only the city name changes, but there are thousands of pages', 'When they exist to link to money pages', 'When there are enough to outnumber competitors'], 0, 'Real value per page is the test.'),
       Q('A safe rule for creating programmatic pages is:', ['Set minimum data thresholds before indexing', 'Create every possible combination automatically', 'Copy competitor text into each template', 'Avoid measuring performance after launch'], 0, 'Thresholds prevent thin pages from being indexed.'),
-      Q('What is a good way to embed SEO in product planning?', ['Add an SEO impact checklist and review step to feature requests', 'Review SEO only after a feature launches', 'Ignore SEO until traffic drops', 'Rely on one person remembering to ask'], 0, 'Early review prevents costly errors.'),
+      Q('What is a good way to embed SEO in product planning?', ['Add an SEO impact checklist and review step to feature requests', 'Ask for an SEO review only after each feature has already shipped to users', 'Ask developers to read SEO news when free', 'Rely on one specialist to notice every change'], 0, 'Early review prevents costly errors.'),
       Q('Why train teams by role?', ['Each role needs different SEO knowledge', 'It makes training sessions longer and more detailed', 'It is a legal requirement for large companies', 'It removes the responsibility from managers'], 0, 'Relevant, short training changes behavior more effectively.')
     ])
   ]);

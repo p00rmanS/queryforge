@@ -33,10 +33,10 @@
         ['Write a product photo specification for a client', 'List where image rights are recorded', 'Check a feed for image problems'],
         ['Clear product photos help visual search', 'Follow merchant image requirements', 'Track ownership and licenses of images'])
     ], [
-      Q('Which helps Google understand an image?', ['The surrounding text, page topic and alt text', 'Only the file size of the image', 'Only the dominant color in the image', 'Only the date the image was uploaded'], 0, 'Context and descriptions are major signals.'),
+      Q('Which helps Google understand an image?', ['The surrounding text, page topic and alt text', 'The file size and upload date of the image', 'The dominant color used in the picture', 'A long keyword list placed in the file name'], 0, 'Context and descriptions are major signals.'),
       Q('Which images are not reliably crawlable?', ['Images only set as CSS backgrounds', 'Images placed in standard img elements', 'Images that have clear alt text', 'Images with descriptive file names'], 0, 'Images placed only via CSS may not be understood or indexed as content images.'),
       Q('What does an image sitemap help with?', ['Discovering images on large sites', 'Increasing the page weight of image pages', 'Blocking images from appearing in results', 'Verifying ownership of the domain'], 0, 'It lists image URLs to help search engines find them.'),
-      Q('Which businesses benefit most from image search?', ['Visual ones such as products, recipes and travel', 'Only banks and other financial institutions', 'Only law firms and accountants', 'Only domain name sellers'], 0, 'Visual categories get more image-driven discovery.'),
+      Q('Which businesses benefit most from image search?', ['Visual ones such as products, recipes and travel', 'Banks, insurers and other financial institutions', 'Law firms and accounting practices', 'Domain registrars and hosting firms'], 0, 'Visual categories get more image-driven discovery.'),
       Q('What should you check before using an image found online?', ['That you have rights or a license to use it', 'Its file name and whether it looks professional', 'Its color depth and resolution only', 'Its alt text and caption only'], 0, 'Copyright applies to most online images.')
     ]),
     S('Video', [
@@ -65,10 +65,10 @@
         ['Rewrite one video title and description for clarity', 'Create three playlists for a channel', 'Add tagged links to a video description'],
         ['Relevance and viewer behavior drive YouTube ranking', 'Honest thumbnails and titles keep viewers', 'Tag links to see business impact'])
     ], [
-      Q('What does VideoObject structured data describe?', ['A video, including title, thumbnail and duration', 'A product price and availability only', 'A local business address and opening hours', 'A blog author and their biography'], 0, 'It provides search engines with details about a video.'),
-      Q('Chapters on a YouTube video help by:', ['Letting viewers jump to parts and giving search clearer signals', 'Hiding the video so only subscribers see it', 'Blocking comments below the video', 'Raising the advertising cost of the video'], 0, 'They improve usability and can appear in results.'),
-      Q('When may video be the best format to create?', ['When the results for a how-to query are mostly videos', 'Never, because video cannot rank in search', 'Only for banks and insurance companies', 'Only for long reports and white papers'], 0, 'Search results show what formats searchers prefer.'),
-      Q('How can video be linked to business results?', ['Tagged links, branded search trends and assisted conversions', 'Only by counting views on each video', 'Only by counting comments on each video', 'Only by counting subscribers to the channel'], 0, 'Views alone do not show value.'),
+      Q('What does VideoObject structured data describe?', ['A video, including title, thumbnail and duration', 'A product\'s price, stock status and customer rating', 'A business\'s address and opening hours', 'An author\'s name and biography'], 0, 'It provides search engines with details about a video.'),
+      Q('Chapters on a YouTube video help by:', ['Letting viewers jump to parts and giving search clearer signals', 'Letting viewers skip every ad and blocking them from future videos', 'Adding paid breaks between each section', 'Splitting one upload into separate videos'], 0, 'They improve usability and can appear in results.'),
+      Q('When may video be the best format to create?', ['When the results for a how-to query are mostly videos', 'When the page needs to load as fast as possible', 'When the query is a brand\'s login page', 'When the results are mostly long written guides'], 0, 'Search results show what formats searchers prefer.'),
+      Q('How can video be linked to business results?', ['Tagged links, branded search trends and assisted conversions', 'View counts, likes and subscriber growth reported each month', 'Comment totals on each upload', 'Subscriber growth on the channel'], 0, 'Views alone do not show value.'),
       Q('What does a video sitemap help with?', ['Discovery of videos on large sites', 'Changing the quality of the video file', 'Blocking search bots from the video pages', 'Hosting the video files on the server'], 0, 'It lists videos and metadata to help search engines find them.')
     ]),
     S('Discover and news', [
@@ -101,7 +101,7 @@
       Q('Which helps content appear in Discover?', ['High-quality content with large, high-quality images', 'Clickbait headlines that promise more than the page delivers', 'Tiny images so the page loads faster', 'Hidden text that repeats the main topic'], 0, 'Quality and strong imagery support eligibility.'),
       Q('Why should you not rely on Discover for most traffic?', ['It is volatile and outside your control', 'It is illegal to earn traffic from it', 'It costs money for every visitor it sends', 'It only works at night in some regions'], 0, 'Discover traffic can spike and drop quickly.'),
       Q('What helps a news article be understood?', ['Clear dates, authors and Article markup', 'Removing the headline so the page is cleaner', 'Hiding the author byline to protect privacy', 'Using only images and no article text'], 0, 'Transparent metadata supports understanding and trust.'),
-      Q('Where can you compare performance by image, video and news?', ['The Search Console Performance report search type filter', 'The robots.txt report in the same property', 'A sitemap file submitted to the property', 'A page speed tool outside Search Console'], 0, 'Search type filters separate these surfaces.')
+      Q('Where can you compare performance by image, video and news?', ['The Search Console Performance report search type filter', 'The Core Web Vitals report, filtered by device and page group', 'The Sitemaps report, sorted by file type', 'The Core Web Vitals report by device'], 0, 'Search type filters separate these surfaces.')
     ])
   ]);
 })();

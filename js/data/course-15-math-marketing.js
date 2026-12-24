@@ -39,11 +39,11 @@
         ['KPIs are numbers tied to goals', 'Vanity metrics rarely prove value', 'Goals need a number and a date'],
         { oops: 'Reporting traffic increases without linking them to leads or sales. The client will ask "so what?" and you will have no answer.' })
     ], [
-      Q('Search marketing is special because:', ['People are interrupted', 'The customer is already looking for something', 'It is always free', 'It needs no website'], 1, 'Searchers have a question or need, so they are already interested.'),
+      Q('Search marketing is special because:', ['The advertiser chooses who must see the ad', 'The customer is already looking for something', 'Results are free for any business that asks', 'It works without any website or listing'], 1, 'Searchers have a question or need, so they are already interested.'),
       Q('Which business would care most about phone calls and bookings?', ['A news publisher', 'A local dentist', 'A software company', 'A national retailer'], 1, 'Local service businesses usually measure success by calls and appointments.'),
       Q('"Best ergonomic chair for back pain" is mostly which funnel stage?', ['Awareness', 'Consideration', 'Decision', 'After purchase'], 1, 'The person is comparing options, which is the consideration stage.'),
       Q('Which is a vanity metric when used on its own?', ['Leads generated', 'Revenue', 'Total page views', 'Cost per lead'], 2, 'Page views alone do not show whether the business benefited.'),
-      Q('Which is the best goal?', ['Get more traffic', 'Be on Google', 'Increase organic leads from 40 to 60 a month by June', 'Be the best'], 2, 'It has a measurable number and a deadline.')
+      Q('Which is the best goal?', ['Become the best-known and most visited brand in the whole area', 'Rank higher on Google than competitors', 'Increase organic leads from 40 to 60 a month by June', 'Become the best-known brand in the area'], 2, 'It has a measurable number and a deadline.')
     ]),
     S('The math you will use every week', [
       L('Percentages and percent change', 12,
@@ -82,9 +82,9 @@
     ], [
       Q('A page goes from 400 to 500 visits. What is the percent change?', ['10%', '20%', '25%', '100%'], 2, '(500 − 400) ÷ 400 = 0.25, which is 25%.'),
       Q('Conversion rate rises from 2% to 3%. Which statement is correct?', ['It rose 1 percentage point', 'It rose 3 percentage points', 'It rose 1%', 'It fell 1 percentage point'], 0, 'The difference is 1 percentage point (and a 50% relative improvement).'),
-      Q('Why is the median sometimes better than the mean?', ['It is always bigger', 'Extreme values do not pull it', 'It is easier to type', 'It is required by Google'], 1, 'One huge value can distort the mean, while the median stays in the middle.'),
+      Q('Why is the median sometimes better than the mean?', ['It is always larger than the mean', 'Extreme values do not pull it', 'It uses every value in the total', 'It is the figure Google requires'], 1, 'One huge value can distort the mean, while the median stays in the middle.'),
       Q('$2,000 ad spend produced $8,000 revenue. What is the ROAS?', ['0.25', '2', '4', '6'], 2, '8,000 ÷ 2,000 = 4.'),
-      Q('Why compare January traffic with last January?', ['To make numbers bigger', 'To account for seasonality', 'Because it is easier', 'To hide the data'], 1, 'Year-over-year comparison removes yearly seasonal patterns.')
+      Q('Why compare January traffic with last January?', ['To make the growth look bigger', 'To account for seasonality', 'To average out tracking errors', 'To avoid showing last month'], 1, 'Year-over-year comparison removes yearly seasonal patterns.')
     ]),
     S('Spreadsheets for search marketers', [
       L('Google Sheets from zero', 10,
@@ -118,9 +118,9 @@
         { oops: 'Sending a client a spreadsheet with #REF! errors or a chart with no title. Always check before you share.' })
     ], [
       Q('What does a formula in a spreadsheet always start with?', ['#', '=', '@', '$'], 1, 'Typing = tells the sheet you are writing a formula.'),
-      Q('What does =SUMIF(A:A,"seo",B:B) do?', ['Counts the cells that say seo', 'Adds numbers in B where A says seo', 'Sorts A', 'Deletes rows'], 1, 'SUMIF adds up values in one column where another column meets a condition.'),
-      Q('Why select the whole table before sorting?', ['It is faster', 'Otherwise rows can be scrambled', 'It makes charts bigger', 'It removes duplicates'], 1, 'Sorting only one column breaks the link between columns.'),
-      Q('What does a pivot table do?', ['Summarizes many rows into groups', 'Encrypts data', 'Opens CSV files', 'Edits web pages'], 0, 'It groups data and calculates totals, counts or averages.'),
+      Q('What does =SUMIF(A:A,"seo",B:B) do?', ['Counts the rows that contain seo', 'Adds numbers in B where A says seo', 'Adds column A where B says seo', 'Finds the first row that says seo'], 1, 'SUMIF adds up values in one column where another column meets a condition.'),
+      Q('Why select the whole table before sorting?', ['So the sort runs much faster', 'Otherwise rows can be scrambled', 'So charts resize themselves', 'So duplicate rows are removed'], 1, 'Sorting only one column breaks the link between columns.'),
+      Q('What does a pivot table do?', ['Summarizes many rows into groups', 'Locks cells against editing', 'Converts CSV files to PDF', 'Checks formulas for errors'], 0, 'It groups data and calculates totals, counts or averages.'),
       Q('Which chart is best for traffic over twelve months?', ['Pie chart', 'Line chart', 'Scatter with no labels', 'A table with no chart'], 1, 'Line charts show change over time clearly.')
     ])
   ]);

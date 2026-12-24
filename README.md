@@ -1,6 +1,6 @@
 # Queryforge
 
-A static, no-build learning platform for SEO and SEM, from "what is a website" to running real client accounts. 36 courses in four stages, 397 lessons, 625 quiz questions, a 153-term glossary, 9 guided paths (including Zero to Hero, all 36 courses in order), practice exams and 8 resources (checklists, a keyword template and a client jargon translator).
+A static, no-build learning platform for SEO and SEM, from "what is a website" to running real client accounts. 36 courses in four stages, 398 lessons, 625 quiz questions, a 153-term glossary, 9 guided paths (including Zero to Hero, all 36 courses in order), practice exams and 8 resources (checklists, a keyword template and a client jargon translator).
 
 Live site: https://p00rmans.github.io/queryforge/
 
@@ -23,6 +23,7 @@ js/data/helpers.js    data model docs + L() S() Q() helpers
 js/data/course-*.js   one file per course
 js/data/meta.js       instructors, paths, resources, glossary, sample testimonials
 js/data/meta-extra.js stages, course order, extra paths, resources and glossary terms
+js/data/sources.js    lessons whose time-sensitive facts were checked, with official links
 js/core.js            store, derived data, search, theme, router
 js/views.js           every page
 js/main.js            global actions and boot

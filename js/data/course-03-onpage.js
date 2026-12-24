@@ -91,8 +91,8 @@
       Q('Which URL is best?', ['/p?id=48&x=2', '/Trail_Running_Shoes', '/running-shoes/trail', '/a/b/c/d/e/f/shoes'], 2, 'It is short, readable, lowercase and hyphenated.'),
       Q('What should you do if you must change a ranking URL?', ['Delete the old page and publish a new one', 'Use a 301 redirect and update links', 'Do nothing and let Google work it out', 'Block the old URL in robots.txt'], 1, 'A 301 passes signals to the new URL.'),
       Q('What is the right alt text for a decorative image?', ['A string of keywords about the page', 'Empty alt attribute', 'The words \'click here\'', 'A copy of the page title'], 1, 'Decorative images should have alt="" so screen readers skip them.'),
-      Q('Which anchor text is best for an internal link?', ['click here', 'read more', 'technical SEO audit checklist', 'link'], 2, 'Descriptive anchors tell users and engines about the destination.'),
-      Q('What is an orphan page?', ['A page that contains no images', 'A page with no internal links pointing to it', 'A page that has many internal links', 'A page carrying a noindex tag'], 1, 'Orphans are hard to discover and receive little internal authority.')
+      Q('Which anchor text is best for an internal link?', ['click here to read more', 'our latest blog article', 'technical SEO audit checklist', 'this page on our website'], 2, 'Descriptive anchors tell users and engines about the destination.'),
+      Q('What is an orphan page?', ['A page that returns a 404 error to every visitor', 'A page with no internal links pointing to it', 'A page that links out but has no outbound images', 'A page listed in the sitemap but marked noindex'], 1, 'Orphans are hard to discover and receive little internal authority.')
     ]),
     S('Optimizing content in practice', [
       L('An on-page optimization workflow', 10,

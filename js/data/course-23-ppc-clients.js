@@ -31,11 +31,11 @@
         ['Review recommendations in an account and mark each: apply, edit, ignore', 'Check auto-apply settings', 'Write the "optimization score" explanation for a client'],
         ['Recommendations are suggestions, not orders', 'Disable risky auto-apply', 'Optimization score is not profit'])
     ], [
-      Q('What should you check first in an inherited account?', ['Access and conversion tracking', 'The logo', 'Competitor ads', 'The optimization score'], 0, 'Without correct tracking, optimization is guesswork.'),
-      Q('Why calculate wasted spend?', ['It shows clear value for fixes', 'It is required by Google', 'It lowers CPC', 'It removes ads'], 0, 'It gives a concrete number to justify changes.'),
-      Q('What does Change history show?', ['Who changed what and when', 'Competitor bids', 'Search volumes', 'Backlinks'], 0, 'It helps you understand past actions.'),
-      Q('The optimization score measures:', ['Profit', 'How many recommendations you applied or addressed', 'ROAS', 'Quality Score'], 1, 'It is not a performance or profit measure.'),
-      Q('Auto-apply recommendations should:', ['Always be on', 'Be reviewed and limited to safe changes', 'Control the budget', 'Change keywords automatically'], 1, 'Unchecked automation can raise spend or change targeting.')
+      Q('What should you check first in an inherited account?', ['Access and conversion tracking', 'Ad copy and headline style', 'Competitor ads and offers', 'The optimization score'], 0, 'Without correct tracking, optimization is guesswork.'),
+      Q('Why calculate wasted spend?', ['It shows clear value for fixes', 'Google asks for it before approval', 'It lowers every bid automatically', 'It removes poor ads on its own'], 0, 'It gives a concrete number to justify changes.'),
+      Q('What does Change history show?', ['Who changed what and when', 'Competitor bid changes over time', 'Search volume trends by month', 'New backlinks to the landing page'], 0, 'It helps you understand past actions.'),
+      Q('The optimization score measures:', ['How much profit each advertising dollar has earned', 'How many recommendations you applied or addressed', 'The average Quality Score of keywords', 'How much of the budget was spent'], 1, 'It is not a performance or profit measure.'),
+      Q('Auto-apply recommendations should:', ['Stay on for every type of change', 'Be reviewed and limited to safe changes', 'Be trusted to set the client\'s budget', 'Add new keywords without any review'], 1, 'Unchecked automation can raise spend or change targeting.')
     ]),
     S('Budgets, pacing and reporting', [
       L('Budgets, pacing and forecasting', 11,
@@ -62,17 +62,17 @@
         ['Client usually pays Google directly', 'Your fee is separate from ad spend', 'Get budget changes approved in writing'],
         { say: ['"The ad budget goes straight to Google. Our management fee is separate. Here is how both will appear on your statements."'] })
     ], [
-      Q('How much can Google spend on a single day compared with the daily budget?', ['Exactly the budget', 'Up to twice the daily budget', 'Half', 'Unlimited'], 1, 'Daily spend can reach 2x the budget but monthly spend is capped.'),
+      Q('How much can Google spend on a single day compared with the daily budget?', ['Never more than the daily budget', 'Up to twice the daily budget', 'Up to half of the monthly budget', 'Any amount if demand is high'], 1, 'Daily spend can reach 2x the budget but monthly spend is capped.'),
       Q('A forecast with $2.50 CPC, 4% CVR and $3,000 budget yields about:', ['12 conversions', '48 conversions', '120 conversions', '480 conversions'], 1, '3,000 ÷ 2.5 = 1,200 clicks × 4% = 48.'),
-      Q('What should lead a PPC report?', ['CTR only', 'Conversions, cost per conversion and revenue or ROAS', 'Impressions only', 'Screenshots'], 1, 'Business outcomes come first.'),
+      Q('What should lead a PPC report?', ['Click-through rate and impressions for each ad variation', 'Conversions, cost per conversion and revenue or ROAS', 'Impressions and average position', 'Screenshots of the account settings'], 1, 'Business outcomes come first.'),
       Q('Who usually pays Google for ads?', ['The client directly', 'The agency secretly', 'Nobody', 'The website host'], 0, 'The management fee to the agency is separate.'),
-      Q('Before raising a budget you should:', ['Get written approval from the client', 'Do it quietly', 'Wait a year', 'Delete the campaign'], 0, 'It avoids billing surprises.')
+      Q('Before raising a budget you should:', ['Get written approval from the client', 'Make the change and mention it later', 'Wait until next year\'s planning', 'Pause the campaigns for a week first'], 0, 'It avoids billing surprises.')
     ]),
     S('Lead gen and ecommerce specifics', [
       L('Improving lead quality and tracking calls', 11,
         ['Define a good lead', 'Track phone calls', 'Feed outcomes back to Google'],
         ['Not all leads are equal. Define a **qualified lead** with the client (location, budget, service type). Add qualifying questions to forms, use negative keywords to remove job seekers and freebie hunters, and adjust ad copy to attract the right people (including prices or minimums).',
-         'For phone calls: use **call extensions/assets**, **call-only ads**, and call tracking numbers; set a minimum call length (for example 60 seconds) as a conversion. Ask the client to mark leads as qualified, won or lost in a CRM and import those results into Google Ads (offline conversions) so the system learns what a good lead is.'],
+         'For phone calls: use **call assets** on responsive search ads and call tracking numbers (call-only ads can no longer be created and stop getting impressions in February 2027, so migrate any you inherit); set a minimum call length (for example 60 seconds) as a conversion. Ask the client to mark leads as qualified, won or lost in a CRM and import those results into Google Ads (offline conversions) so the system learns what a good lead is.'],
         ['A roofing company counts every form as a lead. Sales say half are renters or too far away. The agency adds a ZIP code question, a "homeowners" qualifier and imports "won jobs". Cost per won job drops 30%.'],
         ['Write a definition of a qualified lead for a business you pick', 'List three form questions that improve quality', 'Plan how the client will feed back lead status'],
         ['Define quality with the client', 'Track calls with minimum duration', 'Import offline outcomes']),
@@ -91,10 +91,10 @@
         ['Create a seasonal calendar for a client', 'Plan a budget ramp-up', 'Write a pre-peak email to the client'],
         ['Plan peaks weeks in advance', 'Expect higher CPCs', 'Document learnings'])
     ], [
-      Q('A qualified lead is best defined:', ['Alone by you', 'Together with the client', 'By Google', 'By a random number'], 1, 'The client knows what a good customer looks like.'),
+      Q('A qualified lead is best defined:', ['By you, without asking the client', 'Together with the client', 'By Google\'s automatic scoring', 'By how long the form took'], 1, 'The client knows what a good customer looks like.'),
       Q('A good minimum call length for a phone conversion could be:', ['0 seconds', 'About 60 seconds', '24 hours', 'No conversions'], 1, 'It filters accidental or irrelevant calls.'),
-      Q('Why use custom labels in Shopping?', ['To segment products by margin or performance', 'To remove images', 'To write ads', 'To change domains'], 0, 'They allow different goals and bids.'),
-      Q('ROAS 3 with a 30% margin means:', ['Excellent profit', 'Roughly break-even before other costs', 'A loss of 90%', 'No sales'], 1, 'At 30% margin, break-even ROAS is about 3.3.'),
+      Q('Why use custom labels in Shopping?', ['To segment products by margin or performance', 'To replace product images that shoppers ignore', 'To write the ad headlines', 'To change the store domain'], 0, 'They allow different goals and bids.'),
+      Q('ROAS 3 with a 30% margin means:', ['A strong profit on every sale after all costs', 'Roughly break-even before other costs', 'A loss of about 90 percent', 'A 30 percent return on spend'], 1, 'At 30% margin, break-even ROAS is about 3.3.'),
       Q('When should you prepare for a peak season?', ['Weeks ahead', 'On the day', 'After it ends', 'Never'], 0, 'Bidding and creative need time.')
     ]),
     S('Policies, suspensions and disasters', [
@@ -123,10 +123,10 @@
         { say: ['"It is normal for competitors to bid on your name. We can protect your brand search for very little, or test whether you need to."'] })
     ], [
       Q('Where do you see the exact reason for a disapproved ad?', ['Policy manager', 'Search terms report', 'Keyword Planner', 'Merchant feed only'], 0, 'It lists policy issues and reasons.'),
-      Q('What should you NOT do after an account suspension?', ['Fix the cause', 'Create new accounts to bypass it', 'Appeal honestly', 'Inform the client'], 1, 'Circumventing can lead to permanent bans.'),
-      Q('Clicking a competitor\'s ads on purpose is:', ['Allowed', 'Against policy and a bad idea', 'Required', 'Free'], 1, 'It can harm your account and is unethical.'),
+      Q('What should you NOT do after an account suspension?', ['Read the policy notice closely', 'Create new accounts to bypass it', 'Appeal with an honest account', 'Tell the client what happened'], 1, 'Circumventing can lead to permanent bans.'),
+      Q('Clicking a competitor\'s ads on purpose is:', ['Allowed if done from home', 'Against policy and a bad idea', 'A normal way to research rivals', 'Free, so it causes no harm'], 1, 'It can harm your account and is unethical.'),
       Q('A cost-effective defense against competitors bidding on your name is:', ['A brand campaign', 'Deleting your site', 'Buying links', 'Switching domains'], 0, 'Brand clicks are usually cheap and relevant.'),
-      Q('Before resubmitting a disapproved ad you should:', ['Fix the underlying issue', 'Change one comma', 'Ignore it', 'Create ten copies'], 0, 'Repeated violations can lead to suspension.')
+      Q('Before resubmitting a disapproved ad you should:', ['Fix the underlying issue', 'Change one comma and resend', 'Submit it again unchanged', 'Copy it into ten new ads'], 0, 'Repeated violations can lead to suspension.')
     ])
   ]);
 })();

@@ -45,11 +45,11 @@
         ['Hosting is renting space on an always-on server', 'HTTPS encrypts traffic; the padlock means secure', 'Fix mixed content so pages are not blocked or broken'],
         { oops: 'Promising a client "faster rankings by changing hosting". Hosting can improve speed, but it is not a magic ranking button.' })
     ], [
-      Q('What is the internet?', ['A single big computer in the USA', 'A worldwide network of connected computers', 'The same as Google', 'A type of web browser'], 1, 'The internet is a network of networks that connects computers around the world.'),
-      Q('Which comparison best describes a browser and a server?', ['A customer and a kitchen that serves them', 'Two kinds of search engine', 'A phone and a battery', 'Two types of website'], 0, 'The browser asks, the server answers, like ordering at a restaurant.'),
+      Q('What is the internet?', ['One very large computer that stores all websites', 'A worldwide network of connected computers', 'Another name for Google\'s search index', 'The program you use to view web pages'], 1, 'The internet is a network of networks that connects computers around the world.'),
+      Q('Which comparison best describes a browser and a server?', ['A customer and a kitchen that serves them', 'A search engine and the sites it lists', 'A phone and the charger that powers it', 'A shop window and the street outside'], 0, 'The browser asks, the server answers, like ordering at a restaurant.'),
       Q('In the URL https://shop.example.com/blog/tips, what is the domain name?', ['shop', 'https', 'example.com', '/blog/tips'], 2, 'The domain name is example.com. "shop" is a subdomain and /blog/tips is the path.'),
-      Q('What does DNS do?', ['Makes websites faster', 'Turns domain names into IP addresses', 'Writes web pages', 'Encrypts passwords'], 1, 'DNS works like a phone book that translates names into numbers computers use.'),
-      Q('What does the padlock in the address bar mean?', ['The page is free', 'The page uses an encrypted HTTPS connection', 'The page is hidden from Google', 'The page cannot be copied'], 1, 'The padlock shows that the connection between the browser and the site is encrypted.')
+      Q('What does DNS do?', ['Stores a copy of each page to load it faster', 'Turns domain names into IP addresses', 'Checks a website for viruses before it loads', 'Encrypts the connection between two computers'], 1, 'DNS works like a phone book that translates names into numbers computers use.'),
+      Q('What does the padlock in the address bar mean?', ['The website has been approved by Google', 'The page uses an encrypted HTTPS connection', 'The business behind the site is verified', 'The page is safe from every kind of scam'], 1, 'The padlock shows that the connection between the browser and the site is encrypted.')
     ]),
     S('What a web page is made of', [
       L('HTML: the skeleton of every page', 10,
@@ -84,11 +84,11 @@
         ['View source shows what the server sent', 'DevTools shows the live page and its files', 'A quick look at the code answers many client questions'],
         { say: ['"I checked the page code, and I can see exactly where this is coming from. Give me a moment to confirm."'] })
     ], [
-      Q('What does HTML do?', ['Makes the page respond to clicks', 'Labels the content and structure of a page', 'Stores the website', 'Encrypts the connection'], 1, 'HTML labels what each piece of content is: headings, paragraphs, links and images.'),
+      Q('What does HTML do?', ['Controls the colors, spacing and fonts of a page', 'Labels the content and structure of a page', 'Stores visitor data on the web server', 'Secures the connection between browser and site'], 1, 'HTML labels what each piece of content is: headings, paragraphs, links and images.'),
       Q('Which pair is matched correctly?', ['CSS = looks, JavaScript = behavior', 'CSS = behavior, JavaScript = looks', 'CSS = hosting, JavaScript = domain', 'CSS = security, JavaScript = DNS'], 0, 'CSS styles the page; JavaScript adds behavior and interactivity.'),
-      Q('Why can too much JavaScript hurt a website?', ['It makes URLs longer', 'It must be downloaded and run, which slows pages', 'It removes the padlock', 'It blocks images'], 1, 'Large scripts take time to load and run, especially on phones.'),
+      Q('Why can too much JavaScript hurt a website?', ['It makes every URL longer and harder to share', 'It must be downloaded and run, which slows pages', 'It removes the padlock from the address bar', 'It prevents images from being uploaded'], 1, 'Large scripts take time to load and run, especially on phones.'),
       Q('Which key combination usually opens "view source" on Windows?', ['Ctrl+U', 'Ctrl+P', 'Alt+F4', 'Ctrl+Z'], 0, 'Ctrl+U opens the raw page source in most browsers.'),
-      Q('Before promising a client a technical change on their platform, you should:', ['Promise it and figure it out later', 'Check whether the platform supports it', 'Ask them to switch platforms', 'Skip it'], 1, 'Platforms differ, so checking first prevents embarrassing reversals.')
+      Q('Before promising a client a technical change on their platform, you should:', ['Promise it first and work out the method later', 'Check whether the platform supports it', 'Ask the client to move to another platform', 'Check how one competitor built their site'], 1, 'Platforms differ, so checking first prevents embarrassing reversals.')
     ]),
     S('How search works and what SEO and PPC people do', [
       L('A search engine is a giant library', 9,
@@ -127,7 +127,7 @@
       Q('Who pays when someone clicks an organic result?', ['The website owner pays Google', 'The searcher pays', 'Nobody pays for the click', 'The browser'], 2, 'Organic clicks are free. Only paid ads charge per click.'),
       Q('PPC stands for:', ['Page Position Control', 'Pay-Per-Click', 'Public Page Count', 'Paid Product Catalog'], 1, 'PPC means you pay each time someone clicks your ad.'),
       Q('A client says "we want SEM". The best response is to:', ['Start building links', 'Ask what they mean by SEM', 'Quote a price immediately', 'Ignore it'], 1, 'The term is ambiguous, so confirm whether they mean paid ads, SEO or both.'),
-      Q('Which task belongs mainly to a PPC specialist?', ['Adding negative keywords to ad campaigns', 'Writing alt text for images only', 'Buying a domain', 'Installing SSL certificates'], 0, 'Negative keywords stop ads showing for unwanted searches and are a daily PPC task.')
+      Q('Which task belongs mainly to a PPC specialist?', ['Adding negative keywords to ad campaigns', 'Writing alt text for images on the blog', 'Fixing broken links found by a crawler', 'Claiming and updating directory citations'], 0, 'Negative keywords stop ads showing for unwanted searches and are a daily PPC task.')
     ])
   ]);
 })();

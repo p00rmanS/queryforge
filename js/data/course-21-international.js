@@ -30,11 +30,11 @@
         ['Check a multi-country site for banners or forced redirects', 'List the local details you would adapt', 'Write the banner text'],
         ['Localize currency, shipping and legal details', 'Do not force IP-based redirects', 'Suggest, do not force'])
     ], [
-      Q('What is the difference between language and country targeting?', ['Language targets speakers; country targets people in a place with local details', 'They are identical', 'Language is paid, country is free', 'Country is only for ads'], 0, 'A language can span many countries.'),
+      Q('What is the difference between language and country targeting?', ['Language targets speakers; country targets people in a place with local details', 'They are two names for one setting that changes only the currency shown on the page', 'Language targets a place; country targets speakers', 'Country targeting only applies to paid ads'], 0, 'A language can span many countries.'),
       Q('Which structure is usually simplest for most businesses?', ['Subdirectories', 'Parameters', 'Cookies', 'Separate unrelated sites'], 0, 'They share authority and are easy to manage.'),
-      Q('Why is IP-based forced redirecting risky?', ['Crawlers may not see other versions and users get frustrated', 'It speeds up the site', 'It is required', 'It adds links'], 0, 'Googlebot mostly crawls from the US.'),
+      Q('Why is IP-based forced redirecting risky?', ['Crawlers may not see other versions and users get frustrated', 'It slows servers so much that search engines remove the whole site from their index', 'It breaks the SSL certificate abroad', 'It counts every visitor twice in analytics'], 0, 'Googlebot mostly crawls from the US.'),
       Q('Which signals your target country?', ['A ccTLD like .de', 'The font', 'The color scheme', 'The logo'], 0, 'Country-code domains are a clear geographic signal.'),
-      Q('Before expanding, you should check:', ['Demand and ability to serve the market', 'Only translation cost', 'Nothing', 'Only competitor logos'], 0, 'Evidence of demand and operational readiness prevent wasted effort.')
+      Q('Before expanding, you should check:', ['Demand and ability to serve the market', 'Only the cost of translating the homepage', 'Whether competitors use a similar logo', 'Whether the domain name is short enough'], 0, 'Evidence of demand and operational readiness prevent wasted effort.')
     ]),
     S('hreflang and translation', [
       L('hreflang explained', 11,
@@ -60,11 +60,11 @@
         ['Run a crawl on an international site and check hreflang reports', 'List five mistakes and fixes', 'Create a sync checklist for updates'],
         ['Check hreflang with a crawler', 'Make real local differences', 'Maintain all versions together'])
     ], [
-      Q('What does hreflang do?', ['Boosts rankings', 'Signals which language/region version suits which user', 'Blocks pages', 'Speeds up the site'], 1, 'It helps search engines show the right version.'),
-      Q('What are return links?', ['Links back from each version to the others', 'Paid links', 'Redirects', 'Links to the homepage'], 0, 'hreflang annotations must be reciprocal.'),
+      Q('What does hreflang do?', ['Raises the rankings of a page in every country that it lists', 'Signals which language/region version suits which user', 'Translates the page for foreign visitors', 'Blocks visitors from other countries'], 1, 'It helps search engines show the right version.'),
+      Q('What are return links?', ['Links back from each version to the others', 'Paid links that country sites exchange with each other', 'Redirects from old URL versions', 'Links from each page to the homepage'], 0, 'hreflang annotations must be reciprocal.'),
       Q('The correct code for English in the UK is:', ['uk', 'en-uk', 'en-gb', 'gb-en'], 2, 'Use language en and region GB: en-gb.'),
-      Q('Localization is:', ['Only translation', 'Adapting the whole experience for a market', 'A redirect', 'A tracker'], 1, 'It includes units, currency, culture and more.'),
-      Q('Machine-translated pages should be:', ['Published unreviewed at scale', 'Reviewed by a native speaker for important pages', 'Hidden', 'Duplicated'], 1, 'Poor translation can hurt quality and trust.')
+      Q('Localization is:', ['Translating the words and nothing else', 'Adapting the whole experience for a market', 'Redirecting visitors by IP address', 'Adding a country flag to the header'], 1, 'It includes units, currency, culture and more.'),
+      Q('Machine-translated pages should be:', ['Published at scale with no review, since accuracy matters less abroad', 'Reviewed by a native speaker for important pages', 'Hidden from users but left indexable', 'Copied to every country folder as is'], 1, 'Poor translation can hurt quality and trust.')
     ]),
     S('Researching and measuring other markets', [
       L('International keyword research', 9,
@@ -89,11 +89,11 @@
         ['Create a Search Console filter for a country', 'Build a country comparison table', 'Write a milestone list for a new market'],
         ['Segment by country and language', 'Use consistent currency in comparisons', 'Report progress, not just totals'])
     ], [
-      Q('Why not translate keywords word for word?', ['People may use different words', 'It is illegal', 'It is slower', 'Tools forbid it'], 0, 'Local vocabulary and search habits differ.'),
+      Q('Why not translate keywords word for word?', ['People may use different words', 'Translated keywords break platform rules', 'Tools cannot measure translated terms', 'Translation makes pages load slower'], 0, 'Local vocabulary and search habits differ.'),
       Q('Which search engine is dominant in China?', ['Baidu', 'Bing', 'Yahoo', 'DuckDuckGo'], 0, 'Baidu is the largest local search engine in China.'),
-      Q('Local links help because they:', ['Support local relevance and trust', 'Increase page weight', 'Remove errors', 'Replace content'], 0, 'They show the site matters in that market.'),
-      Q('When comparing markets, you should:', ['Use consistent currency and baselines', 'Ignore differences', 'Compare only totals', 'Use random units'], 0, 'Fair comparisons need consistent measures.'),
-      Q('Search Console segmentation helps you to:', ['Filter data by country or version', 'Edit pages', 'Pay for ads', 'Verify DNS'], 0, 'Filters isolate performance by market.')
+      Q('Local links help because they:', ['Support local relevance and trust', 'Increase the size of local pages', 'Replace the need for local content', 'Fix crawl errors on country folders'], 0, 'They show the site matters in that market.'),
+      Q('When comparing markets, you should:', ['Use consistent currency and baselines', 'Compare raw totals in mixed currencies', 'Use a different date range for each', 'Judge every market by the largest one'], 0, 'Fair comparisons need consistent measures.'),
+      Q('Search Console segmentation helps you to:', ['Filter data by country or version', 'Edit the pages for one country', 'Set ad budgets for each region', 'Change DNS records by market'], 0, 'Filters isolate performance by market.')
     ])
   ]);
 })();

@@ -41,11 +41,11 @@
         ['Search three of a client\'s target keywords and list who actually ranks', 'Compare two competitors on pages, reviews and visible links', 'Write one realistic gap and one unrealistic one'],
         ['Compare against the sites that rank, not the ones the client names', 'Pick gaps that can be closed in months', 'Treat third-party metrics as estimates'])
     ], [
-      Q('What should you ask before starting an audit?', ['Who will implement the fixes and what the goal is', 'Nothing, just start crawling', 'Only the domain name', 'Only the budget for ads'], 0, 'An audit nobody can implement is wasted, and the goal decides what matters.'),
-      Q('In what order should technical checks usually run?', ['Crawlability, indexability, structure, speed, security, markup', 'Markup first, then everything else', 'Speed only', 'Random order'], 0, 'Problems that stop search engines from seeing the site come first.'),
-      Q('A crawler reports 300 issues. The best approach is to:', ['List all 300 in the report', 'Pick the few that matter and explain why', 'Ignore the crawler', 'Fix them in alphabetical order'], 1, 'Judgment about what matters is the value of an audit.'),
-      Q('Which problem is a search intent mismatch?', ['A blog post targeting a keyword where every result is a product page', 'A title of 55 characters', 'An image with alt text', 'A page with HTTPS'], 0, 'The page type does not match what Google shows searchers want.'),
-      Q('Who should you compare a client against?', ['The sites that actually rank for their target searches', 'Only the biggest brand in the industry', 'Nobody', 'Only the client\'s favorite rival'], 0, 'Real SERP competitors give realistic, useful comparisons.')
+      Q('What should you ask before starting an audit?', ['Who will implement the fixes and what the goal is', 'How many pages the crawler can load each hour', 'Which colors the report cover should use', 'What the client spent on ads last year'], 0, 'An audit nobody can implement is wasted, and the goal decides what matters.'),
+      Q('In what order should technical checks usually run?', ['Crawlability, indexability, structure, speed, security, markup', 'Markup, security, speed, structure, indexability, then crawlability', 'Speed first and nothing after unless asked', 'Whatever order the crawler happens to export'], 0, 'Problems that stop search engines from seeing the site come first.'),
+      Q('A crawler reports 300 issues. The best approach is to:', ['Paste all 300 into the report unfiltered', 'Pick the few that matter and explain why', 'Fix them one by one in alphabetical order', 'Report only the total and the health score'], 1, 'Judgment about what matters is the value of an audit.'),
+      Q('Which problem is a search intent mismatch?', ['A blog post targeting a keyword where every result is a product page', 'A product page ranking for a keyword where every result is also a product page', 'A title of 55 characters on a service page', 'A secure page with descriptive alt text'], 0, 'The page type does not match what Google shows searchers want.'),
+      Q('Who should you compare a client against?', ['The sites that actually rank for their target searches', 'Only the largest national brand in the whole industry, even if it never ranks locally', 'Whichever business the client dislikes most', 'Sites with the same platform and theme'], 0, 'Real SERP competitors give realistic, useful comparisons.')
     ]),
     S('From findings to a plan', [
       L('Prioritizing: impact, effort and severity', 10,
@@ -76,10 +76,10 @@
         { oops: 'Promising "traffic will double in 90 days" in a forecast. If it does not, that sentence is the only thing the client will remember.' })
     ], [
       Q('Which finding should go first?', ['High impact, low effort', 'Low impact, high effort', 'Low impact, low effort', 'The one listed alphabetically'], 0, 'Quick wins give the biggest payoff for the least work.'),
-      Q('Which recommendation is strongest?', ['"Improve speed."', '"Convert the 3 MB hero image to WebP at about 150 KB and retest LCP."', '"Fix the site."', '"Do better SEO."'], 1, 'It states what, where, how and how to test.'),
-      Q('What should every recommendation include?', ['Problem, example, reason, fix, test and owner', 'Only a title', 'Only a deadline', 'A guarantee'], 0, 'These parts let someone act without guessing.'),
-      Q('A good forecast is stated as:', ['A range with assumptions', 'An exact number', 'A guarantee', 'A secret'], 0, 'Ranges and assumptions are honest about uncertainty.'),
-      Q('Why check the client\'s capacity before building a roadmap?', ['The plan must fit the people who will do the work', 'To reduce the price', 'Google requires it', 'It speeds up crawling'], 0, 'A plan nobody has time to follow does not get done.')
+      Q('Which recommendation is strongest?', ['"Improve overall page speed across the whole site as soon as possible next quarter."', '"Convert the 3 MB hero image to WebP at about 150 KB and retest LCP."', '"Optimize the images on the site."', '"Review Core Web Vitals regularly."'], 1, 'It states what, where, how and how to test.'),
+      Q('What should every recommendation include?', ['Problem, example, reason, fix, test and owner', 'Tool name, screenshot, export date and severity score', 'Deadline, price and a guarantee', 'Keyword, volume and difficulty'], 0, 'These parts let someone act without guessing.'),
+      Q('A good forecast is stated as:', ['A range with assumptions', 'One exact number to the last visit', 'A guarantee backed by a refund', 'A figure with assumptions hidden'], 0, 'Ranges and assumptions are honest about uncertainty.'),
+      Q('Why check the client\'s capacity before building a roadmap?', ['The plan must fit the people who will do the work', 'So the quoted price can be lowered to win the work', 'So Google will crawl the site sooner', 'So the report can skip priorities'], 0, 'A plan nobody has time to follow does not get done.')
     ]),
     S('Presenting and following through', [
       L('Structuring the audit document or deck', 10,
@@ -108,11 +108,11 @@
         ['Build a tracker with columns: item, owner, due, status, verified', 'Plan the before and after metrics you will compare', 'Write two sentences reporting a result without overclaiming'],
         ['Verify every fix yourself', 'Compare against your baseline with dates', 'Report misses honestly'])
     ], [
-      Q('What should go on the first page of an audit report?', ['An executive summary with the top findings and priorities', 'The full crawl export', 'Glossary only', 'Screenshots with no text'], 0, 'Decision makers read the first page first.'),
-      Q('A developer says "the redirect chain does not matter." The best response is:', ['Argue loudly', 'Show the evidence and propose a specific fix', 'Give up', 'Delete the finding'], 1, 'Evidence and calm collaboration resolve disagreements.'),
-      Q('Why verify fixes yourself?', ['Fixes sometimes go live partially or incorrectly', 'It is a Google rule', 'Developers are lazy', 'It lowers the cost'], 0, 'Re-crawling and testing catches missed or broken implementations.'),
-      Q('When reporting results after changes you should:', ['Claim every improvement as proof of your work', 'Compare to the baseline and note other factors', 'Hide misses', 'Avoid numbers'], 1, 'SEO results lag and other factors change, so be careful about causes.'),
-      Q('How should an audit presentation end?', ['With clear next steps: who, what and when', 'With a long silence', 'With a price increase', 'With more findings'], 0, 'Decisions and owners turn findings into action.')
+      Q('What should go on the first page of an audit report?', ['An executive summary with the top findings and priorities', 'The full export of every crawled URL with its status code and size', 'A glossary of technical terms', 'Screenshots from each audit tool'], 0, 'Decision makers read the first page first.'),
+      Q('A developer says "the redirect chain does not matter." The best response is:', ['Insist loudly until they give in', 'Show the evidence and propose a specific fix', 'Drop the finding from the report', 'Ask the client to replace them'], 1, 'Evidence and calm collaboration resolve disagreements.'),
+      Q('Why verify fixes yourself?', ['Fixes sometimes go live partially or incorrectly', 'It is a formal requirement in Google\'s documentation', 'Developers usually hide their work', 'It reduces the cost of the audit'], 0, 'Re-crawling and testing catches missed or broken implementations.'),
+      Q('When reporting results after changes you should:', ['Credit every improvement entirely to your own changes', 'Compare to the baseline and note other factors', 'Report only the metrics that rose', 'Skip numbers and describe the feel'], 1, 'SEO results lag and other factors change, so be careful about causes.'),
+      Q('How should an audit presentation end?', ['With clear next steps: who, what and when', 'With a long list of extra findings', 'With a proposal to raise your fee', 'With the full crawl export on screen'], 0, 'Decisions and owners turn findings into action.')
     ])
   ]);
 })();

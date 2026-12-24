@@ -31,10 +31,10 @@
         ['Send business outcomes back to platforms', 'Track calls', 'Reconcile regularly'])
     ], [
       Q('A trigger defines:', ['When a tag fires', 'The price', 'The domain', 'The bid'], 0, 'It sets the firing conditions.'),
-      Q('Before publishing GTM changes you should:', ['Test in Preview mode', 'Skip testing', 'Delete tags', 'Ignore errors'], 0, 'Preview mode catches mistakes.'),
-      Q('Enhanced conversions use:', ['Hashed first-party data', 'Raw passwords', 'Random numbers', 'Competitor data'], 0, 'Hashing protects the data while improving matching.'),
-      Q('Offline conversion imports need:', ['A stored click ID such as GCLID', 'A new domain', 'A bigger budget', 'No data'], 0, 'The click ID links sales to ads.'),
-      Q('Large unexplained gaps between platform and backend conversions indicate:', ['Possibly broken tracking', 'Perfect tracking', 'Lower costs', 'Better SEO'], 0, 'Investigate tracking.')
+      Q('Before publishing GTM changes you should:', ['Test in Preview mode', 'Publish and watch live data', 'Delete the unused triggers', 'Clear the browser cache'], 0, 'Preview mode catches mistakes.'),
+      Q('Enhanced conversions use:', ['Hashed first-party data', 'Hashed versions of card numbers', 'Third-party cookie lists', 'Visitor passwords in plain text'], 0, 'Hashing protects the data while improving matching.'),
+      Q('Offline conversion imports need:', ['A stored click ID such as GCLID', 'A new conversion action for each salesperson', 'A minimum monthly budget', 'A call center recording'], 0, 'The click ID links sales to ads.'),
+      Q('Large unexplained gaps between platform and backend conversions indicate:', ['Possibly broken tracking', 'Healthy attribution settings', 'Lower advertising costs', 'Stronger organic rankings'], 0, 'Investigate tracking.')
     ]),
     S('Attribution models', [
       L('How attribution works', 9,
@@ -61,9 +61,9 @@
     ], [
       Q('Last-click attribution gives credit to:', ['The final click', 'The first click', 'All equally', 'Nobody'], 0, 'Final touchpoint receives all credit.'),
       Q('Which is the default in Google Ads and GA4?', ['Data-driven', 'Last click only', 'First click only', 'Linear'], 0, 'Data-driven is the default where eligible.'),
-      Q('Platform-reported conversions across channels often:', ['Add up to more than actual orders', 'Equal orders exactly', 'Are always zero', 'Are hidden'], 0, 'Each platform claims credit.'),
-      Q('A longer sales cycle needs:', ['A longer conversion window', 'A shorter window', 'No window', 'Fewer ads'], 0, 'Window should match buying time.'),
-      Q('What best reveals true incremental impact?', ['Holdout or geo tests', 'Page titles', 'Font size', 'Color'], 0, 'Controlled experiments measure lift.')
+      Q('Platform-reported conversions across channels often:', ['Add up to more than actual orders', 'Undercount the orders the store really took', 'Undercount every single sale', 'Exclude repeat customers'], 0, 'Each platform claims credit.'),
+      Q('A longer sales cycle needs:', ['A longer conversion window', 'A shorter conversion window', 'No conversion window at all', 'A daily budget cap'], 0, 'Window should match buying time.'),
+      Q('What best reveals true incremental impact?', ['Holdout or geo tests', 'Last-click reports', 'Impression share', 'Click-through rate'], 0, 'Controlled experiments measure lift.')
     ]),
     S('A/B testing and CRO', [
       L('Forming hypotheses and prioritizing', 9,
@@ -88,8 +88,8 @@
         ['Create a test log spreadsheet', 'Plan the next quarter of tests', 'Schedule a monthly review'],
         ['CRO is a cycle', 'Losing tests teach too', 'Scale and retest'])
     ], [
-      Q('A hypothesis should include:', ['Evidence, change, metric and audience', 'Only a guess', 'Only a color', 'Only a date'], 0, 'Structured hypotheses are testable.'),
-      Q('Why avoid stopping a test early when it looks good?', ['Peeking inflates false positives', 'It costs more', 'Google bans it', 'Tools break'], 0, 'Repeated checks produce false winners.'),
+      Q('A hypothesis should include:', ['Evidence, change, metric and audience', 'A guess, a deadline and the name of the tool', 'The tool and its price', 'A color and a headline'], 0, 'Structured hypotheses are testable.'),
+      Q('Why avoid stopping a test early when it looks good?', ['Peeking inflates false positives', 'Stopping early costs extra fees', 'Ad platforms forbid early stops', 'The test tool deletes its data'], 0, 'Repeated checks produce false winners.'),
       Q('Tests should usually run for:', ['Whole weeks', 'A few minutes', 'One hour', 'Until bored'], 0, 'Weekday variation requires complete cycles.'),
       Q('ICE stands for:', ['Impact, confidence, ease', 'Ideas, content, edits', 'Input, cost, effort', 'Image, color, elements'], 0, 'A prioritization framework.'),
       Q('Losing tests are:', ['Valuable learning', 'Worthless', 'Hidden', 'Illegal'], 0, 'They show what does not work.')
@@ -120,7 +120,7 @@
       Q('CPA equals:', ['CPC / CVR', 'CVR / CPC', 'Revenue / cost', 'Clicks / cost'], 0, 'Cost per conversion = CPC / conversion rate.'),
       Q('Break-even ROAS with 40% margin is:', ['1.0', '2.0', '2.5', '4.0'], 2, '1 / 0.4 = 2.5.'),
       Q('If revenue is $20,000 and cost is $5,000, ROAS is:', ['2', '4', '5', '15'], 1, '20000 / 5000 = 4.'),
-      Q('Which margin should you use for break-even?', ['Contribution margin including fees and returns', 'Revenue only', 'Domain cost', 'Ad count'], 0, 'True profit margin avoids overstating profit.'),
+      Q('Which margin should you use for break-even?', ['Contribution margin including fees and returns', 'Total revenue before product, fee or return costs', 'Markup over the supplier price', 'Ad spend divided by clicks'], 0, 'True profit margin avoids overstating profit.'),
       Q('An LTV:CAC of 3:1 on LTV $135 allows CAC of:', ['$15', '$45', '$135', '$405'], 1, '135 / 3 = 45.')
     ])
   ]);

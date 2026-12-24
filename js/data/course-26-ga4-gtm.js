@@ -35,10 +35,10 @@
         { oops: 'Telling a client "direct traffic is people who know your brand". It is often untagged campaigns and other unknowns.' })
     ], [
       Q('What is the GA4 hierarchy from top to bottom?', ['Account, property, data stream', 'Stream, account, property', 'Property, stream, account', 'Report, account, stream'], 0, 'An account holds properties, and a property has data streams.'),
-      Q('What does enhanced measurement record automatically?', ['Scrolls, outbound clicks, site search and downloads (among others)', 'Only purchases', 'Nothing', 'Your ad budget'], 0, 'Enhanced measurement adds several common interactions without extra setup.'),
+      Q('What does enhanced measurement record automatically?', ['Scrolls, outbound clicks, site search and downloads (among others)', 'Only completed purchases, together with their order value and currency', 'Form field contents typed by visitors', 'Ad spend and cost per click'], 0, 'Enhanced measurement adds several common interactions without extra setup.'),
       Q('Which is a recommended event name?', ['generate_lead', 'Lead Form!!', 'clicked-the-thing', 'EVENT1'], 0, 'generate_lead is one of Google\'s recommended events.'),
-      Q('Why tag newsletter links with UTM parameters?', ['Otherwise email visits can show up as direct', 'It speeds up the site', 'It is required to send email', 'It blocks spam'], 0, 'Tags tell GA4 the true source and medium.'),
-      Q('A key event is:', ['An event marked as important to the business', 'Any page view', 'A server error', 'A blocked cookie'], 0, 'Key events are the few events that represent real goals.')
+      Q('Why tag newsletter links with UTM parameters?', ['Otherwise email visits can show up as direct', 'Untagged links will not open in email apps', 'Tags stop messages landing in spam', 'Analytics deletes visits without tags'], 0, 'Tags tell GA4 the true source and medium.'),
+      Q('A key event is:', ['An event marked as important to the business', 'Any page view recorded anywhere on the website', 'An error that stops a tag firing', 'A cookie the visitor accepted'], 0, 'Key events are the few events that represent real goals.')
     ]),
     S('Google Tag Manager', [
       L('Containers, workspaces and versions', 9,
@@ -74,11 +74,11 @@
         ['Use Preview mode to test a tag on your practice site', 'Find the same event in DebugView', 'Write a pre-publish checklist of five checks'],
         ['Always test in Preview before publishing', 'DebugView confirms the event reached GA4', 'Retest on mobile and on the live site'])
     ], [
-      Q('What is a Tag Manager container?', ['A place that holds all tags for one website', 'A type of cookie', 'A web host', 'A browser'], 0, 'You install the container once and manage tags inside it.'),
-      Q('Which trigger would fire on phone links like tel:+15550142?', ['A click trigger where Click URL starts with tel:', 'A scroll trigger', 'A timer trigger', 'A page load trigger'], 0, 'Link click triggers can match the URL prefix.'),
+      Q('What is a Tag Manager container?', ['A place that holds all tags for one website', 'A cookie that stores each visitor\'s data across sites', 'The server that hosts the website', 'A folder of reports in GA4'], 0, 'You install the container once and manage tags inside it.'),
+      Q('Which trigger would fire on phone links like tel:+15550142?', ['A click trigger where Click URL starts with tel:', 'A page view trigger that fires whenever the contact page loads', 'A timer trigger set to 30 seconds', 'A page view trigger on the contact page'], 0, 'Link click triggers can match the URL prefix.'),
       Q('Why can a GA4 tag in both site code and Tag Manager be a problem?', ['It can double count visits', 'It makes the site more secure', 'It blocks ads', 'It removes cookies'], 0, 'Two copies of the same tracking send the data twice.'),
       Q('Which tool shows tags firing while you browse your site?', ['Preview mode', 'Search Console', 'The robots.txt report', 'Looker Studio'], 0, 'Preview mode shows tags, triggers and variables in real time.'),
-      Q('Before publishing a Tag Manager change you should:', ['Test it in Preview and DebugView', 'Publish immediately', 'Delete older versions', 'Turn off GA4'], 0, 'Testing catches broken or duplicate tracking.')
+      Q('Before publishing a Tag Manager change you should:', ['Test it in Preview and DebugView', 'Publish it and check reports next month', 'Delete earlier versions to avoid mix-ups', 'Pause GA4 until the change is live'], 0, 'Testing catches broken or duplicate tracking.')
     ]),
     S('Measurement that matters', [
       L('UTM parameters and campaign tagging', 9,
@@ -106,10 +106,10 @@
         ['Build a free-form exploration with landing page and key events', 'Build a three-step funnel', 'Connect GA4 to Looker Studio and create a one-page dashboard'],
         ['Explorations answer specific questions', 'Dashboards should be simple and annotated', 'Audiences must respect consent'])
     ], [
-      Q('Which is a valid UTM URL piece?', ['?utm_source=newsletter&utm_medium=email', '?source newsletter', '#utm_medium', 'utm=email'], 0, 'UTM parameters are query parameters with names such as utm_source.'),
-      Q('Why must internal links not use UTM tags?', ['They start a new session and overwrite the real source', 'They break HTTPS', 'They delete cookies', 'They are illegal'], 0, 'Internal UTMs corrupt attribution.'),
-      Q('What is the most reliable way to track a successful form submission?', ['A data layer event pushed on success', 'Any click on the submit button', 'A page scroll', 'The page title'], 0, 'A success event avoids counting failed submissions.'),
-      Q('Why include a transaction ID with purchases?', ['To prevent duplicate counting', 'To change prices', 'To speed up the site', 'To hide orders'], 0, 'The same ID prevents the same order being counted twice.'),
+      Q('Which is a valid UTM URL piece?', ['?utm_source=newsletter&utm_medium=email', '?source newsletter&medium email', '#utm_source:newsletter;medium:email', '?utm=newsletter_email_campaign'], 0, 'UTM parameters are query parameters with names such as utm_source.'),
+      Q('Why must internal links not use UTM tags?', ['They start a new session and overwrite the real source', 'They break the secure connection between two pages of the site', 'They delete the visitor\'s cookies', 'They are blocked by every browser'], 0, 'Internal UTMs corrupt attribution.'),
+      Q('What is the most reliable way to track a successful form submission?', ['A data layer event pushed on success', 'A click trigger on the submit button', 'A scroll trigger at the form', 'A page view of the contact page'], 0, 'A success event avoids counting failed submissions.'),
+      Q('Why include a transaction ID with purchases?', ['To prevent duplicate counting', 'To update the product price', 'To load the receipt page faster', 'To hide the order from reports'], 0, 'The same ID prevents the same order being counted twice.'),
       Q('Which GA4 feature shows where users drop out between steps?', ['Funnel exploration', 'Robots.txt report', 'Page speed test', 'Sitemap'], 0, 'A funnel exploration lists the steps and drop-off.')
     ]),
     S('Quality checks and data you can trust', [
@@ -139,11 +139,11 @@
         ['Consent affects what is measured', 'Numbers are close, not identical', 'Backend data is the truth for orders and leads'],
         { say: ['"These tools measure slightly differently, so we watch the trend and use your order records as the source of truth."'] })
     ], [
-      Q('What can cause leads to be counted twice in GA4?', ['Two triggers or two tags firing for one action', 'Using HTTPS', 'Mobile phones', 'A short domain'], 0, 'Duplicate triggers or installations double count.'),
-      Q('When is cross-domain measurement needed?', ['When customers move between your own domains in one journey', 'Only for ecommerce', 'Never', 'Only for blogs'], 0, 'It keeps one visit as one session across domains.'),
-      Q('Why add a payment gateway to unwanted referrals?', ['It can steal credit from the real source', 'It speeds up payments', 'It deletes data', 'It blocks fraud'], 0, 'Otherwise it appears as the source of the purchase.'),
-      Q('Which is the best statement about analytics accuracy?', ['Numbers are close but not identical across tools', 'All tools match perfectly', 'Analytics is always wrong', 'Only ads data is correct'], 0, 'Consent, blockers and definitions create differences.'),
-      Q('What is a sign of a tracking problem when comparing sources?', ['A gap of about 50 percent between CRM leads and GA4 events', 'A gap of one lead', 'No data at all for a holiday', 'Both showing the same'], 0, 'Large gaps suggest double counting or missing tracking.')
+      Q('What can cause leads to be counted twice in GA4?', ['Two triggers or two tags firing for one action', 'Visitors using mobile phones on slow connections', 'Visitors using mobile phones', 'A sitemap with two entries'], 0, 'Duplicate triggers or installations double count.'),
+      Q('When is cross-domain measurement needed?', ['When customers move between your own domains in one journey', 'Whenever any page on your site links out to any other website at all', 'Whenever a page links to any other site', 'When visitors use two devices'], 0, 'It keeps one visit as one session across domains.'),
+      Q('Why add a payment gateway to unwanted referrals?', ['It can steal credit from the real source', 'It makes payments process faster', 'It removes purchases from reports', 'It blocks fraudulent card orders'], 0, 'Otherwise it appears as the source of the purchase.'),
+      Q('Which is the best statement about analytics accuracy?', ['Numbers are close but not identical across tools', 'All tools should match exactly when set up correctly', 'Analytics numbers are meaningless', 'Only ad platform data is accurate'], 0, 'Consent, blockers and definitions create differences.'),
+      Q('What is a sign of a tracking problem when comparing sources?', ['A gap of about 50 percent between CRM leads and GA4 events', 'A gap of one lead between CRM and GA4 over a whole month', 'A quiet day over a holiday', 'Both tools showing equal totals'], 0, 'Large gaps suggest double counting or missing tracking.')
     ])
   ]);
 })();

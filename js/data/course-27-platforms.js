@@ -42,11 +42,11 @@
         ['Check which archives are indexed on a WordPress site', 'Confirm backups exist and test a restore', 'Delete the default sample page and post'],
         ['Update, back up and limit admin access', 'Noindex low-value archives', 'Restore from a clean backup if hacked'])
     ], [
-      Q('What does the "Discourage search engines from indexing this site" setting do if checked?', ['Asks search engines not to index the site', 'Speeds up the site', 'Adds structured data', 'Creates a sitemap'], 0, 'It sends a signal to stay away. It must be off on a live site you want found.'),
+      Q('What does the "Discourage search engines from indexing this site" setting do if checked?', ['Asks search engines not to index the site', 'Makes the site private with a password', 'Removes all structured data from pages', 'Stops the sitemap from loading'], 0, 'It sends a signal to stay away. It must be off on a live site you want found.'),
       Q('How many SEO plugins should one WordPress site run?', ['One', 'Three', 'As many as possible', 'None, ever'], 0, 'Several can create duplicate titles, canonicals and sitemaps.'),
       Q('Which URL is a "post name" permalink?', ['/teeth-whitening/', '/?p=123', '/2026/03/12/', '/index.php?x=1'], 0, 'Post name URLs are readable and descriptive.'),
-      Q('What is a common cause of a slow WordPress site?', ['Huge images, heavy themes and too many plugins', 'HTTPS', 'A short domain', 'A sitemap'], 0, 'These add weight and scripts.'),
-      Q('Why are WordPress tag archive pages often a problem?', ['They can be thin pages that get indexed', 'They are illegal', 'They block mobile', 'They delete posts'], 0, 'Thin archive pages add little value and can dilute the site.')
+      Q('What is a common cause of a slow WordPress site?', ['Huge images, heavy themes and too many plugins', 'Having an XML sitemap and serving every page over HTTPS', 'A short domain with HTTPS', 'Having an XML sitemap'], 0, 'These add weight and scripts.'),
+      Q('Why are WordPress tag archive pages often a problem?', ['They can be thin pages that get indexed', 'They are forbidden by Google\'s webmaster rules', 'They break the mobile layout', 'They delete the tagged posts'], 0, 'Thin archive pages add little value and can dilute the site.')
     ]),
     S('Shopify, Wix, Squarespace and Webflow', [
       L('Shopify SEO essentials', 11,
@@ -74,11 +74,11 @@
         ['Write five questions you would ask a headless site\'s developers', 'Use view source to check a JavaScript-heavy page', 'List the SEO controls you expect in any CMS'],
         ['Webflow offers solid SEO controls', 'Headless sites need rendering checks', 'Test every platform with the same fundamentals'])
     ], [
-      Q('How does Shopify avoid duplicate content between /products/jacket and /collections/x/products/jacket?', ['With canonical tags pointing to the main product URL', 'It blocks one with robots.txt', 'It deletes one', 'It does nothing'], 0, 'Canonical tags tell search engines the preferred version.'),
-      Q('What happens when you change a Shopify product handle?', ['You can create a redirect from the old URL', 'Nothing can be done', 'The site is deleted', 'The domain changes'], 0, 'Shopify offers to add a redirect for the old handle.'),
-      Q('What is a fair statement about builders like Wix and Squarespace?', ['They are simple but give less low-level control', 'They cannot use HTTPS', 'They never have sitemaps', 'They block Google'], 0, 'Simplicity comes with limits on technical control.'),
-      Q('Before promising a technical change on a platform you should:', ['Check the platform\'s current features', 'Promise it', 'Skip the check', 'Ask the client to guess'], 0, 'Features vary and change over time.'),
-      Q('A headless site that shows empty HTML in view source needs:', ['Rendering checks and likely server-side rendering', 'More keywords', 'A new logo', 'A shorter domain'], 0, 'Content that only appears after scripts run is a risk.')
+      Q('How does Shopify avoid duplicate content between /products/jacket and /collections/x/products/jacket?', ['With canonical tags pointing to the main product URL', 'By blocking the collection URL in the robots.txt file only', 'By deleting the collection URL', 'By adding noindex to both URLs'], 0, 'Canonical tags tell search engines the preferred version.'),
+      Q('What happens when you change a Shopify product handle?', ['You can create a redirect from the old URL', 'The old URL can never be redirected anywhere afterward', 'The whole collection is removed', 'The store\'s domain name changes'], 0, 'Shopify offers to add a redirect for the old handle.'),
+      Q('What is a fair statement about builders like Wix and Squarespace?', ['They are simple but give less low-level control', 'They cannot serve any of their pages over HTTPS', 'They never generate sitemaps', 'They block Google by default'], 0, 'Simplicity comes with limits on technical control.'),
+      Q('Before promising a technical change on a platform you should:', ['Check the platform\'s current features', 'Agree to it and research it later', 'Rely on how it worked years ago', 'Ask the client to confirm it works'], 0, 'Features vary and change over time.'),
+      Q('A headless site that shows empty HTML in view source needs:', ['Rendering checks and likely server-side rendering', 'More keywords added to the title and meta tags', 'A new logo and color scheme', 'A shorter and newer domain'], 0, 'Content that only appears after scripts run is a risk.')
     ]),
     S('Choosing and changing platforms', [
       L('Choosing a platform for a client', 9,
@@ -106,10 +106,10 @@
         ['Start a change log with date, change, reason and result', 'Find out whether a site has a staging environment', 'Decide where you would add a tracking snippet and why'],
         ['Back up and test before changing', 'Use child themes or tag managers for code', 'Log every change'])
     ], [
-      Q('Which question helps decide the best platform for a client?', ['Who will edit and maintain the site?', 'What is the logo color?', 'How long is the domain?', 'Is it Tuesday?'], 0, 'Ongoing maintenance and editing needs are key.'),
-      Q('What often changes when you switch platform?', ['URLs, templates and structured data', 'The company name', 'The client\'s customers', 'Nothing'], 0, 'URL structures and templates usually change, which creates risk.'),
-      Q('What should you do before moving a site?', ['Build and test a redirect map', 'Delete the old site first', 'Change all titles', 'Turn off HTTPS'], 0, 'Redirects preserve value from old URLs.'),
-      Q('Why use a change log?', ['To know what changed when results move', 'To make files bigger', 'It is a Google rule', 'To hide errors'], 0, 'It helps explain and reverse changes.'),
+      Q('Which question helps decide the best platform for a client?', ['Who will edit and maintain the site?', 'Which theme color do you like most?', 'How many letters are in the domain?', 'Which platform do rivals advertise on?'], 0, 'Ongoing maintenance and editing needs are key.'),
+      Q('What often changes when you switch platform?', ['URLs, templates and structured data', 'The company\'s legal name and tax details', 'The customers\' home addresses', 'Only the favicon image'], 0, 'URL structures and templates usually change, which creates risk.'),
+      Q('What should you do before moving a site?', ['Build and test a redirect map', 'Delete the old site first', 'Change every page title at once', 'Turn off HTTPS during the move'], 0, 'Redirects preserve value from old URLs.'),
+      Q('Why use a change log?', ['To know what changed when results move', 'To make monthly reports look longer and busier', 'To meet a Google requirement', 'To hide mistakes from the client'], 0, 'It helps explain and reverse changes.'),
       Q('Where should custom tracking code ideally be added?', ['Through a tag manager or snippets tool', 'Directly in theme files that updates overwrite', 'In the page text', 'In robots.txt'], 0, 'This keeps code manageable and survives theme updates.')
     ])
   ]);

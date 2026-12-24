@@ -32,7 +32,7 @@
     ], [
       Q('"buy wireless earbuds free shipping" is which intent?', ['Informational', 'Navigational', 'Transactional', 'Local'], 2, 'The searcher is ready to purchase, which is transactional.'),
       Q('What is the most reliable way to confirm intent?', ['Count the characters in the keyword', 'Look at the live SERP', 'Check the estimated CPC and nothing else', 'Ask a colleague what they think it means'], 1, 'The SERP reveals what the engine has learned users want.'),
-      Q('A query whose SERP shows only product category pages needs:', ['A long blog essay on the topic', 'A matching category or product-style page', 'A press release announcing the product', 'A downloadable PDF guide'], 1, 'Format mismatch usually means the page will not rank.'),
+      Q('A query whose SERP shows only product category pages needs:', ['A long how-to article that explains the whole topic', 'A matching category or product-style page', 'A homepage rewritten around that single phrase', 'A company news post with links to the products'], 1, 'Format mismatch usually means the page will not rank.'),
       Q('Which keyword is closest to decision stage?', ['what is a crm', 'crm software comparison', 'HubSpot pricing', 'history of crm'], 2, 'Brand + pricing indicates someone close to purchase.'),
       Q('Why link awareness content to later-stage pages?', ['It slows pages down by adding more links', 'It moves readers toward conversion', 'Google requires a link from every page', 'It stops the pages from being indexed'], 1, 'Internal links connect traffic to the next step in the journey.')
     ]),
@@ -61,7 +61,7 @@
     ], [
       Q('Where can you find real queries your site already appears for?', ['Only the Keyword Planner inside Google Ads', 'Search Console Queries report', 'The sitemaps published by your competitors', 'The old meta keywords tag on each page'], 1, 'The Performance report shows the actual queries that generated impressions and clicks.'),
       Q('Why compare keyword difficulty only within one tool?', ['Tools use different proprietary models', 'Google publishes a rule forbidding cross-tool comparison', 'Scores change every hour of the day', 'Every vendor uses an identical formula'], 0, 'Each vendor\'s score is calculated differently.'),
-      Q('A high CPC usually signals:', ['Low commercial value for most advertisers', 'Strong advertiser interest and commercial value', 'That nobody is searching for the term', 'That the query is navigational'], 1, 'Advertisers pay more where clicks tend to be valuable.'),
+      Q('A high CPC usually signals:', ['Weak buyer demand and little money in the topic', 'Strong advertiser interest and commercial value', 'That organic results will not appear for the term', 'That searchers want a login page, not a product'], 1, 'Advertisers pay more where clicks tend to be valuable.'),
       Q('A content gap analysis finds:', ['Broken links that waste crawl activity', 'Keywords competitors rank for but you do not', 'Slow pages that fail Core Web Vitals', 'Duplicate titles across your templates'], 1, 'It compares ranking keyword sets between sites.'),
       Q('Which is the best source of customer language?', ['Support tickets and sales calls', 'Internal brand guidelines and style documents', 'Legal terms and conditions pages', 'Raw server logs and error reports'], 0, 'Customers describe problems in their own words, which often match search queries.')
     ]),
@@ -90,8 +90,8 @@
     ], [
       Q('Two keywords share most of the same top-ten URLs. What should you do?', ['Build two separate pages, one for each keyword', 'Target both with one page', 'Ignore both keywords as too similar', 'Redirect one of the keywords to the homepage'], 1, 'High SERP overlap means one page can satisfy both.'),
       Q('What is keyword cannibalization?', ['Using too many keywords inside one page title', 'Multiple of your pages competing for the same query', 'Competitors copying the keywords you target', 'A penalty Google applies for similar pages'], 1, 'Several similar pages split signals and confuse which page should rank.'),
-      Q('Why target long-tail keywords first on a new site?', ['They always have very high search volume', 'They are less competitive and often higher converting', 'Google only ranks long-tail terms for new sites', 'They need no content to rank'], 1, 'Specific queries are easier to win and signal clear intent.'),
-      Q('What belongs in a keyword map?', ['Only the domain name and the logo', 'URL, primary and secondary keywords, intent and priority', 'Only the names of your competitors', 'Only a count of backlinks'], 1, 'A map ties keywords to URLs and tracks priority and status.'),
+      Q('Why target long-tail keywords first on a new site?', ['Short head terms are reserved for paid advertisers', 'They are less competitive and often higher converting', 'Google tests new sites only on long queries first', 'Each one brings more traffic than a head term'], 1, 'Specific queries are easier to win and signal clear intent.'),
+      Q('What belongs in a keyword map?', ['Domain age, hosting plan, theme and plugin list', 'URL, primary and secondary keywords, intent and priority', 'Competitor names, their budgets and staff counts', 'Backlink totals, referring IPs and anchor text'], 1, 'A map ties keywords to URLs and tracks priority and status.'),
       Q('How often should you review the keyword map?', ['Never, because a map is permanent once built', 'Quarterly or on a regular schedule', 'Only when traffic drops to zero', 'Once every five years'], 1, 'Search behavior and your site change, so a regular review keeps it accurate.')
     ])
   ]);

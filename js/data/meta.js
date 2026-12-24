@@ -95,7 +95,7 @@
     ['Cumulative Layout Shift (CLS)', 'A Core Web Vital that measures unexpected movement of page content while it loads. A good score is 0.1 or less.', 'SEO'],
     ['Disavow', 'A Google tool for telling the search engine to ignore specified links. It is a last resort, mainly for manual actions.', 'SEO'],
     ['Domain authority', 'A third-party score that estimates how well a site might rank, based mostly on links. Google does not use it.', 'SEO'],
-    ['Dynamic search ads', 'Search ads whose headlines are generated from page content on your site rather than from keywords.', 'SEM'],
+    ['Dynamic search ads', 'Search ads whose headlines are generated from page content on your site rather than from keywords. Google is upgrading them to AI Max, with automatic upgrades from February 2027.', 'SEM'],
     ['E-E-A-T', 'Experience, Expertise, Authoritativeness and Trust: a framework from Google\'s quality rater guidelines for judging content quality.', 'SEO'],
     ['Exact match', 'A keyword match type that shows ads for searches with the same meaning or intent as the keyword.', 'SEM'],
     ['Featured snippet', 'A highlighted answer box at the top of results, pulling text, a list or a table from a page.', 'SEO'],

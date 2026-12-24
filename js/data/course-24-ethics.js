@@ -34,9 +34,9 @@
     ], [
       Q('Which is typically personal data?', ['An email address', 'The color blue', 'A font', 'A sitemap'], 0, 'Emails identify individuals.'),
       Q('In many regions, non-essential cookies require:', ['Consent before use', 'Nothing', 'A bigger logo', 'A shorter URL'], 0, 'Consent is a common requirement for tracking cookies.'),
-      Q('Data minimization means:', ['Collecting only what you need', 'Collecting everything', 'Deleting analytics', 'Hiding the site'], 0, 'Less data means less risk.'),
-      Q('If you suspect a data breach you should:', ['Hide it', 'Tell the client or manager immediately', 'Wait', 'Post online'], 1, 'Laws may require fast reporting.'),
-      Q('Sensitive-category remarketing is generally:', ['Restricted by platform policies', 'Encouraged', 'Required', 'Free'], 0, 'Ad platforms limit it.')
+      Q('Data minimization means:', ['Collecting only what you need', 'Collecting everything in case it is useful', 'Keeping the smallest number of web pages', 'Deleting analytics from the site entirely'], 0, 'Less data means less risk.'),
+      Q('If you suspect a data breach you should:', ['Fix it quietly yourself and record nothing', 'Tell the client or manager immediately', 'Wait to see if anyone notices', 'Post about it on social media'], 1, 'Laws may require fast reporting.'),
+      Q('Sensitive-category remarketing is generally:', ['Restricted by platform policies', 'Encouraged for better relevance', 'Required for health advertisers', 'Free of any platform limits'], 0, 'Ad platforms limit it.')
     ]),
     S('Advertising rules and honest claims', [
       L('Truthful claims, disclosures and endorsements', 10,
@@ -65,8 +65,8 @@
     ], [
       Q('If you claim "#1 rated", you should:', ['Have proof ready', 'Never mention it', 'Make it bigger', 'Hide the source'], 0, 'Unsupported claims are misleading.'),
       Q('Affiliate links should be:', ['Disclosed clearly', 'Hidden', 'Only in a footnote', 'Faked'], 0, 'Disclosures must be easy to see and understand.'),
-      Q('Fake reviews are:', ['Acceptable if small', 'Against rules and often illegal', 'Recommended', 'Free'], 1, 'They mislead consumers.'),
-      Q('Before advertising in a regulated industry you should:', ['Check policies and get approvals', 'Ignore rules', 'Copy competitor ads', 'Use all capitals'], 0, 'Approvals may be required before ads run.'),
+      Q('Fake reviews are:', ['Fine if only a few are posted', 'Against rules and often illegal', 'A normal way to launch a product', 'Allowed when competitors do it'], 1, 'They mislead consumers.'),
+      Q('Before advertising in a regulated industry you should:', ['Check policies and get approvals', 'Copy a competitor\'s approved ad', 'Launch first and fix rejections', 'Use softer words to avoid review'], 0, 'Approvals may be required before ads run.'),
       Q('Using a competitor\'s trademark in ad text can:', ['Cause policy issues', 'Always help', 'Be required', 'Guarantee conversions'], 0, 'It can violate policy or law.')
     ]),
     S('Copyright, accessibility and AI', [
@@ -94,10 +94,10 @@
         ['Fact-check and edit all AI output', 'Protect client data', 'Be transparent and never fake sources'],
         { say: ['"We use AI as an assistant for research and drafts, and every piece is checked and edited by a person."'] })
     ], [
-      Q('Is an image found via search free to use?', ['Yes, always', 'No, it is usually protected by copyright', 'Only on weekends', 'Only if small'], 1, 'You need a license or permission.'),
+      Q('Is an image found via search free to use?', ['Yes, as long as you resize, crop or recolor it', 'No, it is usually protected by copyright', 'Yes, if you add a small credit', 'Yes, if it has no watermark'], 1, 'You need a license or permission.'),
       Q('What contrast ratio is recommended for normal text under WCAG AA?', ['1.5:1', '2:1', '4.5:1', '10:1'], 2, 'WCAG AA requires 4.5:1 for normal text.'),
-      Q('Are accessibility overlay plugins a full fix?', ['Yes', 'No, real fixes are needed', 'Only for images', 'Only for forms'], 1, 'They do not replace proper accessible design.'),
-      Q('Should you paste confidential client data into any AI tool?', ['Yes', 'Only after checking the tool\'s data handling and permission', 'Always', 'Never check'], 1, 'Check policies and contracts first.'),
+      Q('Are accessibility overlay plugins a full fix?', ['Yes, they fix every barrier', 'No, real fixes are needed', 'Yes, if set to the highest level', 'Only the free versions do'], 1, 'They do not replace proper accessible design.'),
+      Q('Should you paste confidential client data into any AI tool?', ['Yes, as long as you delete the chat once the work has been finished', 'Only after checking the tool\'s data handling and permission', 'Yes, if you delete the chat after', 'Only if the tool is a paid plan'], 1, 'Check policies and contracts first.'),
       Q('AI output should be:', ['Published unchecked', 'Fact-checked and edited', 'Used to create fake reviews', 'Hidden'], 1, 'Humans must verify and improve it.')
     ])
   ]);

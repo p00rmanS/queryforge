@@ -31,8 +31,8 @@
         ['Crawlable pagination links, no infinite scroll without fallback', 'One canonical URL per product', 'Breadcrumbs help structure'])
     ], [
       Q('Which pages are usually the highest value for a store\'s SEO?', ['Category pages', 'The privacy policy', 'The 404 page', 'The login page'], 0, 'They match searches for product types.'),
-      Q('What problem do filters often cause?', ['Faster crawling', 'Thousands of near-duplicate URLs', 'Better rankings', 'HTTPS errors'], 1, 'Filter combinations multiply URLs.'),
-      Q('Which filter pages should usually be indexable?', ['Every combination', 'Only those matching real search demand', 'None ever', 'Only sorting pages'], 1, 'Index filter pages that match valuable searches.'),
+      Q('What problem do filters often cause?', ['Crawlers give up on the whole domain', 'Thousands of near-duplicate URLs', 'HTTPS stops working on filtered pages', 'Product photos are removed from results'], 1, 'Filter combinations multiply URLs.'),
+      Q('Which filter pages should usually be indexable?', ['Every filter combination the store can make', 'Only those matching real search demand', 'Only the sorting and price-order pages', 'None, including those people search for'], 1, 'Index filter pages that match valuable searches.'),
       Q('Does Google still use rel=prev/next for pagination?', ['Yes, strongly', 'No', 'Only for images', 'Only for mobile'], 1, 'Google stopped using it, so use crawlable links.'),
       Q('If a product appears in two category paths, you should:', ['Create two canonical URLs', 'Choose one canonical URL', 'Delete the product', 'Noindex both'], 1, 'One canonical URL prevents duplicate content.')
     ]),
@@ -60,10 +60,10 @@
         ['Keep temporary out-of-stock pages with alternatives', 'Redirect to relevant replacements, not the homepage', 'One page for most variants'],
         { oops: 'Bulk-redirecting every removed product to the homepage. Always map to the closest relevant page.' })
     ], [
-      Q('What is a good product title?', ['A string of keywords', 'Brand, type and key attributes', 'Only the SKU', 'Only "product"'], 1, 'It matches how shoppers search and describe the item.'),
-      Q('Why write unique product descriptions?', ['Supplier copy is shared with competitors', 'Google forbids short text', 'It speeds up the site', 'It removes reviews'], 0, 'Duplicate supplier text gives you no advantage.'),
+      Q('What is a good product title?', ['Every keyword the store wants to rank for', 'Brand, type and key attributes', 'The stock code followed by the price', 'A slogan about quality and fast shipping'], 1, 'It matches how shoppers search and describe the item.'),
+      Q('Why write unique product descriptions?', ['Supplier copy is shared with competitors', 'Google removes any page under 300 words', 'Unique text makes images load faster', 'Supplier text is illegal to publish'], 0, 'Duplicate supplier text gives you no advantage.'),
       Q('Product schema must:', ['Match visible page data', 'Contain made-up ratings', 'Be hidden', 'Include only a price'], 0, 'Misleading markup can cause penalties.'),
-      Q('For a permanently discontinued product with a close replacement, you should:', ['301 redirect to the replacement', 'Redirect to the homepage', 'Leave it', 'Noindex the site'], 0, 'A relevant redirect preserves value.'),
+      Q('For a permanently discontinued product with a close replacement, you should:', ['301 redirect to the replacement', '301 redirect to the homepage', 'Keep it live marked as in stock', 'Return a 500 server error'], 0, 'A relevant redirect preserves value.'),
       Q('What are mass redirects to the homepage often treated as?', ['Excellent practice', 'Soft 404s', 'Canonicals', 'Sitemaps'], 1, 'Irrelevant redirects can be treated as soft 404s.')
     ]),
     S('Growth levers for stores', [
@@ -89,11 +89,11 @@
         ['List all apps and scripts and remove one unused', 'Add a returns policy summary to product pages', 'Create a report of organic revenue by landing page'],
         ['Speed, trust and clear policies convert', 'Audit apps regularly', 'Report revenue, not just traffic'])
     ], [
-      Q('Why add content to category pages?', ['They have little text and shoppers need help choosing', 'It slows the site', 'It is illegal', 'It deletes products'], 0, 'Helpful content improves relevance and conversions.'),
-      Q('Which can bring free product visibility?', ['Free product listings via Merchant Center', 'Hidden text', 'Meta keywords', 'Link farms'], 0, 'Feeds can power free listings.'),
-      Q('Marketplaces are best viewed as:', ['A channel, not a substitute for your site', 'A replacement for SEO', 'Illegal', 'Free forever'], 0, 'They follow their own rules and fees.'),
-      Q('What is a good ecommerce metric?', ['Organic revenue per landing page', 'Number of tags', 'Page weight only', 'Logo size'], 0, 'It links SEO to money.'),
-      Q('A common reason stores are slow is:', ['Too many apps and scripts', 'Too few products', 'A short domain', 'Having HTTPS'], 0, 'Apps and third-party scripts add weight.')
+      Q('Why add content to category pages?', ['They have little text and shoppers need help choosing', 'It makes category pages load faster and removes the need for filters', 'The law requires text on every page', 'It replaces the need for product pages'], 0, 'Helpful content improves relevance and conversions.'),
+      Q('Which can bring free product visibility?', ['Free product listings via Merchant Center', 'Meta keywords filled with product names', 'A second domain that lists the same items', 'Hidden text describing each product'], 0, 'Feeds can power free listings.'),
+      Q('Marketplaces are best viewed as:', ['A channel, not a substitute for your site', 'A replacement that makes your site unnecessary', 'A source of free and fully owned customer data', 'A risk-free channel with no fees or rules'], 0, 'They follow their own rules and fees.'),
+      Q('What is a good ecommerce metric?', ['Organic revenue per landing page', 'Number of tags on each product', 'Total pages in the sitemap', 'Average image file count'], 0, 'It links SEO to money.'),
+      Q('A common reason stores are slow is:', ['Too many apps and scripts', 'Too few products in the catalog', 'A domain name that is too short', 'Using HTTPS on checkout pages'], 0, 'Apps and third-party scripts add weight.')
     ])
   ]);
 })();

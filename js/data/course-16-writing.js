@@ -32,11 +32,11 @@
         ['Write five different headlines for the same topic', 'Pick the most specific one and explain why', 'Write a two-sentence intro that names the reader\'s problem'],
         ['Specific beats vague', 'Never promise what the page cannot deliver', 'Open with the reader\'s problem, not filler'])
     ], [
-      Q('What is the inverted pyramid?', ['Details first, conclusion last', 'Most important point first, details after', 'Write only headings', 'Use many images'], 1, 'The main point comes first so scanners get it immediately.'),
+      Q('What is the inverted pyramid?', ['Background first, then detail, with the main point last', 'Most important point first, details after', 'Headings only, with no body text', 'Longest paragraph at the top'], 1, 'The main point comes first so scanners get it immediately.'),
       Q('Which sentence is correct?', ['Its important to check your title.', 'It\'s important to check your title.', 'Its\' important to check your title.', 'It is important to check you\'re title.'], 1, '"It\'s" is the short form of "it is".'),
       Q('Which is the correct plural?', ['keyword\'s', 'keywords', 'keywords\'', 'keyword\'s\'s'], 1, 'Apostrophes do not make plurals; the plural is simply "keywords".'),
-      Q('What is the best way to catch typos?', ['Read it once quickly', 'Read it aloud and check names and numbers', 'Skip proofreading', 'Only use spell check'], 1, 'Reading aloud and checking facts catches mistakes that spell check misses.'),
-      Q('Which headline is better?', ['Great Tips', 'Marketing Stuff', '7 Ways to Cut Your Google Ads Costs', 'Read This Now'], 2, 'It is specific and tells readers what they will get.')
+      Q('What is the best way to catch typos?', ['Skim it once quickly, then trust the spell checker fully', 'Read it aloud and check names and numbers', 'Rely on the spell checker alone', 'Check only the headline and title'], 1, 'Reading aloud and checking facts catches mistakes that spell check misses.'),
+      Q('Which headline is better?', ['Great Tips for Your Business', 'Important Marketing Information', '7 Ways to Cut Your Google Ads Costs', 'You Will Not Believe This One'], 2, 'It is specific and tells readers what they will get.')
     ]),
     S('Writing for search', [
       L('Using keywords naturally', 9,
@@ -61,8 +61,8 @@
         ['Write a title tag and meta description for a page you choose and count characters', 'Write five ad headlines under 30 characters', 'Check them against policy rules (no false claims)'],
         ['Short copy needs the keyword, a benefit and a reason to click', 'Know the limits: about 60, 155, 30 and 90', 'Be specific and honest'])
     ], [
-      Q('Where should the main keyword usually appear?', ['Only in the footer', 'In the title, H1 and first paragraph', 'In every sentence', 'Nowhere'], 1, 'These are the most important places for relevance, and the rest of the copy should read naturally.'),
-      Q('What is keyword stuffing?', ['Using synonyms', 'Repeating a keyword unnaturally', 'Writing short titles', 'Adding alt text'], 1, 'It makes the text unnatural and can hurt rankings.'),
+      Q('Where should the main keyword usually appear?', ['Only in the footer and alt text', 'In the title, H1 and first paragraph', 'In every sentence of the page', 'Only in the meta keywords tag'], 1, 'These are the most important places for relevance, and the rest of the copy should read naturally.'),
+      Q('What is keyword stuffing?', ['Using several close synonyms', 'Repeating a keyword unnaturally', 'Writing very short page titles', 'Adding alt text to every image'], 1, 'It makes the text unnatural and can hurt rankings.'),
       Q('Which CTA is clearest?', ['Submit', 'Click', 'Get a free quote', 'Go'], 2, 'It tells the user exactly what will happen.'),
       Q('About how long should a title tag be?', ['10 characters', 'About 60 characters', 'About 300 characters', 'No limit'], 1, 'About 60 characters prevents truncation in results.'),
       Q('What is the maximum length of a Google Ads RSA headline?', ['15 characters', '30 characters', '60 characters', '90 characters'], 1, 'Headlines are limited to 30 characters; descriptions to 90.')
@@ -91,11 +91,11 @@
         ['Write three adjectives that describe a brand you like', 'Rewrite a stiff sentence in two different tones', 'Draft a one-page mini style guide'],
         ['Match the client\'s voice, not your own', 'A style guide keeps writing consistent', 'Show examples of good and bad copy'])
     ], [
-      Q('What is the best order for editing?', ['Proofread first, then big picture', 'Big picture, clarity, style, then proofreading', 'Only proofread', 'Only add keywords'], 1, 'Fix structure and clarity first, because proofreading small errors in text you will cut wastes time.'),
-      Q('What should you do with a statistic you cannot trace to a source?', ['Publish it anyway', 'Verify it or remove it', 'Make it bigger', 'Hide the source'], 1, 'Unverified numbers can be wrong and damage your credibility.'),
-      Q('AI-generated drafts should be:', ['Published unchecked', 'Fact-checked and edited by a human', 'Copied to every page', 'Used without reading'], 1, 'AI can invent facts and produce generic text, so human review is essential.'),
-      Q('Why create a mini style guide?', ['To make text longer', 'To keep writing consistent with the brand voice', 'To hide keywords', 'To replace the website'], 1, 'It keeps all writers sounding like one brand.'),
-      Q('Why ask someone else to read your draft?', ['They can spot what you cannot see', 'It is required by Google', 'To add more keywords', 'To make it longer'], 0, 'You know what you meant, so you miss unclear parts that others notice.')
+      Q('What is the best order for editing?', ['Proofread commas first, then decide on the big picture', 'Big picture, clarity, style, then proofreading', 'Style first, then stop editing', 'Keywords first, then publish'], 1, 'Fix structure and clarity first, because proofreading small errors in text you will cut wastes time.'),
+      Q('What should you do with a statistic you cannot trace to a source?', ['Publish it and add "studies show"', 'Verify it or remove it', 'Round it up to make it stronger', 'Keep it but remove the source name'], 1, 'Unverified numbers can be wrong and damage your credibility.'),
+      Q('AI-generated drafts should be:', ['Published as soon as they read well', 'Fact-checked and edited by a human', 'Translated twice to hide their origin', 'Reused across many pages unchanged'], 1, 'AI can invent facts and produce generic text, so human review is essential.'),
+      Q('Why create a mini style guide?', ['To make every article exactly the same length and layout', 'To keep writing consistent with the brand voice', 'To list the keywords for each page', 'To replace editing by another person'], 1, 'It keeps all writers sounding like one brand.'),
+      Q('Why ask someone else to read your draft?', ['They can spot what you cannot see', 'Google requires a second author', 'They will add more keywords for you', 'It makes the draft longer and richer'], 0, 'You know what you meant, so you miss unclear parts that others notice.')
     ])
   ]);
 })();

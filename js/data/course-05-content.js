@@ -30,11 +30,11 @@
         ['Pick one recent article and add links from three older relevant pages', 'Check the new article links to its pillar', 'List pages with fewer than three inbound internal links'],
         ['Link new content in both directions', 'Anchors should be descriptive', 'Audit link structure regularly'])
     ], [
-      Q('What is a pillar page?', ['A page that has no links to or from it', 'A broad overview that links to detailed cluster pages', 'A paid landing page built for ads', 'A duplicate of another page on the site'], 1, 'It anchors a topic cluster.'),
+      Q('What is a pillar page?', ['A short post targeting one long-tail question', 'A broad overview that links to detailed cluster pages', 'A sales page built only for a single ad campaign', 'A second copy of the homepage for another keyword'], 1, 'It anchors a topic cluster.'),
       Q('Why start with a narrow topic?', ['It is cheaper to host a narrow site', 'You can build real depth and authority first', 'Google requires a narrow topic for new sites', 'It means you can avoid internal links'], 1, 'Dominating a small topic beats thinly covering many.'),
       Q('A content gap analysis compares:', ['Page speed across your templates', 'Existing content to a topic map', 'Page titles only', 'Backlinks only'], 1, 'It highlights what is missing or weak.'),
-      Q('Which is the best response to a content gap?', ['Publish quick filler pages to tick the box', 'Create high-quality content for it, prioritized by value', 'Ignore the gap and hope it fills itself', 'Copy the competitor\'s page and rename it'], 1, 'Quality and value order matter.'),
-      Q('After publishing a new article you should:', ['Leave it unlinked so it stays fresh', 'Link it to the pillar and related pages and update older pages to link to it', 'Add noindex so it does not compete with older pages', 'Delete older pages that cover similar ground'], 1, 'Two-way internal links integrate the new page.')
+      Q('Which is the best response to a content gap?', ['Publish many short pages so every phrase is covered', 'Create high-quality content for it, prioritized by value', 'Add the missing keywords to the footer of each page', 'Copy the competitor\'s outline and reword each line'], 1, 'Quality and value order matter.'),
+      Q('After publishing a new article you should:', ['Share it once on social media and leave the site\'s internal links exactly as they were before publishing', 'Link it to the pillar and related pages and update older pages to link to it', 'Set it to noindex until it gets its first backlink', 'Point older posts to it with a 301 redirect'], 1, 'Two-way internal links integrate the new page.')
     ]),
     S('E-E-A-T and quality', [
       L('What E-E-A-T is and is not', 9,
@@ -62,7 +62,7 @@
       Q('What does the first E in E-E-A-T stand for (newest addition)?', ['Evidence', 'Experience', 'Engagement', 'Efficiency'], 1, 'Experience refers to first-hand, real-world experience.'),
       Q('Is E-E-A-T a single direct ranking score?', ['Yes, it is one number for every site', 'No, it guides evaluation of quality', 'Only for ecommerce websites', 'Only for news publishers'], 1, 'It is a framework used in the rater guidelines.'),
       Q('Which component does Google describe as most important?', ['Authoritativeness', 'Expertise', 'Trust', 'Experience'], 2, 'Trust is the center of the framework.'),
-      Q('Which topics demand the highest standards?', ['Hobby blogs about collecting stamps', 'Health, finance, legal and safety (YMYL)', 'Meme pages shared on social media', 'Sports scores and fixtures'], 1, 'Inaccurate information there can cause harm.'),
+      Q('Which topics demand the highest standards?', ['Entertainment topics such as film and music reviews', 'Health, finance, legal and safety (YMYL)', 'Hobby topics such as gardening or model trains', 'Sports topics such as scores and match previews'], 1, 'Inaccurate information there can cause harm.'),
       Q('What is the risk of mass-publishing unreviewed AI content to rank?', ['There is no risk because search engines cannot tell', 'It can violate spam policies and lose rankings', 'It always ranks well for a while', 'It improves site speed'], 1, 'Scaled low-value content is a spam policy concern.')
     ]),
     S('Briefs and production', [
@@ -88,9 +88,9 @@
         ['List three channels where your readers are', 'Plan a distribution checklist per article', 'Repurpose one article into two other formats'],
         ['Plan promotion with the brief', 'Repurpose to extend reach', 'Early visibility compounds'])
     ], [
-      Q('A good content brief includes:', ['Only the target keyword', 'Intent, audience, outline, angle and links', 'Only a word count target', 'Only the name of the author'], 1, 'It must give enough guidance to produce a differentiated page.'),
+      Q('A good content brief includes:', ['Keyword, word count and the publishing date only', 'Intent, audience, outline, angle and links', 'A competitor URL to rewrite in your own words', 'The author\'s name and a list of stock images'], 1, 'It must give enough guidance to produce a differentiated page.'),
       Q('Why define an angle?', ['To reduce the length of the article', 'To differentiate from existing results', 'To avoid having to edit the draft', 'To hide the topic from competitors'], 1, 'Without differentiation you produce a clone.'),
-      Q('What is a sensible way to treat word count?', ['A fixed rule that every article must meet', 'A rough guide based on what the topic needs', 'Always aim for 3,000 words', 'Something readers never notice'], 1, 'Length should follow the needs of the topic and intent.'),
+      Q('What is a sensible way to treat word count?', ['A minimum that every page must reach to rank', 'A rough guide based on what the topic needs', 'A target of 3,000 words for anything competitive', 'A number that has no link to reader needs at all'], 1, 'Length should follow the needs of the topic and intent.'),
       Q('Which step belongs before publishing?', ['Subject-matter review and checklist', 'Deleting the brief so the writer starts fresh', 'Removing all internal links to keep the page clean', 'Disabling the mobile version while it is checked'], 0, 'Quality control protects accuracy and trust.'),
       Q('Why plan distribution early?', ['It slows production down, so skip it', 'It helps content reach an audience and earn links', 'It removes the need for SEO', 'Google requires a distribution plan before indexing'], 1, 'Promotion creates early visibility and link opportunities.')
     ]),
@@ -117,11 +117,11 @@
         ['Define a primary metric for three page types', 'Build a simple dashboard in Looker Studio or a spreadsheet', 'Add a conversion metric for each page group'],
         ['Metrics must match goals', 'Use trends and attribution', 'Tie content to business outcomes'])
     ], [
-      Q('Which pages are strong refresh candidates?', ['Pages at positions 5 to 20 with dated content', 'Pages already at position 1 that are perfect', 'Pages that are noindexed', 'Pages that have no content at all'], 0, 'They are close to improving ranking.'),
+      Q('Which pages are strong refresh candidates?', ['Pages at positions 5 to 20 with dated content', 'Pages holding position 1 with recently updated facts', 'Pages set to noindex that were never meant to rank', 'Pages published last week that are still being crawled'], 0, 'They are close to improving ranking.'),
       Q('What should you do when consolidating several pages into one?', ['Delete all of them quietly and publish a new page', 'Merge the best content and 301 the others', 'Add noindex to the strongest page', 'Duplicate the content onto every URL'], 1, 'Redirects preserve signals.'),
       Q('Which metric best suits a decision-stage page?', ['Impressions only', 'Conversions', 'Number of headings', 'Page size'], 1, 'Decision pages exist to drive action.'),
       Q('How soon should you judge a content refresh?', ['Immediately, as soon as you publish it', 'After about 4 to 8 weeks', 'Never, because refreshes cannot be measured', 'After about five years'], 1, 'Reindexing and ranking changes take time.'),
-      Q('When is removal (410) appropriate?', ['For pages with plenty of traffic and links', 'For pages with no traffic, links or value and no relevant target', 'For the homepage when it looks old', 'For every old page on the site'], 1, 'Removal suits pages with no value and no redirect target.')
+      Q('When is removal (410) appropriate?', ['For pages that moved to a new address where visitors and links should follow them there', 'For pages with no traffic, links or value and no relevant target', 'For any page more than two years old', 'For a busy page that needs a new headline'], 1, 'Removal suits pages with no value and no redirect target.')
     ])
   ]);
 })();

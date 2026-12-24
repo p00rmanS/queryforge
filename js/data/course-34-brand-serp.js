@@ -33,11 +33,11 @@
         ['List the ten most common branded questions for a company', 'Check whether each is answered on the website', 'Decide whether a brand ad campaign is justified'],
         ['Sitelinks come from clear structure', 'Branded demand reflects awareness', 'Answer common branded questions on your own site'])
     ], [
-      Q('What is a brand SERP?', ['The results page shown for a search of the brand name', 'A paid ad format that appears above search results', 'A type of sitemap listing brand pages', 'A hosting plan for brand websites'], 0, 'It is the collection of results people see when they search the brand.'),
+      Q('What is a brand SERP?', ['The results page shown for a search of the brand name', 'The paid ad that a brand runs when people search for its name', 'A sitemap that lists a brand\'s main pages', 'The list of sites that link to the brand name'], 0, 'It is the collection of results people see when they search the brand.'),
       Q('Can a business buy a knowledge panel?', ['No, Google decides based on its sources', 'Yes, by buying it through Google Ads', 'Yes, by editing the Wikipedia page about yourself', 'Yes, with a paid plugin for the website'], 0, 'Panels are algorithmic and cannot be purchased.'),
       Q('Which structured data helps describe a company entity?', ['Organization with sameAs links', 'Recipe markup on the home page', 'JobPosting markup on the About page', 'Event markup on the contact page'], 0, 'Organization markup clarifies identity and official profiles.'),
       Q('Sitelinks are created by:', ['Google, from your site structure', 'You, by choosing them directly in the HTML', 'Your web host, from your server settings', 'The visitor\'s browser, from the browsing history'], 0, 'They are automatic, so clear structure helps.'),
-      Q('Why audit queries like "brand complaints"?', ['People search them before buying, and results influence trust', 'Google requires brands to audit them every month', 'They give the site free links when you click them', 'They remove the negative reviews once searched'], 0, 'Those results shape perceptions at decision time.')
+      Q('Why audit queries like "brand complaints"?', ['People search them before buying, and results influence trust', 'Google requires every brand to audit and report those terms monthly', 'Ranking for them adds authority to the homepage', 'Searching them often pushes bad results down'], 0, 'Those results shape perceptions at decision time.')
     ]),
     S('Reputation management', [
       L('A review strategy across platforms', 10,
@@ -66,10 +66,10 @@
         ['Set up alerts for a brand name', 'Draft a holding statement template', 'List who approves public statements and how quickly'],
         ['Monitor mentions and reviews', 'Be fast, factual and consistent in a crisis', 'Review and improve afterwards'])
     ], [
-      Q('When can negative content usually be removed from search?', ['When it breaks platform rules or law, or the source removes it', 'When a client simply dislikes it and asks Google nicely', 'When you pay Google a removal fee', 'Always within a week of making a request'], 0, 'Removal depends on policy violations, legal grounds or the site owner.'),
+      Q('When can negative content usually be removed from search?', ['When it breaks platform rules or law, or the source removes it', 'Whenever the business says the content is unfair and asks for its removal', 'After paying Google\'s content removal fee', 'Automatically, once it is a few months old'], 0, 'Removal depends on policy violations, legal grounds or the site owner.'),
       Q('What is a legitimate way to reduce the visibility of negative results?', ['Create more positive, high-quality, relevant content', 'Post fake reviews to push the bad ones down', 'Create fake sites that attack the people who complained', 'Build thousands of spam links to the positive pages'], 0, 'Ethical suppression builds better assets over time.'),
       Q('How should you ask customers for reviews?', ['Ask everyone without incentives or filtering', 'Ask only the customers you know are happy', 'Pay customers for five-star ratings', 'Write the reviews yourself and post them for customers'], 0, 'Fair, steady requests follow platform rules.'),
-      Q('What should a crisis statement include?', ['What you know, what you are doing and when you will update', 'A denial of everything until lawyers advise', 'Attacks on the critics who raised the issue', 'Silence until the story disappears'], 0, 'Clear, honest communication builds trust.'),
+      Q('What should a crisis statement include?', ['What you know, what you are doing and when you will update', 'A firm denial of everything, held until all the facts have been proven', 'A response aimed at the loudest critics', 'A short "no comment" until interest fades'], 0, 'Clear, honest communication builds trust.'),
       Q('Why monitor brand mentions?', ['To respond quickly to issues and opportunities', 'To block all criticism before anyone can read it', 'To raise the cost per click for competitors', 'To remove links pointing to the site automatically'], 0, 'Early awareness allows faster, calmer responses.')
     ]),
     S('Authority and measurement', [
@@ -99,10 +99,10 @@
         ['Use a handful of brand metrics', 'Look at trends and events, not single numbers', 'Set specific, realistic goals'])
     ], [
       Q('Why avoid editing a Wikipedia page about your own client?', ['It is a conflict of interest and may be reverted or lead to bans', 'It is always allowed because you know the brand best', 'It increases rankings when the page mentions your products', 'It is free advertising the community expects'], 0, 'Undisclosed promotional editing breaks community rules.'),
-      Q('What does notability require?', ['Significant coverage in reliable, independent sources', 'A large advertising budget in the same industry', 'Many followers on social media', 'A registered domain name for at least a year'], 0, 'Independent coverage demonstrates importance.'),
+      Q('What does notability require?', ['Significant coverage in reliable, independent sources', 'A large advertising budget and a very active social media following', 'A big and active social media following', 'A detailed page written by the company itself'], 0, 'Independent coverage demonstrates importance.'),
       Q('Which is a good brand demand metric?', ['Branded search clicks over time', 'Page weight of the home page in kilobytes', 'The number of tags in the tag manager', 'Server uptime percentage only'], 0, 'Branded searches reflect awareness and interest.'),
       Q('How should you treat brand growth in reports?', ['Show trends and events without overclaiming causes', 'Claim all growth as the result of your own work', 'Ignore any declines so the report stays positive', 'Report once every ten years'], 0, 'Brand effects are slow and multi-causal.'),
-      Q('Digital PR helps brand search mainly by:', ['Building consistent associations in trusted sources', 'Hiding competitors from the search results', 'Changing how Google\'s algorithms work', 'Reducing page speed so fewer people visit'], 0, 'Repeated, credible mentions link the brand to topics.')
+      Q('Digital PR helps brand search mainly by:', ['Building consistent associations in trusted sources', 'Pushing competitor pages out of the index', 'Adding sponsored links with exact brand anchors', 'Changing how Google ranks the brand\'s homepage'], 0, 'Repeated, credible mentions link the brand to topics.')
     ])
   ]);
 })();

@@ -32,11 +32,11 @@
         ['Compare old and new templates for title, H1, canonical and schema', 'Use URL Inspection on a staging copy if available, or a crawler with rendering', 'Make a list of top 20 pages and their must-keep elements'],
         ['Keep what ranks unless you have a reason', 'Update internal links directly', 'Check rendering and templates'])
     ], [
-      Q('What is the most common cause of traffic loss in a migration?', ['Missing or irrelevant redirects', 'Too many images', 'A short domain', 'Using HTTPS'], 0, 'Old URLs need to point to equivalent new pages.'),
+      Q('What is the most common cause of traffic loss in a migration?', ['Missing or irrelevant redirects', 'New images that are slightly larger', 'A switch from HTTP to HTTPS', 'A shorter domain name'], 0, 'Old URLs need to point to equivalent new pages.'),
       Q('When should SEO be involved in a redesign?', ['At the beginning', 'After launch', 'Never', 'Only when traffic drops'], 0, 'Early planning prevents costly mistakes.'),
-      Q('What belongs in a redirect map?', ['Old URL, new URL, notes and priority', 'Only the homepage', 'Only images', 'Only keywords'], 0, 'It tells developers where each page goes.'),
-      Q('What should you do with staging sites?', ['Index them', 'Block them from search and remember to unblock at launch', 'Share links publicly', 'Ignore them'], 1, 'Staging must be hidden, and the block must be removed at launch.'),
-      Q('Why update internal links instead of relying only on redirects?', ['Redirects slow things and waste crawl effort', 'Redirects are illegal', 'Links cannot be updated', 'Google cannot see links'], 0, 'Direct links are faster and cleaner.')
+      Q('What belongs in a redirect map?', ['Old URL, new URL, notes and priority', 'Only the homepage and the top menu pages', 'Image files and their sizes', 'Keywords and monthly volumes'], 0, 'It tells developers where each page goes.'),
+      Q('What should you do with staging sites?', ['Let search engines index them early so rankings are ready on launch day', 'Block them from search and remember to unblock at launch', 'Link to them from the live site', 'Leave them open until after launch'], 1, 'Staging must be hidden, and the block must be removed at launch.'),
+      Q('Why update internal links instead of relying only on redirects?', ['Redirects slow things and waste crawl effort', 'Redirects stop passing visitors along after the first day', 'Redirects stop working after one day', 'Google cannot follow any redirect'], 0, 'Direct links are faster and cleaner.')
     ]),
     S('Launch day and aftermath', [
       L('The launch-day checklist', 10,
@@ -62,11 +62,11 @@
         ['List eight disasters and one check for each', 'Review a site\'s canonical tags with a crawler', 'Create an automated test idea for noindex'],
         ['Most disasters are preventable', 'Checklists and crawls catch them', 'Fix first, explain second'])
     ], [
-      Q('Which is on a launch-day checklist?', ['Removing noindex and testing redirects', 'Adding more ads', 'Changing the logo', 'Deleting analytics'], 0, 'Those are critical to being indexed and keeping traffic.'),
+      Q('Which is on a launch-day checklist?', ['Removing noindex and testing redirects', 'Adding noindex and pausing the sitemap', 'Changing the logo and brand colors', 'Deleting the old analytics property'], 0, 'Those are critical to being indexed and keeping traffic.'),
       Q('How long should you monitor intensively after launch?', ['One hour', 'About two weeks', 'Never', 'One year'], 1, 'Daily checks in the first weeks catch problems early.'),
-      Q('Which error can block a whole site?', ['robots.txt with Disallow: /', 'A long title', 'A big image', 'A missing alt text'], 0, 'It tells crawlers to stay away from everything.'),
-      Q('A small dip right after launch is:', ['Often normal as Google reprocesses the site', 'Always a disaster', 'Illegal', 'Never happens'], 0, 'Fluctuations are expected, but big drops need investigation.'),
-      Q('Best order when something breaks?', ['Fix first, explain second, prevent next time', 'Hide it', 'Blame others', 'Wait a month'], 0, 'Reduce damage quickly, communicate, then improve the process.')
+      Q('Which error can block a whole site?', ['robots.txt with Disallow: /', 'A title tag that is too long', 'A large image on the homepage', 'A missing meta description'], 0, 'It tells crawlers to stay away from everything.'),
+      Q('A small dip right after launch is:', ['Often normal as Google reprocesses the site', 'Proof the migration has failed and should be reversed', 'A sign of a manual action', 'Something that never happens'], 0, 'Fluctuations are expected, but big drops need investigation.'),
+      Q('Best order when something breaks?', ['Fix first, explain second, prevent next time', 'Explain every possible cause at length before fixing', 'Find who is to blame, then fix', 'Wait a month to see if it clears'], 0, 'Reduce damage quickly, communicate, then improve the process.')
     ]),
     S('When traffic drops', [
       L('A calm, ordered diagnosis', 12,
@@ -94,11 +94,11 @@
         ['Act quickly on hacks: clean, secure, request review', 'Manual actions require fixing and honest documentation', 'Keep clients informed with facts'],
         { oops: 'Telling a client "it is nothing" about a security warning. Take it seriously and explain the plan.' })
     ], [
-      Q('What should you check first when traffic drops?', ['Whether tracking and data are correct', 'Whether to buy links', 'The logo', 'Nothing'], 0, 'Confirm the drop is real before investigating further.'),
+      Q('What should you check first when traffic drops?', ['Whether tracking and data are correct', 'Whether the titles all need rewriting today', 'Whether to redesign the site', 'Whether to rewrite every title'], 0, 'Confirm the drop is real before investigating further.'),
       Q('Why compare with the same period last year?', ['To remove seasonality', 'To make charts prettier', 'To hide problems', 'Because it is required'], 0, 'Seasonal patterns can mimic drops.'),
       Q('A sudden sitewide drop on one day often indicates:', ['A technical change', 'A slow trend', 'More competitors', 'A holiday'], 0, 'Check what changed on the site that day.'),
-      Q('What is the right approach after a core update drop?', ['Panic changes', 'Review and improve content quality, then monitor', 'Buy links', 'Delete the site'], 1, 'Improve real quality and wait for the next update cycle.'),
-      Q('Where do you see a manual action?', ['Search Console, Manual actions report', 'Analytics', 'Merchant Center', 'Google Maps'], 0, 'Google reports them in Search Console.')
+      Q('What is the right approach after a core update drop?', ['Change many things in one day so something works', 'Review and improve content quality, then monitor', 'Buy links to regain strength', 'Delete every page that dropped'], 1, 'Improve real quality and wait for the next update cycle.'),
+      Q('Where do you see a manual action?', ['Search Console, Manual actions report', 'Google Analytics, Admin settings', 'Merchant Center, Diagnostics tab', 'Business Profile, Performance tab'], 0, 'Google reports them in Search Console.')
     ])
   ]);
 })();

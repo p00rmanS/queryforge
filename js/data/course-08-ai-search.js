@@ -30,11 +30,11 @@
         ['Review your robots.txt for AI bot rules', 'Check server logs for AI crawler traffic', 'Write a one-paragraph policy on AI access'],
         ['Training and retrieval bots differ', 'Robots.txt is the control mechanism', 'Decide deliberately; policies change'])
     ], [
-      Q('RAG stands for:', ['Rapid Access Gateway', 'Retrieval-Augmented Generation', 'Ranked Answer Graph', 'Random Article Generator'], 1, 'The system retrieves documents then generates a grounded answer.'),
+      Q('RAG stands for:', ['Ranked Answer Generation', 'Retrieval-Augmented Generation', 'Reinforced Answer Grounding', 'Retrieval Accuracy Grading'], 1, 'The system retrieves documents then generates a grounded answer.'),
       Q('To appear as a supporting link in Google\'s AI features, a page must at minimum be:', ['Paid for through an advertising account', 'Indexed and eligible for a snippet', 'Written by an AI tool', 'Shorter than 300 words'], 1, 'Google states standard SEO eligibility applies.'),
       Q('Which query type is most likely to show an AI summary?', ['A login page for an account', 'A complex informational question', 'A navigational brand search', 'A single-word brand name'], 1, 'Complex informational queries often trigger summaries.'),
-      Q('Blocking a training-only bot generally:', ['Removes you from Google Search entirely', 'Does not by itself remove search listings', 'Permanently deletes your site', 'Boosts your rankings'], 1, 'Training and search crawling are separate controls.'),
-      Q('Zero-click refers to:', ['A search that returns no results', 'Users getting answers without clicking through', 'A broken link that goes nowhere', 'A paid advertisement'], 1, 'The answer is satisfied on the results page.')
+      Q('Blocking a training-only bot generally:', ['Removes the site from normal Google Search results', 'Does not by itself remove search listings', 'Stops every AI answer engine from citing the site', 'Forces existing models to forget your content'], 1, 'Training and search crawling are separate controls.'),
+      Q('Zero-click refers to:', ['Searches that return no organic results at all', 'Users getting answers without clicking through', 'Ads that are shown but never charged to anyone', 'Visitors who leave a page without scrolling'], 1, 'The answer is satisfied on the results page.')
     ]),
     S('Optimizing for AI visibility', [
       L('Write extractable, citable content', 10,
@@ -59,8 +59,8 @@
         ['Fetch a key page with curl and check content appears', 'Check paywall or interstitial friction for bots', 'Validate your schema'],
         ['Server-render critical content', 'Keep pages accessible and fast', 'Treat llms.txt as optional'])
     ], [
-      Q('Which content structure suits AI extraction best?', ['Long unstructured blocks of prose', 'Self-contained sections with direct answers', 'Content that exists only inside images', 'Hidden text added for crawlers'], 1, 'Answer-first sections are easier to quote.'),
-      Q('Why include specific sourced statistics?', ['Vague claims are easier to quote', 'They are verifiable and more likely to be quoted', 'Statistics slow the page down', 'Robots.txt requires them'], 1, 'Concrete facts are easy to cite.'),
+      Q('Which content structure suits AI extraction best?', ['One long narrative with the answer saved for the end', 'Self-contained sections with direct answers', 'Text placed inside images so it cannot be copied', 'Extra keyword blocks hidden from human readers'], 1, 'Answer-first sections are easier to quote.'),
+      Q('Why include specific sourced statistics?', ['Vague claims are easier for systems to verify', 'They are verifiable and more likely to be quoted', 'Numbers raise rankings even without a source', 'Answer engines refuse to cite text without digits'], 1, 'Concrete facts are easy to cite.'),
       Q('sameAs in schema is used to:', ['Link entity to official profiles', 'Hide pages from search results', 'Change a page\'s ranking position', 'Block specific bots from crawling'], 0, 'It connects your entity to other official identities.'),
       Q('Why server-render important content?', ['Many AI crawlers do not run JavaScript', 'It removes the need for HTML', 'It deletes the cache automatically', 'It stops real users from loading the page'], 0, 'Content absent from the HTML may be invisible to them.'),
       Q('The status of llms.txt as a ranking tool is:', ['Confirmed as required by every major vendor', 'Not confirmed by major vendors', 'Banned by search engines', 'A replacement for robots.txt'], 1, 'It remains a proposal without confirmed support.')
@@ -68,7 +68,7 @@
     S('Measuring and adapting', [
       L('Measuring AI visibility', 9,
         ['Track AI referral traffic', 'Run prompt-based visibility checks', 'Interpret Search Console data'],
-        ['Referral traffic from AI products appears in analytics under their referrer domains (for example chatgpt.com or perplexity.ai); create a channel group to monitor it. Google\'s AI feature traffic is counted within normal Search Console web search data, so it is not separated out.',
+        ['Referral traffic from AI products appears in analytics under their referrer domains (for example chatgpt.com or perplexity.ai); create a channel group to monitor it. Search Console has had **generative AI performance reports** for AI Overviews, AI Mode and Discover since 2026: impressions at launch (worldwide from August 31), with clicks and click-through rate added on December 1.',
          'For visibility, define a set of 30 to 100 representative prompts, run them regularly across assistants, and record whether your brand is mentioned or cited, in what position, and with which sentiment. Results vary by run and location, so track trends not single outputs. Some SEO tools now automate this.'],
         ['A team records that its brand is cited in 8 of 50 prompts in March and 15 of 50 in June after publishing original research and gaining trade press mentions.'],
         ['Create a custom GA4 channel for AI referrals', 'Build a list of 30 prompts', 'Record baseline citations'],
@@ -89,7 +89,7 @@
         ['No manipulation', 'Correct inaccuracies at the source', 'Rely on documentation and tests'])
     ], [
       Q('AI referral traffic appears in analytics as:', ['Always as direct traffic', 'Referrals from AI product domains', 'As paid search', 'As unknown traffic that cannot be identified'], 1, 'Many show as referrals from their domains.'),
-      Q('Why track a fixed prompt list over time?', ['Outputs vary, so trends are more reliable than single outputs', 'It guarantees a ranking improvement', 'It deletes old data to save space', 'It speeds up your site'], 0, 'Variability makes trend tracking the sensible method.'),
+      Q('Why track a fixed prompt list over time?', ['Outputs vary, so trends are more reliable than single outputs', 'It guarantees your brand appears in the next answer', 'It trains the assistant to remember your website', 'It lets you edit the answers that others receive'], 0, 'Variability makes trend tracking the sensible method.'),
       Q('Which content types hold click value against summaries?', ['Generic definitions anyone can find', 'Tools, original data and first-hand tests', 'Duplicate text copied from other sites', 'Thin pages with a few lines of text'], 1, 'Unique value encourages clicks.'),
       Q('Hidden text aimed at AI crawlers is:', ['Recommended by search engines for visibility', 'Manipulative and risky', 'Required for AI systems to read your page', 'Part of standard schema markup'], 1, 'It violates spam policies.'),
       Q('Best source of guidance on search features is:', ['Official documentation and tests', 'Rumors shared on social media', 'Anonymous posts on forums', 'Advertisements from tool vendors'], 0, 'Documentation and experiments are most reliable.')

@@ -31,10 +31,10 @@
         ['LinkedIn targeting aids B2B', 'Clarity is free for behavior insight', 'Features change often, so verify'])
     ], [
       Q('UET stands for:', ['Universal Event Tracking', 'Unique Ad Template', 'User Engagement Tool', 'Unified Exchange Tag'], 0, 'It is Microsoft\'s conversion tracking tag.'),
-      Q('A benefit of Microsoft Advertising is:', ['Often lower CPCs and less competition', 'Zero cost', 'Guaranteed sales', 'No policies'], 0, 'Less competition frequently reduces costs.'),
+      Q('A benefit of Microsoft Advertising is:', ['Often lower CPCs and less competition', 'Clicks are free for new accounts', 'It includes all of Google\'s traffic', 'It has no editorial policies'], 0, 'Less competition frequently reduces costs.'),
       Q('You can bring campaigns from Google Ads by:', ['Import', 'Email', 'Fax', 'Copy by hand only'], 0, 'Direct import is supported.'),
-      Q('A unique feature for B2B targeting is:', ['LinkedIn profile targeting', 'YouTube Shorts', 'Maps pins', 'Discover'], 0, 'Target by company, industry or function.'),
-      Q('Microsoft Clarity provides:', ['Free heatmaps and recordings', 'Domain hosting', 'Email', 'Backlinks'], 0, 'It shows user behavior.')
+      Q('A unique feature for B2B targeting is:', ['LinkedIn profile targeting', 'Salary history targeting', 'Email inbox targeting', 'Credit score targeting'], 0, 'Target by company, industry or function.'),
+      Q('Microsoft Clarity provides:', ['Free heatmaps and recordings', 'Free hosting with a built-in email inbox', 'Free business email', 'Free backlink reports'], 0, 'It shows user behavior.')
     ]),
     S('Shopping campaigns and feeds', [
       L('How Shopping ads work and the product feed', 10,
@@ -60,15 +60,15 @@
         ['Choose control vs automation', 'Product-level review is key', 'Free listings add reach'])
     ], [
       Q('Shopping ads are driven by:', ['The product feed', 'Keywords you choose manually', 'Only video', 'Email'], 0, 'The feed is matched to queries.'),
-      Q('Which problem leads to disapproval?', ['Price mismatch with landing page', 'Having a brand', 'Long description', 'Good image'], 0, 'Accuracy is required.'),
-      Q('Custom labels are used to:', ['Segment products for bidding', 'Change the domain', 'Edit prices', 'Create video'], 0, 'They group products.'),
-      Q('Where should key search terms appear in titles?', ['The first ~70 characters', 'At the very end only', 'Nowhere', 'Hidden'], 0, 'Front-load important words.'),
+      Q('Which problem leads to disapproval?', ['Price mismatch with landing page', 'A brand name in the title', 'A detailed product description', 'A high-resolution image'], 0, 'Accuracy is required.'),
+      Q('Custom labels are used to:', ['Segment products for bidding', 'Rewrite product titles in the feed', 'Change listed prices', 'Hide items from Google'], 0, 'They group products.'),
+      Q('Where should key search terms appear in titles?', ['The first ~70 characters', 'At the very end of the title', 'Only in the image file name', 'Only in the hidden feed ID'], 0, 'Front-load important words.'),
       Q('Free product listings:', ['Cost nothing', 'Cost double', 'Need no feed', 'Are disabled'], 0, 'They provide free reach.')
     ]),
     S('Remarketing and audiences', [
       L('Remarketing fundamentals', 9,
         ['Define remarketing', 'Build audience lists', 'Plan membership durations'],
-        ['Remarketing (retargeting) shows ads to people who previously interacted with your site, app or business. Audience segments include all visitors, product viewers, cart abandoners, past purchasers and engaged video viewers. Audience lists need a minimum size before ads serve. On Google, the common minimums are about 100 active users for Display and about 1,000 for Search, and other platforms differ, so check the current documentation.',
+        ['Remarketing (retargeting) shows ads to people who previously interacted with your site, app or business. Audience segments include all visitors, product viewers, cart abandoners, past purchasers and engaged video viewers. Audience lists need a minimum size before ads serve. On Google, Search, Display and YouTube each need at least 100 active users in the last 30 days (customer lists uploaded before February 1, 2024 still need 1,000 matched users), and other platforms differ.',
          'Set membership durations according to the buying cycle: cart abandoners 7 to 14 days, product viewers 30 days, past buyers longer for repeat purchase. Exclude converters from acquisition-style messages.'],
         ['A shoe store builds "viewed product, not purchased, last 14 days" and "purchased last 180 days" lists. The first gets a reminder with free returns; the second gets a new-arrivals message.'],
         ['Define three audiences for your site', 'Set membership durations', 'Exclude converters from reminder campaigns'],
@@ -88,11 +88,11 @@
         ['Review your privacy and consent setup', 'Check audience policy restrictions', 'Plan a 10% holdout test'],
         ['Follow consent laws and platform policy', 'Avoid sensitive categories', 'Test for incrementality'])
     ], [
-      Q('Cart abandoner audiences usually use:', ['Short membership durations such as 7 to 14 days', 'Zero days', 'Ten years', 'No duration'], 0, 'Intent decays quickly.'),
-      Q('RLSA stands for:', ['Remarketing lists for search ads', 'Real location search ads', 'Rapid link sharing ads', 'Retail listing shopping ads'], 0, 'It layers audiences onto Search.'),
+      Q('Cart abandoner audiences usually use:', ['Short membership durations such as 7 to 14 days', 'Very long durations of a year or more for everyone who visited', 'No membership duration at all', 'A window of under one hour'], 0, 'Intent decays quickly.'),
+      Q('RLSA stands for:', ['Remarketing lists for search ads', 'Retail listing lookup for search ads', 'Ranked listing search ads', 'Retail lookup shopping ads'], 0, 'It layers audiences onto Search.'),
       Q('Frequency caps help to:', ['Avoid overexposure', 'Increase spend', 'Edit feed', 'Block bots'], 0, 'They limit repeated impressions.'),
-      Q('Sensitive category remarketing is:', ['Restricted by policy', 'Encouraged', 'Required', 'Free'], 0, 'Platforms prohibit it.'),
-      Q('Why test with a holdout group?', ['To measure incremental impact', 'To raise bids', 'To change the logo', 'To hide ads'], 0, 'Shows what would have happened anyway.')
+      Q('Sensitive category remarketing is:', ['Restricted by policy', 'Encouraged for loyalty', 'Required by the platform', 'Allowed with any bid'], 0, 'Platforms prohibit it.'),
+      Q('Why test with a holdout group?', ['To measure incremental impact', 'To lower cost per click', 'To grow the audience list', 'To speed up ad approval'], 0, 'Shows what would have happened anyway.')
     ])
   ]);
 })();

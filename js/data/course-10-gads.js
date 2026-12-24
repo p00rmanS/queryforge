@@ -31,10 +31,10 @@
         ['Concentrate spend at first', 'Presence targeting avoids waste', 'Match schedules to operations'])
     ], [
       Q('Which level holds the budget?', ['Ad group', 'Campaign', 'Keyword', 'Ad asset'], 1, 'Budget and many targeting settings are campaign level.'),
-      Q('CPA stands for:', ['Cost per acquisition', 'Clicks per ad', 'Cost per audience', 'Conversion per ad'], 0, 'It is the cost to acquire a conversion.'),
+      Q('CPA stands for:', ['Cost per acquisition', 'Cost per audience reached', 'Cost per audience', 'Conversion per ad'], 0, 'It is the cost to acquire a conversion.'),
       Q('If CPC is $2 and conversion rate is 5%, CPA is:', ['$10', '$20', '$40', '$100'], 2, '2 / 0.05 = 40.'),
       Q('Which location option is generally safer for local services?', ['Presence', 'Presence or interest', 'Worldwide', 'Random'], 0, 'It targets people actually in the area.'),
-      Q('Overly broad ad groups lead to:', ['Highly relevant ads', 'Generic ads and weaker relevance', 'Lower budgets', 'Free clicks'], 1, 'Relevance suffers.')
+      Q('Overly broad ad groups lead to:', ['Higher relevance and cheaper clicks', 'Generic ads and weaker relevance', 'Fewer impressions but better ads', 'Automatic negative keywords'], 1, 'Relevance suffers.')
     ]),
     S('Campaign types', [
       L('Search, Display, Video, Shopping and Demand Gen', 10,
@@ -60,10 +60,10 @@
         ['Vary headlines across themes', 'Use assets', 'Quality of message beats score'])
     ], [
       Q('Which campaign type captures existing demand best?', ['Search', 'Video awareness', 'Display only', 'None'], 0, 'People are actively searching.'),
-      Q('Shopping ads need:', ['A Merchant Center feed', 'A landing page only', 'No data', 'A YouTube channel'], 0, 'Product data feeds power shopping ads.'),
-      Q('Phrase match keyword triggers when:', ['Query includes the meaning of the phrase', 'Only exact text', 'Anything', 'Never'], 0, 'It matches the meaning with added words allowed.'),
+      Q('Shopping ads need:', ['A Merchant Center feed', 'A keyword list per product', 'A hand-written ad per item', 'A linked YouTube channel'], 0, 'Product data feeds power shopping ads.'),
+      Q('Phrase match keyword triggers when:', ['Query includes the meaning of the phrase', 'Query matches the keyword letter for letter', 'Query shares any one word with the keyword', 'Query comes from a past website visitor'], 0, 'It matches the meaning with added words allowed.'),
       Q('Maximum headlines in an RSA:', ['3', '10', '15', '30'], 2, 'Up to 15 headlines and 4 descriptions.'),
-      Q('Why review the search terms report?', ['To see what queries triggered ads and add negatives', 'To change the logo', 'To edit the site', 'To rename the account'], 0, 'It guides negatives and keyword expansion.')
+      Q('Why review the search terms report?', ['To see what queries triggered ads and add negatives', 'To raise the Quality Score of paused keywords', 'To see which ads competitors are running', 'To check which pages Google has indexed'], 0, 'It guides negatives and keyword expansion.')
     ]),
     S('The auction and Quality Score', [
       L('Ad Rank and the auction', 10,
@@ -88,11 +88,11 @@
         ['Add 20 starter negatives', 'Choose a starting bid strategy and write why', 'Set a review date to switch strategy'],
         ['Automation needs conversion data', 'Start simple', 'Negatives protect budget'])
     ], [
-      Q('Ad Rank is influenced by:', ['Bid and quality components', 'Only budget', 'Only domain age', 'Only ad length'], 0, 'Bid and quality combine.'),
-      Q('Do you pay your maximum bid on every click?', ['Yes', 'No, only the minimum needed to hold position', 'Always double', 'Never pay'], 1, 'The auction sets actual CPC lower than the bid in many cases.'),
-      Q('Quality Score components are:', ['Expected CTR, ad relevance, landing page experience', 'Spend, clicks, color', 'CPM, CPV, CPA', 'Domain, hosting, SSL'], 0, 'These three are shown at keyword level.'),
+      Q('Ad Rank is influenced by:', ['Bid and quality components', 'Daily budget and account age', 'Domain age and backlink count', 'Headline length and image size'], 0, 'Bid and quality combine.'),
+      Q('Do you pay your maximum bid on every click?', ['Yes, the maximum bid is always charged', 'No, only the minimum needed to hold position', 'No, you pay a flat monthly price per click', 'Yes, unless the ad is in the top position'], 1, 'The auction sets actual CPC lower than the bid in many cases.'),
+      Q('Quality Score components are:', ['Expected CTR, ad relevance, landing page experience', 'Bid amount, daily budget, ad schedule and audience size in the campaign', 'Click volume, impression share, ad rank', 'Page speed, domain age, backlink count'], 0, 'These three are shown at keyword level.'),
       Q('Quality Score is best viewed as:', ['A diagnostic', 'A direct auction input', 'A rank on Google search', 'A billing figure'], 0, 'Use it to find weaknesses.'),
-      Q('Negative keywords are used to:', ['Block irrelevant searches', 'Add new keywords', 'Change bids', 'Improve images'], 0, 'They protect budget.')
+      Q('Negative keywords are used to:', ['Block irrelevant searches', 'Lower the bids on weak keywords', 'Exclude weak images from ads', 'Pause ads outside work hours'], 0, 'They protect budget.')
     ]),
     S('Launching your first campaign', [
       L('Pre-launch checklist', 9,
@@ -117,11 +117,11 @@
         ['Check impression share lost to budget', 'Plan a gradual increase', 'List three tests for next month'],
         ['Scale on proven efficiency', 'Increase gradually', 'Keep testing'])
     ], [
-      Q('Before launch you should:', ['Test conversion tracking and landing pages', 'Disable billing', 'Remove ads', 'Skip checks'], 0, 'Broken tracking wastes spend.'),
-      Q('Which should come first when optimizing?', ['Fix tracking and disapprovals', 'Increase bids', 'Change logo', 'Buy more traffic'], 0, 'Fundamentals first.'),
+      Q('Before launch you should:', ['Test conversion tracking and landing pages', 'Raise the daily budget sharply to gather data fast', 'Turn on every recommendation', 'Wait for the first clicks first'], 0, 'Broken tracking wastes spend.'),
+      Q('Which should come first when optimizing?', ['Fix tracking and disapprovals', 'Raise bids on top keywords', 'Launch more ad groups', 'Increase the daily budget'], 0, 'Fundamentals first.'),
       Q('Why change one thing at a time?', ['It makes learning clear', 'It is required by Google', 'It saves ink', 'It improves hosting'], 0, 'You can attribute results.'),
       Q('A typical gradual budget increase is about:', ['5x at once', '20% steps', 'Zero', '100x'], 1, 'Gradual changes avoid disruption.'),
-      Q('Impression share lost to budget indicates:', ['Missed opportunity from limited budget', 'Broken tracking', 'Policy issues', 'Low quality'], 0, 'You could capture more if budget allowed.')
+      Q('Impression share lost to budget indicates:', ['Missed opportunity from limited budget', 'Ads were rejected by a policy check', 'Low relevance pushed ads down the page', 'Conversion tracking stopped recording'], 0, 'You could capture more if budget allowed.')
     ])
   ]);
 })();

@@ -31,10 +31,10 @@
         ['Link intersect finds proven prospects', 'Study which assets attract links', 'Prioritize what is replicable'])
     ], [
       Q('What does rel="sponsored" mark?', ['Links within your own website', 'Paid or affiliate links', 'Broken links that return 404', 'Image files used on the page'], 1, 'Sponsored marks links that are paid or part of advertising agreements.'),
-      Q('Which is typically most valuable?', ['A relevant editorial link from a respected site', 'Links in forum signatures', 'Hundreds of directory listings', 'Automated comment spam links'], 0, 'Relevance, trust and editorial placement matter.'),
+      Q('Which is typically most valuable?', ['A relevant editorial link from a respected site', 'A sitewide footer link bought from a gaming site', 'A bulk package of listings in general directories', 'A comment link dropped on many unrelated blogs'], 0, 'Relevance, trust and editorial placement matter.'),
       Q('Third-party authority metrics (DR, DA) are:', ['Used by Google directly', 'Vendor estimates', 'Official Google scores', 'Meta tags'], 1, 'They are proprietary approximations.'),
       Q('A link intersect analysis finds:', ['Sites linking to competitors but not you', 'Your slowest pages across the site', 'Duplicate titles on your templates', 'Oversized images that need compressing'], 0, 'They are proven, relevant prospects.'),
-      Q('A warning sign of a poor link source is:', ['A real audience that reads the site', 'Openly selling guest posts on any topic', 'Visible editorial standards', 'Content relevant to your topic'], 1, 'Pay-to-post sites on all topics often have poor quality.')
+      Q('A warning sign of a poor link source is:', ['The site has named authors and clear editing rules', 'Openly selling guest posts on any topic', 'The site rejects pitches that do not fit its topic', 'The site\'s readers comment and share its articles'], 1, 'Pay-to-post sites on all topics often have poor quality.')
     ]),
     S('Digital PR and linkable assets', [
       L('Creating linkable assets', 10,
@@ -59,9 +59,9 @@
         ['Pick one expert in your company and list topics they can comment on', 'Monitor journalist requests for a week', 'Send one tailored reply'],
         ['Speed and relevance win', 'Provide unique insight', 'Relationships create repeat opportunities'])
     ], [
-      Q('Which asset is likely to earn links?', ['Original survey data with clear methodology', 'A copy of a competitor\'s text', 'A keyword-stuffed page', 'A blank placeholder page'], 0, 'Original data provides something citable.'),
+      Q('Which asset is likely to earn links?', ['Original survey data with clear methodology', 'A rewrite of an article that already ranks well', 'A page listing your services with many keywords', 'A short announcement that you updated your logo'], 0, 'Original data provides something citable.'),
       Q('What is a common newsworthy element?', ['Novelty or a surprising number', 'Long paragraphs of dense text', 'A larger number of keywords', 'Hidden text on the page'], 0, 'Surprising data and novelty attract coverage.'),
-      Q('What belongs in a press kit?', ['Findings, quotes, images and data download', 'Login passwords for the site', 'Only a company logo', 'Nothing at all'], 0, 'It helps journalists quickly build a story.'),
+      Q('What belongs in a press kit?', ['Findings, quotes, images and data download', 'Admin passwords, hosting details and invoices', 'A sales brochure with prices and a discount code', 'A keyword list and the site\'s backlink report'], 0, 'It helps journalists quickly build a story.'),
       Q('For reactive PR, response speed should be:', ['Within hours', 'Within months', 'Irrelevant', 'After publication'], 0, 'Journalists work to tight deadlines.'),
       Q('The best approach to journalists is:', ['Demand a link in the first message', 'Be helpful, accurate and relevant', 'Send the same message to every journalist', 'Ignore replies you do not like'], 1, 'Trust and usefulness build relationships.')
     ]),
@@ -119,9 +119,9 @@
     ], [
       Q('A manual action is applied by:', ['An algorithm only, with no human involved', 'A human reviewer at Google', 'The site owner who submitted it', 'A web browser'], 1, 'Manual actions are reported in Search Console.'),
       Q('Which tactic violates link spam policies?', ['Earning links through original research', 'Buying links that pass ranking credit', 'Linking to sources', 'Press coverage'], 1, 'Paid links without proper attributes are against policies.'),
-      Q('When is the disavow tool most appropriate?', ['For any link from a low-authority site', 'For manual actions or clear paid-link schemes you cannot remove', 'As weekly routine maintenance', 'As a way to raise rankings'], 1, 'It is a last resort.'),
+      Q('When is the disavow tool most appropriate?', ['Whenever a tool labels a link toxic, even with no manual action and no paid links involved', 'For manual actions or clear paid-link schemes you cannot remove', 'As a monthly routine to keep the profile tidy', 'Whenever rankings drop after a core update'], 1, 'It is a last resort.'),
       Q('What should you try before disavowing?', ['Nothing, because disavowing always comes first', 'Contacting site owners to remove links', 'Buying more links to dilute them', 'Deleting your own website'], 1, 'Removal is preferred where possible.'),
-      Q('The best way to measure link building is:', ['The raw count of new links gained', 'Relevant referring domains plus ranking and revenue impact', 'The number of outreach emails sent', 'The page weight of the linked pages'], 1, 'Outcomes matter more than counts.')
+      Q('The best way to measure link building is:', ['The raw number of new links each month, plus the domain score of every site you contacted', 'Relevant referring domains plus ranking and revenue impact', 'Outreach emails sent and replies received', 'Domain scores of every site that was contacted'], 1, 'Outcomes matter more than counts.')
     ])
   ]);
 })();

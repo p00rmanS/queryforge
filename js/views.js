@@ -336,6 +336,7 @@
       (l.deep ? '<details class="deep"><summary>Go deeper: practice, details and edge cases</summary><div class="deep-body">' + QF.blocks(l.deep) + '</div></details>' : '') +
       (l.say ? '<section class="say"><h2>Say it to the client</h2>' + l.say.map(function (x) { return '<p class="bubble you">' + fmt(x) + '</p>'; }).join('') + '</section>' : '') +
       (l.oops ? '<section class="oops"><h2>Avoid the cringe</h2><p>' + fmt(l.oops) + '</p></section>' : '') +
+      (l.sources ? '<p class="checked"><b>Checked against official pages, ' + QF.checkedOn + ':</b> ' + l.sources.map(function (x) { return '<a href="' + x[1] + '" rel="noopener" target="_blank">' + esc(x[0]) + '</a>'; }).join(', ') + '. Ad platforms change often, so confirm before you quote this.</p>' : '') +
       '<section><h2>Try it yourself</h2><ul class="checklist">' + l.exercise.map(function (x, i) {
         return '<li><label><input type="checkbox" data-action="lesson-check" data-key="' + l.key + '" data-i="' + i + '"' + (checks[i] ? ' checked' : '') + '><span>' + fmt(x) + '</span></label></li>';
       }).join('') + '</ul></section>' +

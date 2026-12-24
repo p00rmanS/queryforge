@@ -37,7 +37,7 @@
       Q('Organic CTR with 1,400 clicks and 52,000 impressions is about:', ['0.5%', '2.7%', '7%', '27%'], 1, '1,400 ÷ 52,000 is about 0.0269.'),
       Q('Website conversion rate from organic visitors (7 inquiries from 1,400 clicks) is:', ['0.5%', '5%', '7%', '50%'], 0, '7 ÷ 1,400 = 0.005, which is 0.5 percent.'),
       Q('Clicks rise from 1,400 to 1,610. The percent change is:', ['10%', '12%', '15%', '21%'], 2, '210 ÷ 1,400 = 0.15.'),
-      Q('Which comparison with competitors is fairest?', ['Compare with the practices that rank for the target searches and note differences you cannot control', 'Only compare to the biggest national chain', 'Ignore competitors', 'Compare only logos'], 0, 'Fair, relevant comparisons give useful and honest insight.')
+      Q('Which comparison with competitors is fairest?', ['Compare with the practices that rank for the target searches and note differences you cannot control', 'Compare only against the biggest national chain and copy what it does', 'Compare homepage designs and judge which business looks more modern', 'Skip competitors and compare the client only with last year\'s version'], 0, 'Fair, relevant comparisons give useful and honest insight.')
     ]),
     S('Do the work: SEO', [
       L('Prioritizing the audit findings', 12,
@@ -68,9 +68,9 @@
         { oops: 'Replying to a review with "Thanks for visiting us for your root canal!" It can breach patient privacy.' })
     ], [
       Q('Which fix is both high impact and very low effort?', ['Making the phone number tappable on mobile', 'Rebuilding the whole site', 'Adding structured data to every page first', 'Buying links'], 0, 'It takes minutes and helps every mobile visitor who wants to call.'),
-      Q('"How much does teeth whitening cost" (5,400, national) is best used:', ['As an FAQ topic on the whitening page', 'As the page title', 'As the homepage keyword', 'As a link-building target'], 0, 'It is informational and not local, so it supports rather than leads.'),
-      Q('Why map one keyword cluster to one page?', ['It prevents pages competing with each other', 'It is faster to crawl', 'Google demands it', 'It removes the need for content'], 0, 'This avoids cannibalization.'),
-      Q('How should a clinic reply to a public review?', ['Thank the reviewer without revealing patient or treatment details', 'Mention the exact procedure', 'Argue with negative reviewers', 'Ignore all reviews'], 0, 'Privacy rules require care in public replies.'),
+      Q('"How much does teeth whitening cost" (5,400, national) is best used:', ['As an FAQ topic on the whitening page', 'As the title and main heading of the homepage', 'As the main ad-free category', 'As anchor text for bought links'], 0, 'It is informational and not local, so it supports rather than leads.'),
+      Q('Why map one keyword cluster to one page?', ['It prevents pages competing with each other', 'It lets the page load more quickly', 'Google allows one keyword per page', 'It means the page needs little content'], 0, 'This avoids cannibalization.'),
+      Q('How should a clinic reply to a public review?', ['Thank the reviewer without revealing patient or treatment details', 'Confirm the visit and explain what treatment was given so readers see your side', 'Dispute the account and share appointment notes', 'Offer a discount publicly for removing it'], 0, 'Privacy rules require care in public replies.'),
       Q('Which review practice breaks platform rules?', ['Offering a discount for a five-star review', 'Sending a direct review link to every patient', 'Replying to reviews', 'Training staff to ask politely'], 0, 'Incentivized reviews are prohibited.')
     ]),
     S('Do the work: PPC', [
@@ -104,7 +104,7 @@
       Q('Whitening cost per lead at CPC $3.10 and 8% conversion is:', ['$3.88', '$38.75', '$62.00', '$387.50'], 1, '3.10 ÷ 0.08 = 38.75.'),
       Q('Allowable CPL for whitening ($400 value, 55% margin, 30% close rate) is:', ['$66', '$120', '$220', '$400'], 0, '400 × 0.55 × 0.30 = 66.'),
       Q('Which targeting setting suits a local clinic?', ['Presence in the service area', 'Presence or interest worldwide', 'Interest only', 'No location'], 0, 'It targets people actually located near the clinic.'),
-      Q('What should you avoid sending to advertising platforms?', ['Patient health details', 'Page URLs', 'Conversion counts', 'Campaign names'], 0, 'Health data is sensitive and legally protected.')
+      Q('What should you avoid sending to advertising platforms?', ['Patient health details', 'Landing page URLs', 'Total conversion counts', 'Campaign and ad names'], 0, 'Health data is sensitive and legally protected.')
     ]),
     S('Report, crisis and presentation', [
       L('Reading the month-three report', 12,
@@ -137,8 +137,8 @@
       Q('Impressions rose 17% and clicks rose 15%. What happens to CTR?', ['It falls slightly', 'It rises a lot', 'It becomes zero', 'It cannot be calculated'], 0, 'Clicks grew a little slower than impressions.'),
       Q('Website conversion rate in month three (11 inquiries from 1,610 clicks) is about:', ['0.7%', '7%', '11%', '70%'], 0, '11 ÷ 1,610 is about 0.0068.'),
       Q('Ad cost per lead with $1,480 and 27 leads is about:', ['$27', '$54.81', '$148', '$1,480'], 1, '1,480 ÷ 27 = 54.81.'),
-      Q('A sudden sitewide traffic drop right after a theme update is most likely to be:', ['A technical setting such as noindex being switched on', 'A new Google update every time', 'Seasonal', 'A lost domain name'], 0, 'A change on our side on the same date points to a technical cause.'),
-      Q('How should you respond to the owner asking "Did you break something?"', ['Acknowledge, investigate in order and report facts with an update time', 'Deny it immediately', 'Blame the designer', 'Wait a week'], 0, 'A calm, factual response builds trust.')
+      Q('A sudden sitewide traffic drop right after a theme update is most likely to be:', ['A technical setting such as noindex being switched on', 'A core update that happens to roll out that hour', 'Normal seasonal demand for the business', 'A competitor buying a large batch of links'], 0, 'A change on our side on the same date points to a technical cause.'),
+      Q('How should you respond to the owner asking "Did you break something?"', ['Acknowledge, investigate in order and report facts with an update time', 'Deny that anything changed on your side and wait to see if it recovers by itself', 'Point to the designer\'s work', 'Wait a week to see if it recovers'], 0, 'A calm, factual response builds trust.')
     ])
   ]);
 })();

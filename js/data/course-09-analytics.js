@@ -39,9 +39,9 @@
     ], [
       Q('How long does Search Console retain Performance data?', ['Only 7 days', '16 months', '5 years', 'Forever'], 1, 'Export to keep longer history.'),
       Q('CTR is calculated as:', ['Clicks divided by impressions', 'Impressions divided by clicks', 'Position divided by clicks', 'Clicks times position'], 0, 'CTR = clicks / impressions.'),
-      Q('Which report shows why URLs are not indexed?', ['Pages (indexing) report', 'The Links report', 'The Settings area', 'The Sitemaps report'], 0, 'It lists exclusion reasons.'),
+      Q('Which report shows why URLs are not indexed?', ['Pages (indexing) report', 'Crawl stats report in settings', 'Links report', 'Core Web Vitals report'], 0, 'It lists exclusion reasons.'),
       Q('Requesting indexing in URL Inspection:', ['Guarantees the page will be indexed', 'Is a nudge, not a guarantee', 'Deletes the page from the index', 'Changes the page\'s ranking'], 1, 'Google decides whether to index.'),
-      Q('To check cannibalization for a query:', ['Filter by the query, view the Pages tab', 'Check the page speed report', 'View the Crawl Stats report', 'Inspect the robots.txt file'], 0, 'Multiple URLs sharing impressions indicate overlap.')
+      Q('To check cannibalization for a query:', ['Filter by the query, view the Pages tab', 'Filter by device, then open the Countries tab', 'Open the Sitemaps report and check the status', 'Run the URL through a page speed test'], 0, 'Multiple URLs sharing impressions indicate overlap.')
     ]),
     S('Google Analytics 4 for SEO', [
       L('GA4 basics: events, users and sessions', 9,
@@ -69,8 +69,8 @@
       Q('GA4 is based on:', ['Pageviews only', 'Events', 'Cookies only', 'Server logs'], 1, 'Everything is an event.'),
       Q('What replaced "conversions" naming in GA4?', ['Goals', 'Key events', 'Hits', 'Tags'], 1, 'Key events is the current term.'),
       Q('Which tool tests events before relying on data?', ['DebugView', 'robots.txt tester', 'Sitemap', 'Disavow'], 0, 'DebugView shows events in real time.'),
-      Q('Why might GA4 organic sessions be lower than Search Console clicks?', ['Consent declines, ad blockers and definition differences', 'Google hides most of the data from GA4', 'Search Console numbers are always wrong', 'It is impossible for the two to differ'], 0, 'The tools measure differently.'),
-      Q('Linking Search Console to GA4 enables:', ['Query and landing page data in GA4', 'Automatic ranking improvements', 'Free advertising credit', 'Faster hosting for your site'], 0, 'The integration adds search data to GA4 reports.')
+      Q('Why might GA4 organic sessions be lower than Search Console clicks?', ['Consent declines, ad blockers and definition differences', 'GA4 counts every search impression as a session even when nobody visits', 'Search Console counts visits from social media', 'GA4 only records visitors who convert'], 0, 'The tools measure differently.'),
+      Q('Linking Search Console to GA4 enables:', ['Query and landing page data in GA4', 'Editing page titles from inside GA4', 'Automatic indexing of new pages', 'Ad spend data in Search Console'], 0, 'The integration adds search data to GA4 reports.')
     ]),
     S('Rank tracking and reporting', [
       L('Tracking rankings sensibly', 9,
@@ -95,11 +95,11 @@
         ['Draft a one-page report with result, drivers, risks, actions', 'Add one chart and one commentary', 'Share for feedback'],
         ['Result, drivers, actions', 'Be honest about uncertainty', 'Report business outcomes'])
     ], [
-      Q('Rank trackers differ from your personal search because they:', ['Use consistent non-personalized settings', 'Always show wrong results', 'Return random results every time', 'Ignore location completely'], 0, 'Consistency allows trend tracking.'),
-      Q('Share of voice estimates:', ['Page speed across your site', 'Share of clicks your tracked keywords capture', 'The number of links pointing to you', 'How many emails you send'], 1, 'It compares visibility among competitors.'),
+      Q('Rank trackers differ from your personal search because they:', ['Use consistent non-personalized settings', 'Read positions from your own browser history', 'Include paid ads in the organic position count', 'Check rankings only while signed in as the owner'], 0, 'Consistency allows trend tracking.'),
+      Q('Share of voice estimates:', ['The share of your pages that Google has indexed', 'Share of clicks your tracked keywords capture', 'The percentage of links that use brand anchors', 'The number of social mentions compared to rivals'], 1, 'It compares visibility among competitors.'),
       Q('Which tool connects to Search Console and GA4 for free dashboards?', ['Looker Studio', 'A plain text notepad', 'A drawing program', 'The robots.txt file'], 0, 'Looker Studio has native connectors.'),
-      Q('A good report states:', ['Result, drivers, and recommended actions', 'Only raw numbers', 'Only screenshots', 'Only technical jargon'], 0, 'It should support decisions.'),
-      Q('Because SEO has lag and confounders you should:', ['Avoid claiming single causes without evidence', 'Claim credit for everything that improves', 'Hide the data that is hard to explain', 'Never report on results'], 0, 'Honesty builds credibility.')
+      Q('A good report states:', ['Result, drivers, and recommended actions', 'Every metric available, unfiltered and unexplained', 'Screenshots of each dashboard', 'Only the numbers that went up'], 0, 'It should support decisions.'),
+      Q('Because SEO has lag and confounders you should:', ['Avoid claiming single causes without evidence', 'Credit the most recent change for any improvement', 'Wait a full year before reporting anything', 'Report rankings only and leave out causes'], 0, 'Honesty builds credibility.')
     ])
   ]);
 })();

@@ -34,11 +34,11 @@
         ['Sketch a campaign with one objective, two audiences and three ads', 'Decide the single variable you would test first', 'Write a rule for when to refresh creative'],
         ['Keep structures simple', 'Spread budget enough for the platform to learn', 'Test one variable at a time'])
     ], [
-      Q('Search ads are described as intent-based because:', ['People searched for something related', 'They interrupt scrolling', 'They are always free', 'They require no keywords'], 0, 'Searchers have already expressed a need.'),
-      Q('Social platforms mainly target:', ['People by audience, interest or behavior', 'Only keywords', 'Only domain names', 'Only page titles'], 0, 'Audiences replace keywords as the targeting method.'),
-      Q('LinkedIn is typically best suited to:', ['B2B targeting by job title and industry', 'Only teenagers', 'Local restaurants only', 'Search ads'], 0, 'Professional targeting is its strength, with higher costs.'),
-      Q('If asked to run a channel you have never used, you should:', ['Be honest and learn, partner or decline', 'Pretend you know it', 'Promise guaranteed results', 'Ignore the request'], 0, 'Honesty protects the client and your reputation.'),
-      Q('High frequency with falling results usually suggests:', ['The creative is tired and needs refreshing', 'The domain is too short', 'Tracking is perfect', 'The audience is too small to exist'], 0, 'People have seen the same ad too many times.')
+      Q('Search ads are described as intent-based because:', ['People searched for something related', 'They interrupt people while scrolling', 'They are free until someone buys', 'They are shown without any keywords'], 0, 'Searchers have already expressed a need.'),
+      Q('Social platforms mainly target:', ['People by audience, interest or behavior', 'Exact search keywords and match types', 'Domain names the person has typed', 'Page titles that rank in Google'], 0, 'Audiences replace keywords as the targeting method.'),
+      Q('LinkedIn is typically best suited to:', ['B2B targeting by job title and industry', 'Teenagers shopping for fashion and games', 'Walk-in trade for local cafes', 'Shopping ads for groceries'], 0, 'Professional targeting is its strength, with higher costs.'),
+      Q('If asked to run a channel you have never used, you should:', ['Be honest and learn, partner or decline', 'Say you know it and learn as you bill', 'Promise results to win the work', 'Run it on the biggest budget to learn'], 0, 'Honesty protects the client and your reputation.'),
+      Q('High frequency with falling results usually suggests:', ['The creative is tired and needs refreshing', 'The landing page\'s domain name is too short', 'Tracking is working perfectly', 'The audience has never seen the ad'], 0, 'People have seen the same ad too many times.')
     ]),
     S('Email and customer relationships', [
       L('Why email still matters, and consent', 10,
@@ -66,11 +66,11 @@
         ['List the metrics you would report for a monthly newsletter', 'Add UTM tags to a sample email link', 'Write a note explaining why open rates are not reliable'],
         ['Rely on clicks, conversions and revenue', 'Open rates are inflated by privacy features', 'Tag links so email shows as its own channel'])
     ], [
-      Q('Why is email called an owned audience?', ['The business can reach subscribers without paying a platform each time', 'It is free to build', 'It never needs consent', 'It replaces a website'], 0, 'Subscribers are on your list, not rented from a platform.'),
+      Q('Why is email called an owned audience?', ['The business can reach subscribers without paying a platform each time', 'Sending email costs nothing and needs no consent from the people receiving it', 'No consent is needed to send it', 'It removes the need for a website'], 0, 'Subscribers are on your list, not rented from a platform.'),
       Q('What should you never do?', ['Buy email lists', 'Offer an unsubscribe link', 'Collect sign-ups on a website', 'Send a welcome email'], 0, 'Purchased lists lack consent and damage deliverability.'),
       Q('Which metric is unreliable because of privacy features?', ['Open rate', 'Click rate', 'Revenue per email', 'Unsubscribe rate'], 0, 'Mail privacy features can trigger false opens.'),
       Q('An abandoned cart email is an example of:', ['An automation', 'A newsletter broadcast', 'A search ad', 'A backlink'], 0, 'It is triggered by user behavior.'),
-      Q('What do SPF, DKIM and DMARC help with?', ['Proving email is really from the sender', 'Ranking in Google', 'Faster sites', 'Writing subject lines'], 0, 'They are authentication records that improve deliverability.')
+      Q('What do SPF, DKIM and DMARC help with?', ['Proving email is really from the sender', 'Raising the sender\'s ranking in Google Search', 'Loading email images faster', 'Writing better subject lines'], 0, 'They are authentication records that improve deliverability.')
     ]),
     S('Video, display and the whole funnel', [
       L('YouTube basics: video SEO and video ads', 10,
@@ -99,11 +99,11 @@
         ['Different channels do different jobs', 'Attribution is imperfect, so look at trends', 'Start with the channels that fit the goal and budget'],
         { say: ['"Search is where people buy, but other channels are often how they first hear of you. We will measure them together rather than in isolation."'] })
     ], [
-      Q('Which of these helps video SEO?', ['A clear title, description, chapters and captions', 'Hiding the topic', 'Very long keyword lists', 'No description'], 0, 'These help viewers and search systems understand the video.'),
-      Q('Display ads are generally best for:', ['Awareness and remarketing', 'Replacing all search ads', 'Local map listings', 'Fixing site speed'], 0, 'They are cheap to show and good for reminders.'),
-      Q('What is the purpose of placement exclusions?', ['To avoid poor-quality sites and apps', 'To raise CPC', 'To change the logo', 'To verify domains'], 0, 'Exclusions limit wasted impressions and clicks.'),
-      Q('Why can last-click attribution mislead in multi-channel plans?', ['It gives all credit to the final touch', 'It counts too many conversions', 'It ignores clicks entirely', 'It only works for email'], 0, 'Earlier channels that introduced the brand get no credit.'),
-      Q('For many small businesses the sensible first channels are:', ['Search and local listings', 'Only TikTok', 'Only billboards', 'Only display'], 0, 'High-intent channels usually pay back soonest.')
+      Q('Which of these helps video SEO?', ['A clear title, description, chapters and captions', 'A vague title and a very long list of keywords in the description', 'A very long list of keywords in the title', 'An empty description with many tags'], 0, 'These help viewers and search systems understand the video.'),
+      Q('Display ads are generally best for:', ['Awareness and remarketing', 'Capturing urgent, high-intent searches', 'Appearing in local map results', 'Repairing slow landing pages'], 0, 'They are cheap to show and good for reminders.'),
+      Q('What is the purpose of placement exclusions?', ['To avoid poor-quality sites and apps', 'To raise the cost of each click', 'To change which logo appears', 'To verify the advertiser\'s domain'], 0, 'Exclusions limit wasted impressions and clicks.'),
+      Q('Why can last-click attribution mislead in multi-channel plans?', ['It gives all credit to the final touch', 'It counts every sale several times over', 'It ignores the clicks on search ads', 'It gives all credit to the first visit'], 0, 'Earlier channels that introduced the brand get no credit.'),
+      Q('For many small businesses the sensible first channels are:', ['Search and local listings', 'TikTok and influencer deals', 'Billboards and radio spots', 'Display and video only'], 0, 'High-intent channels usually pay back soonest.')
     ])
   ]);
 })();

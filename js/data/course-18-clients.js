@@ -43,9 +43,9 @@
         ['Contracts should state scope, fees, term and no guarantees', 'Clients should own their accounts', 'A structured onboarding builds trust'],
         { oops: 'Creating ad or analytics accounts under your own login for a client. If they leave, you hold their data hostage, or lose it. Always create or use accounts owned by the client.' })
     ], [
-      Q('What is the main purpose of a discovery call?', ['To pitch all your services', 'To listen and understand the client\'s business and goals', 'To close the deal in ten minutes', 'To argue about price'], 1, 'Understanding the problem lets you propose the right solution.'),
-      Q('Why find out who decides and who approves budgets?', ['To avoid delays and talk to the right people', 'To get passwords', 'To raise your price', 'To skip the proposal'], 0, 'Missing a decision maker can stall a project for weeks.'),
-      Q('Which statement should appear in a good proposal?', ['"SEO services included"', 'A clear scope, exclusions and timeline', 'A guarantee of #1', 'Only the price'], 1, 'Detail about what is and is not included avoids misunderstandings.'),
+      Q('What is the main purpose of a discovery call?', ['To present your full list of services, packages and monthly prices', 'To listen and understand the client\'s business and goals', 'To get a signature before the call ends', 'To show the client their SEO mistakes'], 1, 'Understanding the problem lets you propose the right solution.'),
+      Q('Why find out who decides and who approves budgets?', ['To avoid delays and talk to the right people', 'So you can collect their account passwords', 'So you can quote a higher price to seniors', 'So you can skip writing a formal proposal'], 0, 'Missing a decision maker can stall a project for weeks.'),
+      Q('Which statement should appear in a good proposal?', ['"All SEO services as needed, billed monthly"', 'A clear scope, exclusions and timeline', '"We guarantee page one within three months"', '"Details of the work to be agreed later"'], 1, 'Detail about what is and is not included avoids misunderstandings.'),
       Q('Who should own the client\'s ad and analytics accounts?', ['The agency', 'The client', 'Google', 'The freelancer\'s friend'], 1, 'Clients should own their accounts and give you access.'),
       Q('In a PPC project, who normally pays the ad platform for clicks?', ['The agency, hidden in its fee', 'The client directly', 'Google pays the agency', 'Nobody'], 1, 'The client pays ad spend to the platform; your management fee is separate.')
     ]),
@@ -84,11 +84,11 @@
         ['Create a baseline report template for a new client', 'Write a forecast for a made-up client using a range and two assumptions', 'Practice explaining a baseline in one sentence'],
         ['No baseline, no proof', 'Forecasts are ranges with assumptions', 'Store dated exports and screenshots'])
     ], [
-      Q('What is the honest response to "Can you guarantee number one?"', ['Yes, in 30 days', 'No specific position can be guaranteed, but here is what we will do', 'Change the subject', 'Say only experts can'], 1, 'Nobody controls Google\'s rankings. Promise the process and reporting instead.'),
+      Q('What is the honest response to "Can you guarantee number one?"', ['Yes, we can promise number one if you commit to our twelve month budget plan', 'No specific position can be guaranteed, but here is what we will do', 'Only paid ads can ever reach the first position', 'We cannot say anything about what results to expect'], 1, 'Nobody controls Google\'s rankings. Promise the process and reporting instead.'),
       Q('About how long does meaningful SEO growth often take?', ['A day', 'A week', '3 to 6 months', 'Ten years'], 2, 'Early gains can come sooner, but real growth usually takes a few months.'),
       Q('If CPC is $3 and conversion rate is 5%, what is the cost per lead?', ['$15', '$30', '$60', '$150'], 2, '3 ÷ 0.05 = $60.'),
-      Q('Why record a baseline?', ['To fill pages in a report', 'To prove improvement and settle disagreements', 'To increase rankings', 'To avoid talking to clients'], 1, 'It gives you evidence of where you started.'),
-      Q('A good forecast is:', ['A guaranteed number', 'A range with stated assumptions', 'A secret', 'Always revenue'], 1, 'Forecasts are estimates and should show assumptions and be updated.')
+      Q('Why record a baseline?', ['To make the first monthly report look longer', 'To prove improvement and settle disagreements', 'To give Google a starting point for ranking', 'To avoid having to set goals with the client'], 1, 'It gives you evidence of where you started.'),
+      Q('A good forecast is:', ['One exact figure the client can hold you to', 'A range with stated assumptions', 'A promise based on the best case you have seen', 'A total that leaves the assumptions private'], 1, 'Forecasts are estimates and should show assumptions and be updated.')
     ]),
     S('Communicating and reporting', [
       L('Talking without jargon', 10,
@@ -125,11 +125,11 @@
         ['Tell clients early with facts and a plan', 'Own mistakes briefly and fix them', 'Never blame without evidence'],
         { say: ['"I want to flag something right away: here is what happened, what we have done, and when you will hear from me next."'], oops: 'Hiding a mistake and hoping nobody notices. The client will find out, and the hiding will be worse than the error.' })
     ], [
-      Q('Which is the best plain-language version of "canonical tag"?', ['A note telling Google which version of a page is the main one', 'A kind of password', 'A server error', 'A design feature'], 0, 'It explains the function without jargon.'),
-      Q('What should page one of a client report contain?', ['40 charts', 'Results in plain words, highlights, problems and next steps', 'Only keyword lists', 'A long essay about algorithms'], 1, 'Clients want a summary tied to their goals.'),
-      Q('After a meeting, you should:', ['Say nothing', 'Send written notes with decisions and owners', 'Delete the notes', 'Wait a month'], 1, 'A written follow-up protects both sides.'),
-      Q('When you discover a serious error, you should tell the client:', ['As soon as possible, with facts and a plan', 'Only if they ask', 'Never', 'After a year'], 0, 'Early honest communication builds trust.'),
-      Q('Which phrase is the best way to ask about understanding?', ['"Do you understand?"', '"Does that make sense, or should I explain further?"', '"You should know this."', '"It is obvious."'], 1, 'It respects the client and invites questions.')
+      Q('Which is the best plain-language version of "canonical tag"?', ['A note telling Google which version of a page is the main one', 'A tag that stops Google from seeing or indexing the duplicate versions of a page', 'A redirect that sends visitors somewhere else', 'A summary of the page that shows in search results'], 0, 'It explains the function without jargon.'),
+      Q('What should page one of a client report contain?', ['Every chart and keyword position the tools can export, with no summary', 'Results in plain words, highlights, problems and next steps', 'A full list of keyword positions', 'A history of recent algorithm updates'], 1, 'Clients want a summary tied to their goals.'),
+      Q('After a meeting, you should:', ['Wait for the client to write up what they remember', 'Send written notes with decisions and owners', 'Rely on everyone\'s memory of it', 'Start new work before confirming'], 1, 'A written follow-up protects both sides.'),
+      Q('When you discover a serious error, you should tell the client:', ['As soon as possible, with facts and a plan', 'Only if they notice and ask about it', 'After you have quietly fixed all of it', 'At the next quarterly review'], 0, 'Early honest communication builds trust.'),
+      Q('Which phrase is the best way to ask about understanding?', ['"You did follow all of that the first time, right?"', '"Does that make sense, or should I explain further?"', '"You know what that means, right?"', '"This is obvious, so let us move on."'], 1, 'It respects the client and invites questions.')
     ]),
     S('Tricky situations', [
       L('Scope creep and "quick favors"', 10,
@@ -166,11 +166,11 @@
         ['Write a handover checklist', 'Write a polite message ending a relationship', 'Create an access removal checklist'],
         ['Part on good terms: feedback, thanks, handover', 'Remove access and transfer assets', 'If you end it, do it in writing and calmly'])
     ], [
-      Q('What is scope creep?', ['A project growing beyond what was agreed', 'A new Google algorithm', 'A pricing model', 'A kind of ad'], 0, 'Small extra requests gradually expand the work without agreement.'),
-      Q('A good reply to an extra request outside scope is:', ['Do it for free forever', 'Say it is outside scope and offer options', 'Ignore it', 'Complain to the client\'s boss'], 1, 'Offer a clear route: quote it or swap it with another task.'),
-      Q('A client insists on a vanity keyword. You should:', ['Argue', 'Show data and specific alternatives', 'Agree without thinking', 'Cancel the project'], 1, 'Evidence persuades more than arguments.'),
-      Q('A good developer ticket includes:', ['Only "fix SEO"', 'Problem, examples, why it matters, fix, test and priority', 'A guess', 'Just a deadline'], 1, 'Detailed tickets are easier to act on.'),
-      Q('When a project ends you should:', ['Keep your access', 'Provide handover and remove access', 'Delete their data', 'Stop answering'], 1, 'A clean handover builds reputation and keeps accounts secure.')
+      Q('What is scope creep?', ['A project growing beyond what was agreed', 'A change in how Google ranks pages', 'A fee added when invoices are late', 'A campaign type that widens targeting'], 0, 'Small extra requests gradually expand the work without agreement.'),
+      Q('A good reply to an extra request outside scope is:', ['Do it quietly and hope it does not repeat', 'Say it is outside scope and offer options', 'Refuse and say the contract forbids talking', 'Add a surprise charge to the next invoice'], 1, 'Offer a clear route: quote it or swap it with another task.'),
+      Q('A client insists on a vanity keyword. You should:', ['Refuse to work on the account until they drop it', 'Show data and specific alternatives', 'Target it alone and report only that position', 'Promise it will rank if the budget doubles'], 1, 'Evidence persuades more than arguments.'),
+      Q('A good developer ticket includes:', ['A full crawl export attached with no explanation, owner or priority', 'Problem, examples, why it matters, fix, test and priority', 'A full crawl export with no notes', 'A deadline and the client\'s name'], 1, 'Detailed tickets are easier to act on.'),
+      Q('When a project ends you should:', ['Keep a login in case they need help', 'Provide handover and remove access', 'Delete the reports you created', 'Stop replying after the last invoice'], 1, 'A clean handover builds reputation and keeps accounts secure.')
     ])
   ]);
 })();

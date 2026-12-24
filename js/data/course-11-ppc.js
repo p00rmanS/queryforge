@@ -28,13 +28,22 @@
          'Learning status appears after major changes. Avoid edits during learning. Improve signals through first-party data: customer match lists, offline conversion imports and enhanced conversions, so bidding can optimize towards real revenue, not just form fills.'],
         ['A two-day flash sale with +40% expected conversion rate is entered as a seasonality adjustment. A tracking outage on a Tuesday is added as a data exclusion.'],
         ['List upcoming promotions to plan adjustments', 'Set up enhanced conversions or offline imports', 'Create a customer match list'],
-        ['Use seasonality adjustments for short events', 'Exclude bad data', 'Improve signals with first-party data'])
+        ['Use seasonality adjustments for short events', 'Exclude bad data', 'Improve signals with first-party data']),
+      L('AI Max for Search: what changes and how to control it', 11,
+        ['Name the three AI Max features', 'Know the Dynamic Search Ads timeline', 'Test it without losing control'],
+        ['**AI Max** is a set of features you switch on inside a Search campaign, not a new campaign type. It has three: **search term matching** (reaching searches beyond your keyword list), **text customization** (generating ad text from your site and assets) and **final URL expansion** (sending people to the page on your site that Google judges most relevant).',
+         'It is replacing older automation. Campaigns using automatically created assets or campaign-level broad match began upgrading in September 2026. **Dynamic Search Ads** auto-upgrade starts in February 2027 (Google moved this date back from September 2026), and when a DSA campaign upgrades, all three features are turned on. If you inherit DSA campaigns, plan and test before Google does it for you.',
+         'Control it like any automation: make sure conversion tracking reflects real business value, add negative keywords and brand settings, exclude pages that should never receive ads (careers, blog, out-of-stock items), read the search terms and the landing pages actually used, and check generated text for claims the client cannot support.'],
+        ['A law firm has a DSA campaign covering its whole site. Before the upgrade, the manager excludes the careers and news pages, reviews six months of search terms for negatives, and runs AI Max as an experiment against the current setup for four weeks. Generated headlines that promise outcomes are removed, because the firm cannot make those claims.'],
+        ['Find any DSA or campaign-level broad match campaigns in an account you can see', 'List the URLs you would exclude from URL expansion', 'Write the success measure for an AI Max experiment before turning it on'],
+        ['AI Max is search term matching, text customization and URL expansion', 'DSA auto-upgrades start in February 2027', 'Exclusions, negatives and claim checks keep it safe'],
+        { say: ['"Google is replacing the dynamic ads you use now. I would rather test the new version on our terms in advance than have it switch on by itself."'], oops: 'Finding out about an automatic upgrade from the client, after ads have pointed at the careers page.' })
     ], [
       Q('Target ROAS is best when:', ['Conversion values vary', 'No tracking exists', 'Only calls matter', 'All conversions are worth the same'], 0, 'It optimizes for value.'),
-      Q('A common guideline before using Target CPA is:', ['Zero conversions', 'About 30 conversions in 30 days', '5 clicks', 'One year of data'], 1, 'Enough data helps the model.'),
+      Q('A common guideline before using Target CPA is:', ['Any campaign with 5 clicks in a week', 'About 30 conversions in 30 days', 'At least 1,000 conversions in one day', 'A full year of manual bidding history'], 1, 'Enough data helps the model.'),
       Q('Aggressive targets can:', ['Limit volume', 'Always raise volume', 'Fix tracking', 'Remove ads'], 0, 'Tight targets restrict auctions entered.'),
       Q('Seasonality adjustments are for:', ['Short events', 'Year-long trends', 'Changing domains', 'Quality Score'], 0, 'They are for brief predictable shifts.'),
-      Q('Offline conversion imports help:', ['Optimize towards real revenue', 'Reduce impressions', 'Block competitors', 'Delete data'], 0, 'They tie bidding to actual sales.')
+      Q('Offline conversion imports help:', ['Optimize towards real revenue', 'Lower the cost of each click directly', 'Stop competitors bidding on your brand', 'Track visitors who refuse all cookies'], 0, 'They tie bidding to actual sales.')
     ]),
     S('Performance Max', [
       L('What Performance Max is and when to use it', 9,
@@ -46,7 +55,7 @@
         ['PMax spans all Google inventory', 'Asset groups feed automation', 'Check incrementality']),
       L('Controlling Performance Max', 10,
         ['Use brand exclusions and negatives', 'Use audience signals and URL expansion controls', 'Split asset groups sensibly'],
-        ['Control levers include **brand exclusions** (to keep brand traffic in Search campaigns), **account-level negative keywords**, location and language targeting, audience signals (hints, not hard targeting), final URL expansion settings, and exclusions for URLs. Use search term insights to see categories driving results.',
+        ['Control levers include **brand exclusions** (to keep brand traffic in Search campaigns), **negative keywords** (campaign-level or account-level; campaign ones apply to Search and Shopping inventory), the **channel performance report**, location and language targeting, audience signals (hints, not hard targeting), final URL expansion settings, and exclusions for URLs. Use search term insights to see categories driving results.',
          'Structure asset groups by product theme or margin tiers with matching creative. Separate campaigns for products with different ROAS goals so one target does not mismatch another. Feed quality (titles, images, GTINs) heavily influences retail performance.'],
         ['Brand exclusions are added to the PMax campaign, and brand terms are served by a dedicated Search campaign with lower CPCs. Reported ROAS falls, but profit from new customers rises.'],
         ['Check brand exclusion settings', 'Review search term insights', 'Split campaigns by margin tier'],
@@ -59,11 +68,11 @@
         ['Audit asset variety', 'Upload a short custom video', 'Plan a geo test'],
         ['Provide varied quality assets', 'Replace low performers', 'Test incrementality'])
     ], [
-      Q('Performance Max serves across:', ['Search only', 'Multiple Google channels', 'Email only', 'Social networks'], 1, 'It spans Google inventory.'),
-      Q('Brand exclusions in PMax help to:', ['Keep brand traffic in Search campaigns', 'Increase brand bids', 'Remove assets', 'Disable feeds'], 0, 'They limit brand capture.'),
-      Q('Audience signals are:', ['Hints for automation', 'Hard targeting', 'Billing options', 'Policies'], 0, 'They guide but do not restrict.'),
-      Q('MER stands for:', ['Marketing efficiency ratio', 'Minimum earnings return', 'Media exposure rate', 'Market entry rate'], 0, 'Total revenue / total ad spend.'),
-      Q('Geo experiments are used to:', ['Measure incrementality', 'Change fonts', 'Block countries', 'Edit feeds'], 0, 'They compare exposed and control regions.')
+      Q('Performance Max serves across:', ['Search results pages only', 'Multiple Google channels', 'Display sites and apps only', 'Third-party social networks'], 1, 'It spans Google inventory.'),
+      Q('Brand exclusions in PMax help to:', ['Keep brand traffic in Search campaigns', 'Raise bids on your own brand terms', 'Show the brand logo on every asset', 'Stop competitors using your brand'], 0, 'They limit brand capture.'),
+      Q('Audience signals are:', ['Hints for automation', 'Strict targeting limits', 'Billing thresholds', 'Ad policy warnings'], 0, 'They guide but do not restrict.'),
+      Q('MER stands for:', ['Marketing efficiency ratio', 'Minimum expected return', 'Media exposure rating', 'Margin estimate ratio'], 0, 'Total revenue / total ad spend.'),
+      Q('Geo experiments are used to:', ['Measure incrementality', 'Improve Quality Score', 'Restrict ads by law', 'Test landing page fonts'], 0, 'They compare exposed and control regions.')
     ]),
     S('Ad copy testing and negative keywords', [
       L('Testing ad copy with discipline', 10,
@@ -88,11 +97,11 @@
         ['Add one ad customizer with a fallback', 'Review asset performance', 'Add promotion and price assets'],
         ['Customizers add relevance', 'Always set fallbacks', 'Assets expand ad space'])
     ], [
-      Q('A good ad test changes:', ['Many variables at once', 'One meaningful variable', 'Nothing', 'The domain'], 1, 'Single-variable tests give clear learning.'),
+      Q('A good ad test changes:', ['Several variables at once', 'One meaningful variable', 'The budget and nothing else', 'Whatever the tool suggests'], 1, 'Single-variable tests give clear learning.'),
       Q('A common confidence threshold:', ['50%', '95%', '10%', '1%'], 1, '95% is typical.'),
       Q('Which negative match type is more precise?', ['Phrase or exact', 'All broad', 'None', 'Auto'], 0, 'They limit the block to specific patterns.'),
-      Q('Shared negative lists are good for:', ['Universal negatives across campaigns', 'Bidding', 'Creating ads', 'Reporting'], 0, 'They reduce repetition.'),
-      Q('Why set fallback text in customizers?', ['In case data is missing', 'To lengthen ads', 'To block bids', 'To rename accounts'], 0, 'Fallbacks prevent broken ads.')
+      Q('Shared negative lists are good for:', ['Universal negatives across campaigns', 'Sharing one daily budget across campaigns', 'Copying ad text', 'Grouping reports'], 0, 'They reduce repetition.'),
+      Q('Why set fallback text in customizers?', ['In case data is missing', 'So ads can exceed limits', 'So bids pause on weekends', 'So the ad skips review'], 0, 'Fallbacks prevent broken ads.')
     ]),
     S('Landing page optimization for paid traffic', [
       L('Message match and page structure', 10,
@@ -117,10 +126,10 @@
         ['List 5 test ideas and score them', 'Set up a heatmap on one page', 'Run an A/B test'],
         ['Prioritize by impact and ease', 'Use behavior data', 'Segment by device'])
     ], [
-      Q('Message match means:', ['The page continues the ad promise', 'Using the same font', 'Identical design', 'Same URL'], 0, 'Visitors expect continuity.'),
-      Q('Reducing form fields typically:', ['Improves conversion', 'Lowers conversion', 'Has no effect', 'Breaks the page'], 0, 'Fewer fields reduce friction.'),
+      Q('Message match means:', ['The page continues the ad promise', 'The page repeats the domain name', 'The ad and page use the same font', 'The keyword appears in the URL'], 0, 'Visitors expect continuity.'),
+      Q('Reducing form fields typically:', ['Improves conversion', 'Lowers completion rates', 'Has no measurable effect', 'Raises the cost per click'], 0, 'Fewer fields reduce friction.'),
       Q('Which is poor practice?', ['False scarcity', 'Real testimonials', 'Clear offers', 'FAQs'], 0, 'Misleading claims erode trust and violate policy.'),
-      Q('Heatmaps help to:', ['See where visitors click and hesitate', 'Change bids', 'Edit feeds', 'Verify domains'], 0, 'They visualize behavior.'),
+      Q('Heatmaps help to:', ['See where visitors click and hesitate', 'Find which product feed rows were rejected', 'Find broken product feeds', 'Verify domain ownership'], 0, 'They visualize behavior.'),
       Q('Test results should be segmented by:', ['Device and source', 'Nothing', 'Color only', 'Time zone only'], 0, 'Segments can reveal different winners.')
     ])
   ]);

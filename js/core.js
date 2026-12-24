@@ -77,6 +77,7 @@
         s.lessons.forEach(function (l, li) {
           l.key = c.id + ':' + si + '.' + li; l.si = si; l.li = li; l.courseId = c.id;
           l.id = si + '-' + li;
+          l.sources = QF.sources && QF.sources[c.slug + '|' + si + '|' + li];
           var dd = QF.deep && QF.deep[c.slug + '|' + si + '|' + li]; if (dd) l.deep = dd;
           s.mins += l.mins; c.lessonCount++;
           QF.lessonIndex.push({

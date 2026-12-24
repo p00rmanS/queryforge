@@ -76,7 +76,7 @@
       L('What structured data is and why it matters', 8,
         ['Define structured data and Schema.org', 'Explain its role in rich results', 'Know the limits'],
         ['Structured data is code that labels the content of a page in a machine-readable vocabulary, usually Schema.org types, implemented as **JSON-LD** (Google\'s recommended format). It helps search engines understand entities (organizations, products, articles, events) and can make pages eligible for rich results such as review stars, product price, recipes and breadcrumbs.',
-         'Markup does not guarantee a rich result and is not a direct ranking boost. It must match visible content, and misleading markup can lead to manual actions. Google has also reduced some rich results, for example FAQ and HowTo results are now limited or retired, so check current documentation before investing.'],
+         'Markup does not guarantee a rich result and is not a direct ranking boost. It must match visible content, and misleading markup can lead to manual actions. Google also retires rich results: FAQ rich results stopped appearing on May 7, 2026, and HowTo results went earlier, so check current documentation before investing.'],
         ['A recipe page marked up with the `Recipe` type can display rating, cook time and calories in results. A page claiming five-star ratings that do not appear on it risks a spam penalty.'],
         ['Browse schema.org types and list three that fit your site', 'Check Google\'s Search Gallery for which are supported', 'Note the required properties for each'],
         ['Structured data labels content for machines', 'It enables rich results but guarantees nothing', 'Markup must match visible content']),
@@ -131,11 +131,11 @@
         ['Create an audit spreadsheet with columns: issue, evidence, URLs, fix, impact, effort', 'Run a crawl and fill in ten findings', 'Rank by impact/effort'],
         ['Audit in a logical order', 'Prioritize blockers and template issues', 'Make findings actionable for developers'])
     ], [
-      Q('Which sites need to worry most about crawl budget?', ['Every small blog with a few dozen posts', 'Very large or fast-changing sites with many URLs', 'Sites with only five pages', 'Any site that already runs on HTTPS'], 1, 'Google says most sites do not need to worry about it.'),
+      Q('Which sites need to worry most about crawl budget?', ['New small sites that publish one post each week', 'Very large or fast-changing sites with many URLs', 'Brochure sites with about ten static pages', 'Any site that recently switched on HTTPS'], 1, 'Google says most sites do not need to worry about it.'),
       Q('Which problem wastes crawl budget?', ['A clean, well-organized XML sitemap', 'Infinite faceted URL combinations', 'A fast and reliable server', 'Short and descriptive page titles'], 1, 'Endless parameter URLs consume crawl activity.'),
       Q('For JavaScript sites, critical content is safest when:', ['Loaded only after a user clicks a button', 'Present in the initial HTML or SSR output', 'Hidden inside images', 'Placed inside files that robots.txt blocks'], 1, 'Server-rendered content is available to all crawlers.'),
       Q('What kind of links should navigation use?', ['onclick handlers only', 'Anchor tags with href', 'Image maps only', 'Fragment identifiers'], 1, 'Crawlers follow href links, not arbitrary JavaScript events.'),
-      Q('When prioritizing an audit, fix first:', ['Cosmetic issues that are easy to spot', 'Issues blocking indexing of important pages', 'Whichever list is longest', 'Anything that is quick to fix'], 1, 'Blockers have the biggest impact.')
+      Q('When prioritizing an audit, fix first:', ['Titles that are a few characters over length', 'Issues blocking indexing of important pages', 'Whatever the crawler lists at the top of its export', 'Image file names that lack descriptive words'], 1, 'Blockers have the biggest impact.')
     ])
   ]);
 })();

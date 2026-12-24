@@ -354,6 +354,8 @@ input[type=checkbox], input[type=radio] { width: 1.25rem; height: 1.25rem; margi
 .deep .deep-body { padding: .4rem 1.5rem 1rem; background: var(--card); color: var(--ink); border-top: 2px solid var(--ink); }
 .deep code { background: var(--paper-2); }
 
+.checked { font-size: .9rem; color: var(--ink-2); border-top: 1px solid var(--rule); padding-top: .8rem; }
+
 /* ---------- quiz ---------- */
 .quiz-wrap { max-width: 760px; padding-top: 2rem; padding-bottom: 4rem; }
 .q { border: 0; padding: 0; margin: 0 0 2rem; }

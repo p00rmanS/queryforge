@@ -48,9 +48,9 @@
         ['SEO is slower and compounding; ads are faster and rented', 'Many businesses benefit from both', 'Ads do not directly boost organic rankings'],
         { oops: 'Claiming ads "hurt" or "help" your organic ranking. Neither is true; be accurate.' })
     ], [
-      Q('A good one-sentence definition of SEO for a client is:', ['A secret formula to trick Google', 'Making your website easy for Google to find and understand so searchers find you', 'Paying Google for clicks', 'Buying links'], 1, 'It is plain, accurate and focused on the customer.'),
-      Q('The honest answer to "how long will SEO take?" is:', ['Exactly 30 days', 'Early signs in weeks, meaningful growth often in 3 to 6 months', 'One year guaranteed', 'It never works'], 1, 'Give a realistic range and milestones.'),
-      Q('When a client says "my competitor is worse and ranks higher", you should:', ['Agree and blame Google', 'Look at links, content, reviews and age, and explain with evidence', 'Say their site is bad', 'Ignore it'], 1, 'Rankings are based on many factors, not looks alone.'),
+      Q('A good one-sentence definition of SEO for a client is:', ['Using clever tricks that push a website higher than competitors until Google notices', 'Making your website easy for Google to find and understand so searchers find you', 'Paying Google so your site appears first', 'Posting often on social media to get followers'], 1, 'It is plain, accurate and focused on the customer.'),
+      Q('The honest answer to "how long will SEO take?" is:', ['Exactly thirty days for any website, no matter how competitive the market is', 'Early signs in weeks, meaningful growth often in 3 to 6 months', 'Results appear the same day changes go live', 'At least five years before anything changes'], 1, 'Give a realistic range and milestones.'),
+      Q('When a client says "my competitor is worse and ranks higher", you should:', ['Tell them the rival must be breaking Google\'s rules and should be reported', 'Look at links, content, reviews and age, and explain with evidence', 'Tell them their rival must be breaking rules', 'Say rankings are random and cannot be explained'], 1, 'Rankings are based on many factors, not looks alone.'),
       Q('Do paid ads directly improve organic rankings?', ['Yes, strongly', 'No', 'Only in the first week', 'Only for small businesses'], 1, 'Ads and organic results are separate systems.'),
       Q('What should you do before explaining why a page is not ranking?', ['Guess', 'Diagnose with data', 'Change the subject', 'Promise a fix'], 1, 'Check index status, targeting and competitors first.')
     ]),
@@ -84,11 +84,11 @@
         ['Write a scripted answer to "why are leads bad?"', 'List three negative keyword ideas for a paid service', 'Explain the ad auction in two sentences'],
         ['Cost depends on competition, quality and relevance', 'Poor leads often come from broad searches or mismatch', 'Define a good lead together with the client'])
     ], [
-      Q('How should you answer "how much does SEO cost?"', ['Give a number with no context', 'Give a range after reviewing, tied to what a customer is worth', 'Refuse to answer', 'Say it is free'], 1, 'Price depends on scope and market, and should be tied to value.'),
-      Q('First step when a client reports a traffic drop?', ['Blame Google', 'Acknowledge, promise a time for an answer, and investigate in order', 'Delete content', 'Increase the budget'], 1, 'A calm acknowledgement and a structured investigation build trust.'),
-      Q('Why might clicks be plentiful but sales few?', ['Broad traffic or poor page match', 'Because Google hates the site', 'Because ads are cursed', 'Because of the logo'], 0, 'Irrelevant searches or a weak landing page are common reasons.'),
-      Q('What helps improve lead quality in PPC?', ['More budget only', 'Negative keywords, better qualifying and feeding results back to Google', 'Removing the phone number', 'Turning off tracking'], 1, 'Better targeting and qualifying questions improve lead quality.'),
-      Q('If a client asks "can you do it cheaper?", a smart reply is:', ['Discount everything', 'Offer a reduced scope focused on the most important work', 'Say no and leave', 'Add hidden fees'], 1, 'Reduce scope so quality stays high.')
+      Q('How should you answer "how much does SEO cost?"', ['Quote one flat monthly price before looking at their site, market or goals', 'Give a range after reviewing, tied to what a customer is worth', 'Say you cannot discuss money until month two', 'Offer whatever the client says they can pay'], 1, 'Price depends on scope and market, and should be tied to value.'),
+      Q('First step when a client reports a traffic drop?', ['Say that drops are normal, ask them to wait a month and look into it then', 'Acknowledge, promise a time for an answer, and investigate in order', 'Rewrite the page titles before looking at data', 'Raise the ad budget to replace the lost visits'], 1, 'A calm acknowledgement and a structured investigation build trust.'),
+      Q('Why might clicks be plentiful but sales few?', ['Broad traffic or poor page match', 'The site has too many secure pages', 'The logo is too small to be trusted', 'Clicks are counted before pages load'], 0, 'Irrelevant searches or a weak landing page are common reasons.'),
+      Q('What helps improve lead quality in PPC?', ['A higher daily budget on broad keywords so that many more people fill in the form', 'Negative keywords, better qualifying and feeding results back to Google', 'Removing questions so anyone can submit', 'Turning off conversion imports from the CRM'], 1, 'Better targeting and qualifying questions improve lead quality.'),
+      Q('If a client asks "can you do it cheaper?", a smart reply is:', ['Keep the same promise, cut the price and quietly do less of the work each month', 'Offer a reduced scope focused on the most important work', 'Refuse to discuss any change to the offer', 'Match the price and add fees later'], 1, 'Reduce scope so quality stays high.')
     ]),
     S('Technical, AI and "does this matter?" questions', [
       L('"Is SEO dead because of AI? Can we show up in ChatGPT?"', 11,
@@ -125,11 +125,11 @@
         ['Be precise: help does not mean direct ranking factor', 'Reviews and links matter, but quality counts', 'Brand names beat keyword-stuffed domains'],
         { oops: 'Repeating SEO myths as facts. Check Google\'s documentation if you are unsure.' })
     ], [
-      Q('A calm answer to "is SEO dead?" is:', ['Yes, AI killed it', 'No, search is changing; trustworthy, useful content still matters', 'Only for big brands', 'SEO is a secret trick'], 1, 'SEO adapts as search evolves.'),
+      Q('A calm answer to "is SEO dead?" is:', ['Yes, AI answers have now fully replaced search, so websites no longer matter', 'No, search is changing; trustworthy, useful content still matters', 'Only paid ads still bring any visitors', 'It works only for very large brands now'], 1, 'SEO adapts as search evolves.'),
       Q('Can anyone guarantee that a brand will appear in AI answers?', ['Yes, with a fee', 'No', 'Yes, with keywords', 'Yes, within 7 days'], 1, 'AI systems do not publish guarantees, so no one can promise it.'),
-      Q('What is a risk of a website redesign?', ['Rankings can drop if URLs and content change without SEO planning', 'Google bans all new designs', 'Domains expire', 'It deletes your email'], 0, 'Poorly planned changes can lose existing rankings.'),
+      Q('What is a risk of a website redesign?', ['Rankings can drop if URLs and content change without SEO planning', 'Google applies a manual penalty to any site that changes its visual design', 'The domain name expires when themes change', 'All reviews are removed from the listing'], 0, 'Poorly planned changes can lose existing rankings.'),
       Q('Does Google use the meta keywords tag?', ['Yes, heavily', 'No', 'Only for ads', 'Only for images'], 1, 'Google ignores it.'),
-      Q('Are buying links a safe tactic?', ['Yes, always', 'No, it can lead to penalties', 'Yes, if cheap', 'Only on Mondays'], 1, 'Paid links that pass ranking credit violate Google\'s spam policies.')
+      Q('Are buying links a safe tactic?', ['Yes, if the links come from large sites', 'No, it can lead to penalties', 'Yes, if you buy only a few each month', 'Only if the seller promises they are safe'], 1, 'Paid links that pass ranking credit violate Google\'s spam policies.')
     ]),
     S('Red flags, bad advice and "I do not know"', [
       L('Spam emails, scams and "guaranteed" offers', 9,
@@ -158,11 +158,11 @@
         ['"I will check" is a strong, honest answer', 'Rely on official sources first', 'Always follow up when promised'],
         { say: ['"I would rather give you a correct answer than a quick one. I will confirm and reply by tomorrow noon."'], oops: 'Making something up so you do not look ignorant. If the client discovers it, trust is gone.' })
     ], [
-      Q('Which is a red flag in an SEO sales email?', ['A clear contract', 'Guaranteed first page for $99', 'References', 'Monthly reports'], 1, 'Guarantees and bargain prices are warning signs.'),
+      Q('Which is a red flag in an SEO sales email?', ['A written scope with a notice period', 'Guaranteed first page for $99', 'Two client references you can contact', 'A monthly report with clear next steps'], 1, 'Guarantees and bargain prices are warning signs.'),
       Q('Which is a black-hat tactic?', ['Digital PR', 'Cloaking', 'Original research', 'Helpful FAQs'], 1, 'Cloaking shows different content to Google than to users.'),
-      Q('How can you decline a risky tactic and keep the client?', ['Argue until they give in', 'Explain the risk in business terms and propose a safe alternative', 'Do it quietly', 'Resign immediately'], 1, 'A constructive alternative shows you care about their business.'),
-      Q('If you do not know an answer you should say:', ['"I do not know and cannot find out."', '"Let me check and get back to you by a specific time."', 'Nothing', 'Something made up'], 1, 'Honest follow-up builds credibility.'),
-      Q('Where should you check first for how Google works?', ['A random forum', 'Google Search Central documentation', 'A friend\'s guess', 'An old blog from 2012'], 1, 'Official documentation is the most reliable source.')
+      Q('How can you decline a risky tactic and keep the client?', ['Carry out the tactic quietly and mention the risk only if something goes wrong', 'Explain the risk in business terms and propose a safe alternative', 'Argue until they stop asking about it', 'End the contract without any explanation'], 1, 'A constructive alternative shows you care about their business.'),
+      Q('If you do not know an answer you should say:', ['"Yes, definitely, that is how it works," and then check it later', '"Let me check and get back to you by a specific time."', '"That is not something anyone can know."', '"Why do you need to know that?"'], 1, 'Honest follow-up builds credibility.'),
+      Q('Where should you check first for how Google works?', ['The most popular thread on a marketing forum', 'Google Search Central documentation', 'A video that promises a ranking secret', 'A vendor\'s sales page for an SEO tool'], 1, 'Official documentation is the most reliable source.')
     ])
   ]);
 })();

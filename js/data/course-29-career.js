@@ -34,10 +34,10 @@
         ['Certifications support, but projects prove', 'Practice answers with real examples', 'A steady plan beats cramming'])
     ], [
       Q('Which role is the client-facing one?', ['Account manager', 'Server administrator', 'Graphic printer', 'DNS registrar'], 0, 'Account managers handle the day-to-day relationship with clients.'),
-      Q('The best way to build a portfolio with no clients is to:', ['Do real practice projects with permission and document them', 'Invent fake clients and results', 'Copy another person\'s case study', 'Wait for a job'], 0, 'Real work you can discuss is credible.'),
-      Q('What should you do before sharing a client\'s analytics screenshot in your portfolio?', ['Get clear permission or anonymize it', 'Post it immediately', 'Crop out the title only', 'Ask nobody'], 0, 'Client data is private.'),
-      Q('How useful are certifications alone?', ['Helpful but not proof of ability; pair with projects', 'Better than any experience', 'Worthless', 'Required by law'], 0, 'They show you learned the basics.'),
-      Q('Where should you check salary levels?', ['Current job boards and salary sites for your area', 'A fixed number in a course', 'A guess', 'Old forum posts'], 0, 'Pay varies by place and time.')
+      Q('The best way to build a portfolio with no clients is to:', ['Do real practice projects with permission and document them', 'Invent realistic clients and estimate the results you might have achieved', 'Reuse another person\'s case study', 'Wait until someone offers you a job'], 0, 'Real work you can discuss is credible.'),
+      Q('What should you do before sharing a client\'s analytics screenshot in your portfolio?', ['Get clear permission or anonymize it', 'Post it, since you did the work', 'Crop out the logo and publish', 'Ask a friend if it looks fine'], 0, 'Client data is private.'),
+      Q('How useful are certifications alone?', ['Helpful but not proof of ability; pair with projects', 'Stronger proof of ability than any finished project or reference', 'Worthless to every employer and client', 'Legally required before you can work'], 0, 'They show you learned the basics.'),
+      Q('Where should you check salary levels?', ['Current job boards and salary sites for your area', 'One fixed figure printed in a course several years ago', 'A guess based on your living costs', 'A forum post from several years ago'], 0, 'Pay varies by place and time.')
     ]),
     S('Freelancing', [
       L('Finding your first clients', 11,
@@ -74,11 +74,11 @@
         ['Write your working hours and reply times', 'Create a weekly schedule with blocks', 'Choose one task to automate with a template'],
         ['Use simple systems and templates', 'State your response times and revision limits', 'Protect your time and health'])
     ], [
-      Q('Who are usually a freelancer\'s first clients?', ['People who already know and trust them', 'Strangers from mass spam', 'Nobody', 'Only large companies'], 0, 'Trust and referrals matter most early on.'),
+      Q('Who are usually a freelancer\'s first clients?', ['People who already know and trust them', 'Strangers reached by bulk email', 'Large international companies', 'Buyers from paid cold-call lists'], 0, 'Trust and referrals matter most early on.'),
       Q('If you need $48,000 a year from 1,150 billable hours, the minimum hourly rate before taxes and costs is about:', ['$12', '$42', '$100', '$400'], 1, '48,000 divided by 1,150 is about 41.7.'),
-      Q('Why should a freelancer have a written agreement?', ['It sets scope, price and terms and avoids disputes', 'It guarantees rankings', 'It is a Google requirement', 'It makes invoices unnecessary'], 0, 'Clear terms protect both sides.'),
-      Q('Who should you ask about taxes and business rules?', ['A qualified local accountant or official government source', 'A random forum', 'A friend who guesses', 'Nobody'], 0, 'Rules vary by country and situation.'),
-      Q('A good boundary to state in proposals is:', ['Reply times and number of revision rounds', 'Being available 24/7', 'Unlimited changes', 'No contract'], 0, 'It sets clear expectations.')
+      Q('Why should a freelancer have a written agreement?', ['It sets scope, price and terms and avoids disputes', 'It guarantees the work will rank and cannot be cancelled', 'Google requires one for account access', 'It means invoices are no longer needed'], 0, 'Clear terms protect both sides.'),
+      Q('Who should you ask about taxes and business rules?', ['A qualified local accountant or official government source', 'An anonymous poster on a popular marketing forum or group chat', 'A friend who also guesses', 'Your client\'s marketing intern'], 0, 'Rules vary by country and situation.'),
+      Q('A good boundary to state in proposals is:', ['Reply times and number of revision rounds', 'Availability at any hour of the day', 'Unlimited revisions until delighted', 'Work starting before terms are agreed'], 0, 'It sets clear expectations.')
     ]),
     S('Growing your career', [
       L('Specializing and finding your niche', 9,
@@ -106,11 +106,11 @@
         ['Subscribe to two official documentation feeds', 'Start a notes file of experiments', 'Write your own short professional ethics statement'],
         ['Rely on official sources and your own tests', 'Check dates and evidence', 'Protect your reputation with honesty'])
     ], [
-      Q('A good niche is one where you can:', ['Learn the language, see patterns and become known', 'Avoid all clients', 'Work without learning', 'Copy others'], 0, 'A clear niche helps skill and referrals.'),
-      Q('Before leaving a job to freelance you should:', ['Build savings, a few clients and a pipeline', 'Resign immediately', 'Delete your portfolio', 'Ignore your contract'], 0, 'Preparation reduces the risk of income gaps.'),
-      Q('What is the best first source for how Google Search works?', ['Google Search Central documentation', 'A rumor on social media', 'An anonymous comment', 'A 2012 blog'], 0, 'Official docs are most reliable.'),
-      Q('Why keep notes of your own experiments?', ['They build real understanding and give evidence', 'They replace clients', 'They guarantee rankings', 'They are required by law'], 0, 'Your own tests teach more than reading alone.'),
-      Q('The most valuable career asset is:', ['Your reputation for honesty and good work', 'A secret trick', 'A long list of buzzwords', 'A cheap price'], 0, 'Trust drives referrals and opportunities.')
+      Q('A good niche is one where you can:', ['Learn the language, see patterns and become known', 'Avoid learning the industry\'s words and reuse one template', 'Skip learning the industry\'s words', 'Copy whatever a rival agency sells'], 0, 'A clear niche helps skill and referrals.'),
+      Q('Before leaving a job to freelance you should:', ['Build savings, a few clients and a pipeline', 'Resign first and then look for clients', 'Take your employer\'s client list with you', 'Spend your savings on a new logo'], 0, 'Preparation reduces the risk of income gaps.'),
+      Q('What is the best first source for how Google Search works?', ['Google Search Central documentation', 'A popular thread about ranking on social media', 'An anonymous blog comment', 'A ranking guide from 2012'], 0, 'Official docs are most reliable.'),
+      Q('Why keep notes of your own experiments?', ['They build real understanding and give evidence', 'They guarantee that future pages will rank', 'They guarantee future rankings', 'They are required by ad platforms'], 0, 'Your own tests teach more than reading alone.'),
+      Q('The most valuable career asset is:', ['Your reputation for honesty and good work', 'A secret ranking technique nobody else knows', 'A long list of certificates', 'The lowest price in town'], 0, 'Trust drives referrals and opportunities.')
     ])
   ]);
 })();

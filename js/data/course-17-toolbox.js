@@ -39,11 +39,11 @@
         ['Add a site to Bing Webmaster Tools by importing from Search Console', 'Install Clarity on a test site and watch one recording', 'Note one thing a recording could teach you'],
         ['Bing Webmaster Tools is free and easy to import', 'Clarity shows how real people use the page', 'Respect privacy when recording behavior'])
     ], [
-      Q('What does Search Console mainly show?', ['How your site appears and performs in Google Search', 'How much you spend on ads', 'How many emails you sent', 'Your competitor\'s passwords'], 0, 'It reports on queries, impressions, clicks, indexing and errors for your site in Google.'),
-      Q('What is the best way to verify a whole domain in Search Console?', ['DNS verification with a Domain property', 'Taking a screenshot', 'Email to Google', 'Buying a plugin'], 0, 'A Domain property with DNS verification covers all subdomains and protocols.'),
-      Q('What does Google Tag Manager do?', ['Hosts websites', 'Lets you add tracking tags without editing the site each time', 'Writes blog posts', 'Sets ad budgets'], 1, 'It manages tags, triggers and variables in one container.'),
+      Q('What does Search Console mainly show?', ['How your site appears and performs in Google Search', 'What you spend and earn from Google Ads', 'How visitors behave after they reach the site', 'Which keywords your competitors rank for'], 0, 'It reports on queries, impressions, clicks, indexing and errors for your site in Google.'),
+      Q('What is the best way to verify a whole domain in Search Console?', ['DNS verification with a Domain property', 'HTML file upload with a URL-prefix property', 'Analytics code with a URL-prefix property', 'A meta tag added to the homepage only'], 0, 'A Domain property with DNS verification covers all subdomains and protocols.'),
+      Q('What does Google Tag Manager do?', ['Hosts your website files and keeps the server updated for you without downtime', 'Lets you add tracking tags without editing the site each time', 'Writes and schedules blog posts for you', 'Sets bids and budgets in ad accounts'], 1, 'It manages tags, triggers and variables in one container.'),
       Q('Which tool shows seasonality in search interest?', ['Google Trends', 'Bing Webmaster Tools', 'DNS', 'HTML'], 0, 'Trends shows how interest in a term changes over time.'),
-      Q('What does Microsoft Clarity provide?', ['Heatmaps and session recordings', 'Domain registration', 'Email sending', 'Backlink data'], 0, 'Clarity helps you see how visitors behave on a page.')
+      Q('What does Microsoft Clarity provide?', ['Heatmaps and session recordings', 'Keyword volumes and rank tracking', 'Domain registration and hosting', 'Backlink and outreach data'], 0, 'Clarity helps you see how visitors behave on a page.')
     ]),
     S('Paid suites, crawlers and browser helpers', [
       L('All-in-one SEO suites: Semrush, Ahrefs, Moz and others', 10,
@@ -78,10 +78,10 @@
         ['The free stack covers a lot', 'Add tools when you can name the problem they solve', 'Review and cancel unused subscriptions'])
     ], [
       Q('Search engine suite traffic numbers for competitors are:', ['Exact', 'Estimates', 'Official Google data', 'Always wrong'], 1, 'They are modeled estimates, useful for comparison but not exact.'),
-      Q('A site crawler is used to:', ['Visit pages like a search engine and report issues', 'Write ad copy', 'Host websites', 'Set bids'], 0, 'It records titles, status codes, links and more across a whole site.'),
-      Q('Why use a rank tracker instead of searching yourself?', ['Personalized results can mislead', 'It is illegal to search', 'It is slower', 'Google blocks you'], 0, 'Your location and history change what you see.'),
-      Q('When should you add a new paid tool?', ['When you can name the problem it solves', 'Always, to look professional', 'Never', 'Only if it is the most expensive'], 0, 'Buying tools without a clear need wastes money.'),
-      Q('Which tool is free up to 500 URLs?', ['Screaming Frog SEO Spider', 'Semrush enterprise', 'Ahrefs Agency', 'Moz Pro Medium'], 0, 'The free version of Screaming Frog crawls up to 500 URLs.')
+      Q('A site crawler is used to:', ['Visit pages like a search engine and report issues', 'Write and publish new meta descriptions on the live site without review', 'Record how real visitors move their mouse', 'Submit your pages to other directories'], 0, 'It records titles, status codes, links and more across a whole site.'),
+      Q('Why use a rank tracker instead of searching yourself?', ['Personalized results can mislead', 'Searching by hand breaks Google\'s rules', 'Manual searches never show your own site', 'Google blocks repeat searches within a day'], 0, 'Your location and history change what you see.'),
+      Q('When should you add a new paid tool?', ['When you can name the problem it solves', 'When a competitor mentions that they use it', 'When it has more features than your current one', 'When the vendor offers a discount this week'], 0, 'Buying tools without a clear need wastes money.'),
+      Q('Which tool is free up to 500 URLs?', ['Screaming Frog SEO Spider', 'Ahrefs Standard unlimited plan', 'Ahrefs Standard', 'Moz Pro Medium'], 0, 'The free version of Screaming Frog crawls up to 500 URLs.')
     ]),
     S('Ad platforms, client tools and getting access safely', [
       L('Google Ads, Editor and Merchant Center', 10,
@@ -114,11 +114,11 @@
         ['Never ask for passwords; request user roles', 'Ask for the minimum access and explain how', 'Log access and remove it when the work ends'],
         { say: ['"For security, we never need your password. We will send you step-by-step instructions to add our team as users, so you stay in full control of your accounts."'], oops: 'Asking "can you send me the login for your Google account?" A password request is a red flag to any careful client and may violate platform terms.' })
     ], [
-      Q('What is Google Ads Editor used for?', ['Bulk changes made offline', 'Writing blog posts', 'Verifying a domain', 'Measuring site speed'], 0, 'Editor is a free desktop app for managing large numbers of changes quickly.'),
-      Q('What does Google Merchant Center hold?', ['Product feeds for Shopping and free listings', 'Domain records', 'Backlink data', 'Keyword rankings'], 0, 'Online stores upload product data there.'),
-      Q('Where should client passwords be stored if you must handle any?', ['In a spreadsheet', 'In a password manager', 'In email', 'In chat'], 1, 'A password manager is secure; the others are risky. Better still, do not handle passwords: use roles.'),
-      Q('What should you ask a client for instead of a password?', ['A screenshot', 'To add your email as a user with a role', 'Their phone', 'Their credit card'], 1, 'Platforms offer user roles and invitations for this exact purpose.'),
-      Q('When the project ends you should:', ['Keep access forever', 'Ask for access to be removed and update your log', 'Share the access', 'Delete the client\'s data'], 1, 'Clean offboarding keeps accounts secure and records clear.')
+      Q('What is Google Ads Editor used for?', ['Bulk changes made offline', 'Writing and publishing landing pages', 'Verifying ownership of a domain', 'Testing how fast pages load'], 0, 'Editor is a free desktop app for managing large numbers of changes quickly.'),
+      Q('What does Google Merchant Center hold?', ['Product feeds for Shopping and free listings', 'DNS records, email settings and security certificates', 'Backlinks and anchor text reports', 'Keyword positions over time'], 0, 'Online stores upload product data there.'),
+      Q('Where should client passwords be stored if you must handle any?', ['In a shared spreadsheet', 'In a password manager', 'In a private email folder', 'In a pinned chat message'], 1, 'A password manager is secure; the others are risky. Better still, do not handle passwords: use roles.'),
+      Q('What should you ask a client for instead of a password?', ['To send their own password by text message instead', 'To add your email as a user with a role', 'To share a screenshot of settings', 'To lend you their own login'], 1, 'Platforms offer user roles and invitations for this exact purpose.'),
+      Q('When the project ends you should:', ['Keep your access open in case they ever want to return', 'Ask for access to be removed and update your log', 'Pass the logins to the next agency', 'Delete the client\'s accounts for them'], 1, 'Clean offboarding keeps accounts secure and records clear.')
     ])
   ]);
 })();
